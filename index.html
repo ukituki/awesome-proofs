@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Proofs — Explore Lean projects</title>
+<meta name="description" content="Explore public Lean projects. Browse formal models of law, science, finance, software and more, with scope notes and primary sources.">
+<meta property="og:title" content="Awesome Proofs — Lean in the wild">
+<meta property="og:description" content="A field guide to projects using the Lean proof assistant, from the Indian Constitution to quantum physics.">
+<meta property="og:url" content="https://ukituki.github.io/awesome-proofs/"><meta property="og:type" content="website">
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script></head>
+<body><header><nav class="wrap"><a class="brand" href="./"><img src="logo.svg" alt="" width="39" height="39">Awesome Proofs</a>
+<div class="tabs"><a href="./" id="explore">Explore</a><a href="?page=collections" id="collections">Collections</a><a href="?page=about" id="about">About</a><a href="https://github.com/ukituki/awesome-proofs" class="github">GitHub</a></div>
+<div class="actions"><button id="saved"><i data-icon="bookmark"></i> Saved <span id="savedNum"></span></button><button class="solid" id="export"><i data-icon="download"></i> Export<span class="wide"> data</span></button></div></nav></header>
+<main id="main">
+<noscript><p class="wrap">Read the <a class="link" href="https://github.com/ukituki/awesome-proofs#readme">complete directory on GitHub</a> or download the <a class="link" href="projects.json">dataset</a>.</p></noscript>
+<div id="hero"><div class="wrap heroInner"><div class="intro">
+<h1>Lean in the wild<span>.</span></h1>
+<p>Explore how people use the Lean proof assistant across law, science, finance and more.</p>
+<label class="search"><i data-icon="search"></i><input id="query" type="search" autocomplete="off" placeholder="Search projects, topics or authors…" aria-label="Search projects, topics or authors"><kbd>/</kbd></label>
+</div><div class="drawing" aria-hidden="true"><img src="knot.svg" alt=""></div></div></div>
+<section class="wrap" id="directory">
+<div id="groups" aria-label="Subject groups"></div>
+<div id="tools"><h2 id="number" aria-live="polite"></h2>
+<div class="controls"><button id="filters" class="border"><i data-icon="filter"></i>Filters<span id="filterNum"></span></button><label class="sort border"><i data-icon="sort"></i><select id="sort" aria-label="Sort projects"><option value="">Featured</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option><option value="domain">Subject</option></select><i data-icon="chev"></i></label><button class="border" id="share" aria-label="Copy link to results" title="Copy link to results"><i data-icon="share"></i></button></div></div>
+<div id="active"></div>
+<div id="grid"><p>Loading projects…</p></div>
+<div id="more"></div></section>
+<section class="wrap" id="page" hidden></section>
+</main>
+<footer><div class="wrap"><div><strong>Awesome Proofs</strong> &nbsp; Independent project directory</div><a href="https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.md">Suggest a project</a><a href="https://github.com/ukituki/awesome-proofs/blob/main/CONTRIBUTING.md">Contribute</a><a href="?page=about">Methodology & sources</a></div></footer>
+<dialog id="dialog" aria-labelledby="modalHeading"></dialog><div role="status" id="toast" hidden></div>
+</body></html>

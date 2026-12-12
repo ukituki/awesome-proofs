@@ -1,0 +1,3011 @@
+[
+  {
+    "repo": "Kuberwastaken/leanvidhan",
+    "name": "LeanVidhan",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Replays India’s constitutional history by treating 106 amendments as 710 individual edits.",
+    "scope": "Replaying the edits from the 1949 text lets readers trace changes and compare the reconstruction with the published text.",
+    "source": "https://github.com/Kuberwastaken/leanvidhan",
+    "tags": [
+      "India",
+      "constitution",
+      "amendments"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Kuberwastaken/leanvidhan/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Kuberwastaken/leanvidhan/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/physlib",
+    "name": "Physlib",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Reference library",
+    "summary": "A community library collects reusable definitions, calculations and proofs organised around physics topics.",
+    "scope": "Its core, experimental collection and quantum information modules have different review processes.",
+    "source": "https://github.com/leanprover-community/physlib/blob/master/README.md",
+    "tags": [
+      "Mathlib",
+      "quantum information",
+      "physics education"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/physlib/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/leanprover-community/physlib/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "mzfrank/lean-capital-structure",
+    "name": "Capital Structure",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Formal theory",
+    "summary": "Murray Frank revisits classic capital structure models and asks whether greater profitability implies more borrowing.",
+    "scope": "The paper points out where that inference needs additional assumptions.",
+    "source": "https://github.com/mzfrank/lean-capital-structure",
+    "tags": [
+      "corporate finance",
+      "leverage"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/mzfrank/lean-capital-structure/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "toolchain_url": "https://github.com/mzfrank/lean-capital-structure/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "cedar-policy/cedar-spec",
+    "name": "Cedar",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Rule engine",
+    "summary": "Models how Cedar policies decide whether to allow an action.",
+    "scope": "Randomised tests compare the Lean specification with the production Rust implementation on generated requests.",
+    "source": "https://github.com/cedar-policy/cedar-spec/blob/main/README.md",
+    "tags": [
+      "Authorization",
+      "Policy as code",
+      "Rust"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/cedar-policy/cedar-spec/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/cedar-policy/cedar-spec/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Chao1208/judgefolio",
+    "name": "JudgeFolio",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Formal theory",
+    "summary": "Uses portfolio theory to weight LLM judges whose errors may be correlated.",
+    "scope": "The Lean modules check the weighting theory. Performance on actual tasks is an empirical claim.",
+    "source": "https://github.com/Chao1208/judgefolio/blob/main/lean/README.md",
+    "tags": [
+      "LLM evaluation",
+      "portfolio theory"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/Chao1208/judgefolio/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "toolchain_url": "https://github.com/Chao1208/judgefolio/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "firstpair/verifiedtalmud",
+    "name": "Verified Talmud",
+    "group": "Society & culture",
+    "domain": "Humanities",
+    "kind": "Rule engine",
+    "summary": "Models rival interpretations of the same Talmudic rules for property damage.",
+    "scope": "Three incidents in one day and three on separate days expose exactly where two rules for classifying an ox diverge. The prototype lacks scholarly review.",
+    "source": "https://github.com/firstpair/verifiedtalmud/blob/main/VerifiedTalmud/Muad.lean",
+    "tags": [
+      "Jewish law",
+      "liability",
+      "interpretation"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/firstpair/verifiedtalmud/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/lean-liquid",
+    "name": "Liquid Tensor Experiment",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Reconstructs a key result from Peter Scholze’s work on liquid vector spaces.",
+    "scope": "The original Lean 3 development remains a record of collaborative formalisation.",
+    "source": "https://github.com/leanprover-community/lean-liquid/blob/master/README.md",
+    "tags": [
+      "condensed mathematics",
+      "Lean 3"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "sonyabytes/trade-lean",
+    "name": "TradeLean",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Relates a minimum regional value share to a maximum non-originating share under a common value basis.",
+    "scope": "The general formula leaves product-specific annexes outside the model.",
+    "source": "https://github.com/sonyabytes/trade-lean/blob/main/TradeLean/Core/Origin.lean",
+    "tags": [
+      "rules of origin",
+      "Canada",
+      "USMCA",
+      "CETA"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/sonyabytes/trade-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "graviterra/stereolib",
+    "name": "Stereolib",
+    "group": "Natural sciences",
+    "domain": "Chemistry",
+    "kind": "Verified software",
+    "summary": "Checks procedures for assigning labels to molecules based on their three-dimensional structure.",
+    "scope": "The authors prove correctness for a restricted class of molecules without rings and document outstanding cases for rings.",
+    "source": "https://github.com/graviterra/stereolib/blob/main/README.md",
+    "tags": [
+      "stereochemistry",
+      "molecular geometry",
+      "CIP rules"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/graviterra/stereolib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/graviterra/stereolib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lblommesteyn/cap-lab-lean",
+    "name": "Cap Lab",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Rule engine",
+    "summary": "Checks NBA trades against salary matching, roster limits and draft pick rules.",
+    "scope": "Compares 300 trade decisions against a JavaScript engine and includes independently designed cases.",
+    "source": "https://github.com/lblommesteyn/cap-lab-lean/blob/main/CapLab/Theorems.lean",
+    "tags": [
+      "NBA",
+      "trades",
+      "salary cap"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/lblommesteyn/cap-lab-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LAguilon/ReinsuranceLean",
+    "name": "ReinsuranceLean",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Rule engine",
+    "summary": "Calculates how claims consume reinsurance coverage and how reinstatements restore it.",
+    "scope": "For any sequence of losses, the model proves that cumulative payments plus remaining capacity equal the total cover purchased.",
+    "source": "https://github.com/LAguilon/ReinsuranceLean/blob/main/README.md",
+    "tags": [
+      "insurance",
+      "contracts",
+      "accounting"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LAguilon/ReinsuranceLean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/LAguilon/ReinsuranceLean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "djachoc/hansen-books-lean",
+    "name": "Hansen Books",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Links 3,673 records in drafts of Bruce Hansen’s textbooks.",
+    "scope": "Of 1,069 records with proofs, 20 are marked partial and 15 have added conditions. The graph exposes dependencies.",
+    "source": "https://github.com/djachoc/hansen-books-lean",
+    "tags": [
+      "econometrics",
+      "textbooks"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/djachoc/hansen-books-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "toolchain_url": "https://github.com/djachoc/hansen-books-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "linglib-community/linglib",
+    "name": "Linglib",
+    "group": "Society & culture",
+    "domain": "Humanities",
+    "kind": "Reference library",
+    "summary": "Puts competing linguistic theories on a shared set of definitions so researchers can compare their predictions.",
+    "scope": "Its topics range from sound patterns to word structure and meaning, with the authors inviting review of AI-assisted translations.",
+    "source": "https://github.com/linglib-community/linglib/blob/main/README.md",
+    "tags": [
+      "linguistics",
+      "syntax",
+      "semantics"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/linglib-community/linglib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/linglib-community/linglib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Jiyuan-Tan/CausalSmith",
+    "name": "CausalSmith",
+    "group": "AI & statistics",
+    "domain": "Statistics",
+    "kind": "Reference library",
+    "summary": "Uses a Lean library of causal inference results to check additional theorems proposed by an AI research system.",
+    "scope": "The library covers how to estimate effects from observations, including the backdoor and frontdoor criteria.",
+    "source": "https://github.com/Jiyuan-Tan/CausalSmith/blob/main/README.md",
+    "tags": [
+      "causal inference",
+      "AI research",
+      "identification"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Jiyuan-Tan/CausalSmith/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "toolchain_url": "https://github.com/Jiyuan-Tan/CausalSmith/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "mateuszkardas/polish-law-lean",
+    "name": "Polish Law Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks broken references and the statutory basis for Polish regulations.",
+    "scope": "Lean distinguishes citations already broken on enactment from those broken at the snapshot date. The author reports no lawyer review. Python detectors and Jev help prioritise cases for review.",
+    "source": "https://github.com/mateuszkardas/polish-law-lean/blob/main/lean/PlLaw/D3/Findings.lean",
+    "tags": [
+      "Poland",
+      "statutes",
+      "Jev"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/mateuszkardas/polish-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/mateuszkardas/polish-law-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "google-deepmind/formal-papers",
+    "name": "Formal Papers",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Reference library",
+    "summary": "Collects AI-generated Lean translations of mathematics and computer science papers.",
+    "scope": "The collection records dependencies and results assumed from the literature, which can differ between papers.",
+    "source": "https://github.com/google-deepmind/formal-papers/blob/main/README.md",
+    "tags": [
+      "DeepMind",
+      "PaperLib"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google-deepmind/formal-papers/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/google-deepmind/formal-papers/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lean-dojo/TorchLean",
+    "name": "TorchLean",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Reference library",
+    "summary": "Uses a shared Lean definition to run, differentiate and reason about neural networks.",
+    "scope": "Examples cover gradient formulas, rounding errors and conditions under which a classifier’s prediction stays unchanged.",
+    "source": "https://github.com/lean-dojo/TorchLean/blob/main/README.md",
+    "tags": [
+      "Neural networks",
+      "Tensors",
+      "Robustness"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/lean-dojo/TorchLean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/lean-dojo/TorchLean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "jkuncheria/nyc-apartment-law-lean",
+    "name": "New York Apartment Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Searches for the least livable apartment allowed by a model of 15 New York housing rules.",
+    "scope": "The example relies on exceptions for older tenements and covers only the encoded rules.",
+    "source": "https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/README.md",
+    "tags": [
+      "New York",
+      "housing"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "toolchain_url": "https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ImperialCollegeLondon/FLT",
+    "name": "Fermat’s Last Theorem",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Develops the mathematical machinery for a formal proof of Fermat’s Last Theorem.",
+    "scope": "This multi-author project is ongoing, and the repository tracks the parts still needed.",
+    "source": "https://github.com/ImperialCollegeLondon/FLT/blob/main/README.md",
+    "tags": [
+      "number theory",
+      "ongoing"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/ImperialCollegeLondon/FLT/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0-rc2",
+    "toolchain_url": "https://github.com/ImperialCollegeLondon/FLT/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lexifina/lean-tax-models",
+    "name": "Lean Tax Models",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Composes tax models for 202 countries and territories using shared definitions of payments and entities.",
+    "scope": "The same inputs can be carried across countries and tax years, subject to each model’s coverage.",
+    "source": "https://github.com/lexifina/lean-tax-models/blob/main/README.md",
+    "tags": [
+      "tax systems",
+      "cross-border"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/lexifina/lean-tax-models/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Timeroot/Lean-QuantumInfo",
+    "name": "QuantumLib",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Reference library",
+    "summary": "Combines work on quantum error correction, quantum information and computing around a shared Lean library.",
+    "scope": "The original QuantumInfo collection moved to Physlib, which now provides a foundation for this project.",
+    "source": "https://github.com/Timeroot/Lean-QuantumInfo/blob/main/README.md",
+    "tags": [
+      "quantum computing",
+      "error correction",
+      "Physlib"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Timeroot/Lean-QuantumInfo/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "toolchain_url": "https://github.com/Timeroot/Lean-QuantumInfo/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "DominikPeters/SocialChoiceLean",
+    "name": "SocialChoiceLean",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Reference library",
+    "summary": "Examines which fairness and incentive requirements a voting rule can satisfy together.",
+    "scope": "With three voters and three candidates, a rule that always picks one winner cannot both respect a head-to-head majority winner and prevent strategic voting.",
+    "source": "https://github.com/DominikPeters/SocialChoiceLean/blob/master/README.md",
+    "tags": [
+      "elections",
+      "strategic voting",
+      "impossibility"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/DominikPeters/SocialChoiceLean/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/DominikPeters/SocialChoiceLean/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "mit-pdos/perennial",
+    "name": "Perennial",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Reference library",
+    "summary": "Verifies functions in Go programs translated into Lean by the Goose toolchain.",
+    "scope": "The framework describes crashes in its execution model but lacks a dedicated logic for proving recovery code correct.",
+    "source": "https://github.com/mit-pdos/perennial/blob/lean/README.md",
+    "tags": [
+      "Go",
+      "Concurrency",
+      "Separation logic"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/mit-pdos/perennial/blob/lean/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/mit-pdos/perennial/blob/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "xi-zhao/yangming-lean",
+    "name": "YangmingLean",
+    "group": "Society & culture",
+    "domain": "Philosophy",
+    "kind": "Benchmark",
+    "summary": "Turns interpretations of Wang Yangming’s philosophy into 100 tasks about what follows from stated assumptions.",
+    "scope": "An explorer compares 4,096 combinations of assumptions for consistency, without deciding which reading of the texts is correct.",
+    "source": "https://github.com/xi-zhao/yangming-lean/blob/main/README.md",
+    "tags": [
+      "Chinese philosophy",
+      "reasoning",
+      "consistency"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/xi-zhao/yangming-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/xi-zhao/yangming-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lexifina/lean-us-law",
+    "name": "US Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks citations across US federal and state law and tracks different kinds of drafting errors.",
+    "scope": "A citation can fail in the index even when a lawyer can infer what it meant.",
+    "source": "https://github.com/lexifina/lean-us-law",
+    "tags": [
+      "United States",
+      "federal law",
+      "Lexifina"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/lexifina/lean-us-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/lexifina/lean-us-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "matheconlib/matheconlib",
+    "name": "MathEconLib",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Builds shared definitions for auctions, strategic games and market equilibrium.",
+    "scope": "One theorem gives conditions for an exchange market to clear even when a buyer has several equally good choices.",
+    "source": "https://github.com/matheconlib/matheconlib/blob/main/README.md",
+    "tags": [
+      "microeconomics",
+      "auctions",
+      "equilibrium"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/matheconlib/matheconlib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/matheconlib/matheconlib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "richardsondx/lean-climate-science",
+    "name": "Climate Science in Lean",
+    "group": "Natural sciences",
+    "domain": "Earth science",
+    "kind": "Reference library",
+    "summary": "Defines quantities used to model energy balance, carbon stocks and climate feedbacks.",
+    "scope": "The repository measures coverage against its own problem set, which includes definitions and representations of problem types.",
+    "source": "https://github.com/richardsondx/lean-climate-science/blob/main/README.md",
+    "tags": [
+      "climate",
+      "carbon",
+      "energy balance"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/richardsondx/lean-climate-science/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/richardsondx/lean-climate-science/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Verilean/sparkle",
+    "name": "Sparkle HDL",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Verified software",
+    "summary": "Describes digital circuits as Lean functions that can be simulated and compiled to SystemVerilog.",
+    "scope": "For supported circuits, a proof connects the source function to the compiler’s intermediate representation.",
+    "source": "https://github.com/Verilean/sparkle/blob/main/README.md",
+    "tags": [
+      "Circuit design",
+      "Verilog",
+      "Synthesis"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Verilean/sparkle/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Verilean/sparkle/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ValentinStrach/eu-law-lean",
+    "name": "EU Law Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Encodes selected compensation and time-limit rules.",
+    "scope": "Proves properties such as whether a longer delay can reduce compensation and compares versions at exact boundaries. Independent legal review is sparse.",
+    "source": "https://github.com/ValentinStrach/eu-law-lean",
+    "tags": [
+      "EU",
+      "compensation",
+      "deadlines"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/ValentinStrach/eu-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/ValentinStrach/eu-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "fractastical/leanbio",
+    "name": "LeanBio",
+    "group": "Natural sciences",
+    "domain": "Life sciences",
+    "kind": "Reference library",
+    "summary": "Organises proposed mathematical laws of biology across ecology, physiology and other disciplines.",
+    "scope": "A versioned registry links each statement to its source module and tracks contested and retired laws.",
+    "source": "https://github.com/fractastical/leanbio/blob/main/README.md",
+    "tags": [
+      "ecology",
+      "physiology",
+      "versioning"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/fractastical/leanbio/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/fractastical/leanbio/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "tribrach-dev/specpack-http",
+    "name": "Specpack HTTP",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Rule engine",
+    "summary": "Encodes HTTP status handling and retry limits as configurable rules.",
+    "scope": "Distinguishes configurable client defaults from protocol semantics and keeps nonstandard proxy codes separate.",
+    "source": "https://github.com/tribrach-dev/specpack-http",
+    "tags": [
+      "HTTP",
+      "retry logic"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/tribrach-dev/specpack-http/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/tribrach-dev/specpack-http/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "santiberis/lean-usmca",
+    "name": "USMCA in Lean",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Models selected rules from the North American trade agreement, including automotive origin requirements.",
+    "scope": "A simulator illustrates the encoded tests across six treaty chapters.",
+    "source": "https://github.com/santiberis/lean-usmca/blob/main/README.md",
+    "tags": [
+      "USMCA",
+      "trade",
+      "origin"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/santiberis/lean-usmca/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/santiberis/lean-usmca/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "1105623876/EthicsIR",
+    "name": "EthicsIR",
+    "group": "Society & culture",
+    "domain": "Philosophy",
+    "kind": "Formal theory",
+    "summary": "Assumes that prior involvement changes the burden of justifying intervention.",
+    "scope": "Constructs countermodels where the stated axiom does not force a ranking.",
+    "source": "https://github.com/1105623876/EthicsIR",
+    "tags": [
+      "ethics",
+      "justification"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "toolchain_url": "https://github.com/1105623876/EthicsIR/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "snu-causality-lab/open-causal-science",
+    "name": "Open Causal Science",
+    "group": "AI & statistics",
+    "domain": "Statistics",
+    "kind": "Reference library",
+    "summary": "Links causal inference papers to reusable proofs with explicit assumptions and source versions.",
+    "scope": "Its guides separate general results from checked examples and open questions about topics such as missing data and selection bias.",
+    "source": "https://github.com/snu-causality-lab/open-causal-science/blob/main/README.md",
+    "tags": [
+      "causal inference",
+      "missing data",
+      "graphical models"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/snu-causality-lab/open-causal-science/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Salt-555/verified-economics",
+    "name": "Verified Economics",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Pairs readable claims on trade, prices and money with formal statements and assumptions.",
+    "scope": "Useful for comparing which conclusions survive alternative premises.",
+    "source": "https://github.com/Salt-555/verified-economics",
+    "tags": [
+      "trade",
+      "markets"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Salt-555/verified-economics/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Salt-555/verified-economics/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "google-deepmind/formal-conjectures",
+    "name": "Formal Conjectures",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Benchmark",
+    "summary": "Translates mathematical conjectures into precise Lean statements for research and evaluation.",
+    "scope": "Many entries pose a question without supplying a proof, making statement accuracy especially important.",
+    "source": "https://github.com/google-deepmind/formal-conjectures/blob/main/README.md",
+    "tags": [
+      "DeepMind",
+      "open problems"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google-deepmind/formal-conjectures/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "toolchain_url": "https://github.com/google-deepmind/formal-conjectures/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "0hEve/lean-german-law",
+    "name": "German Federal Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks whether citations resolve inside a structural model of German legislation.",
+    "scope": "The model distinguishes sections, articles and annexes in consolidated federal texts.",
+    "source": "https://github.com/0hEve/lean-german-law/blob/main/README.md",
+    "tags": [
+      "Germany",
+      "statutes"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/0hEve/lean-german-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "toolchain_url": "https://github.com/0hEve/lean-german-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "0xAttrition/banks-group-manipulation",
+    "name": "Banks Set Manipulation",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Formal theory",
+    "summary": "Gives an existence proof that a coalition with strict rankings can manipulate the Banks voting rule in the stated sense.",
+    "scope": "A single voter cannot do the same.",
+    "source": "https://github.com/0xAttrition/banks-group-manipulation",
+    "tags": [
+      "elections",
+      "voting"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/0xAttrition/banks-group-manipulation/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/0xAttrition/banks-group-manipulation/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "alecgard/uk-law-as-lean",
+    "name": "UK Social Security",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Looks for rules that conflict in UK social security legislation.",
+    "scope": "A language model proposes rules from the prose, leaving the accuracy of extraction as a separate question.",
+    "source": "https://github.com/alecgard/uk-law-as-lean/blob/main/README.md",
+    "tags": [
+      "UK",
+      "benefits"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/alecgard/uk-law-as-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "alektebel/boe2lean",
+    "name": "boe2lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Translates articles of Spain’s Workers’ Statute into Lean and tracks which rules can be expressed precisely.",
+    "scope": "The labour law pilot publishes its design, evaluation notes and source links.",
+    "source": "https://github.com/alektebel/boe2lean/blob/main/README.md",
+    "tags": [
+      "Spain",
+      "employment"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/alektebel/boe2lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
+    "name": "Prime Number Theorem",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Develops proofs about how frequently primes occur and the size of the approximation error.",
+    "scope": "The roadmap also includes related results for primes in arithmetic progressions.",
+    "source": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/README.md",
+    "tags": [
+      "number theory",
+      "prime numbers"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "anachronisticmonk/QueryBridge",
+    "name": "QueryBridge",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Translates supported jq expressions over JSON into SQL over corresponding relational data.",
+    "scope": "The proof starts with a jq expression, so the model’s interpretation of a natural-language request remains a separate question.",
+    "source": "https://github.com/anachronisticmonk/QueryBridge/blob/main/README.md",
+    "tags": [
+      "Databases",
+      "SQL",
+      "JSON"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/anachronisticmonk/QueryBridge/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Arthur742Ramos/crawford-sobel-lean",
+    "name": "Crawford–Sobel",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Studies how a sender’s bias affects how much information reaches a receiver.",
+    "scope": "Asks how changing a prior shifts the largest conflict of interest compatible with a given number of distinct actions in a sender–receiver game.",
+    "source": "https://github.com/Arthur742Ramos/crawford-sobel-lean",
+    "tags": [
+      "game theory",
+      "communication"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Arthur742Ramos/crawford-sobel-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Arthur742Ramos/crawford-sobel-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Arthur742Ramos/investment-guarantees-lean",
+    "name": "Investment Guarantees",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Studies incentive-compatible payments when market participants can invest.",
+    "scope": "Formalises results from Algorithmic Mechanism Design With Investment, including when a payment rule can make truthful reporting optimal.",
+    "source": "https://github.com/Arthur742Ramos/investment-guarantees-lean",
+    "tags": [
+      "mechanism design",
+      "investment"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Arthur742Ramos/investment-guarantees-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Arthur742Ramos/investment-guarantees-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Arthur742Ramos/maskin-nash-implementation-lean",
+    "name": "Maskin’s Implementation Theorem",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Formal theory",
+    "summary": "Asks when the equilibrium outcomes of a game match the outcomes a collective decision rule prescribes.",
+    "scope": "The construction for three or more agents uses a monotonicity condition and a restriction on individual veto power.",
+    "source": "https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/README.md",
+    "tags": [
+      "institutions",
+      "game theory",
+      "social choice"
+    ],
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "toolchain_url": "https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Arthur742Ramos/private-forecast",
+    "name": "Private Forecast",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Formalises the incentive cost of reproducing outcomes across independent markets.",
+    "scope": "Separates the statements a reader audits from the library used to prove them.",
+    "source": "https://github.com/Arthur742Ramos/private-forecast",
+    "tags": [
+      "incentives",
+      "forecasts"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Arthur742Ramos/private-forecast/blob/claude/laughing-hypatia-940f8w/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/Arthur742Ramos/private-forecast/blob/claude/laughing-hypatia-940f8w/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Arthur742Ramos/roberts-theorem-lean",
+    "name": "Roberts’ Theorem",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Shows when a mechanism that rewards truthful reporting must choose by weighted scores plus fixed offsets.",
+    "scope": "The theorem assumes unrestricted valuations, at least three alternatives and a rule capable of selecting every alternative.",
+    "source": "https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/README.md",
+    "tags": [
+      "mechanism design",
+      "incentives",
+      "preferences"
+    ],
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0-rc2",
+    "toolchain_url": "https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "asouther4/lean-social-choice",
+    "name": "Social Choice Theory in Lean",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Formal theory",
+    "summary": "Formalises how individual preferences can be combined into collective choices.",
+    "scope": "The library presents a result from Amartya Sen on the existence of choice functions alongside Arrow’s impossibility theorem.",
+    "source": "https://github.com/asouther4/lean-social-choice/blob/master/README.md",
+    "tags": [
+      "voting",
+      "preferences",
+      "welfare"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ATOMSLab/LeanChemicalTheories",
+    "name": "Chemical Theories in Lean",
+    "group": "Natural sciences",
+    "domain": "Chemistry",
+    "kind": "Teaching",
+    "summary": "Uses the mathematics of adsorption to show how chemical assumptions become formal proofs.",
+    "scope": "A preserved Lean 3 snapshot accompanies the paper and includes the Langmuir adsorption model.",
+    "source": "https://github.com/ATOMSLab/LeanChemicalTheories/blob/main/README.md",
+    "tags": [
+      "Lean 3",
+      "adsorption",
+      "chemical engineering"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "benfavre/impots-lean",
+    "name": "Impôts Lean",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Connects French tax calculations to the legal provisions and administrative guidance behind them.",
+    "scope": "The authors track changes by law and compare the models with the BOFiP guidance corpus.",
+    "source": "https://github.com/benfavre/impots-lean/blob/main/README.md",
+    "tags": [
+      "France",
+      "taxation"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/benfavre/impots-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "toolchain_url": "https://github.com/benfavre/impots-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "bryanquocle/food-law-lean",
+    "name": "Food Law Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Checks which US federal regulations and exemptions apply to a food processor.",
+    "scope": "The model covers definitions and scope in three parts of the federal regulations.",
+    "source": "https://github.com/bryanquocle/food-law-lean/blob/main/README.md",
+    "tags": [
+      "United States",
+      "food regulation"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/bryanquocle/food-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/bryanquocle/food-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "CharlesHoskinson/defiformal",
+    "name": "DeFi Kernel",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Reference library",
+    "summary": "Models financial operations as composable steps with permissions and balance checks.",
+    "scope": "A deposit followed by a failed withdrawal illustrates why the model must specify what happens to the balance at every step.",
+    "source": "https://github.com/CharlesHoskinson/defiformal/blob/semantic-kernel-pivot/README.md",
+    "tags": [
+      "smart contracts",
+      "balances",
+      "transactions"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.33.0-rc2",
+    "toolchain_url": "https://github.com/CharlesHoskinson/defiformal/blob/semantic-kernel-pivot/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "chasenorman/verified-encodings-social-choice",
+    "name": "Verified Social Choice",
+    "group": "Society & culture",
+    "domain": "Society",
+    "kind": "Formal theory",
+    "summary": "Translates a question about incompatible voting requirements into a Boolean satisfiability problem.",
+    "scope": "The verification targets the translation used for one proposition in a voting theory paper, so readers can trace how the solver’s input was constructed.",
+    "source": "https://github.com/chasenorman/verified-encodings-social-choice/blob/main/README.md",
+    "tags": [
+      "elections",
+      "SAT",
+      "impossibility"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "CodeBBakGoSu/krlaw",
+    "name": "KrLaw",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Audits South Korean legislation and records confidence separately from the evidence behind each finding.",
+    "scope": "Readers can distinguish a proved reference failure from a suspected drafting mistake and inspect withdrawn findings.",
+    "source": "https://github.com/CodeBBakGoSu/krlaw",
+    "tags": [
+      "South Korea",
+      "statutes"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/CodeBBakGoSu/krlaw/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/CodeBBakGoSu/krlaw/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ColombanD/open-source-game-theory",
+    "name": "Open-Source Game Theory",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Studies how cooperation changes when agents can inspect one another’s programs and search for proofs about them.",
+    "scope": "One variant gives agents only a noisy signal about their opponents, so full and partial transparency can be compared.",
+    "source": "https://github.com/ColombanD/open-source-game-theory/blob/main/README.md",
+    "tags": [
+      "agents",
+      "cooperation",
+      "game theory"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "CoyStan/lean-mexican-law",
+    "name": "Mexican Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Maps 824 Mexican federal and state statutes and groups selected proofs into 20 modules.",
+    "scope": "Includes a public record of corrections that readers can audit.",
+    "source": "https://github.com/CoyStan/lean-mexican-law",
+    "tags": [
+      "Mexico",
+      "statutes"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/CoyStan/lean-mexican-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/CoyStan/lean-mexican-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "cslib-community/AlgoLib",
+    "name": "AlgoLib",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Reference library",
+    "summary": "Provides executable algorithms and reusable definitions that follow textbook formulations.",
+    "scope": "The library introduces computable representations of objects such as graphs alongside existing mathematical definitions.",
+    "source": "https://github.com/cslib-community/AlgoLib/blob/main/README.md",
+    "tags": [
+      "Graphs",
+      "Textbooks",
+      "Mathlib"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/cslib-community/AlgoLib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/cslib-community/AlgoLib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "cslib-community/fad",
+    "name": "Functional Algorithms Design",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Teaching",
+    "summary": "Reworks examples from Algorithm Design with Haskell as Lean programs and proofs.",
+    "scope": "The material spans greedy methods, divide and conquer, thinning, dynamic programming and exhaustive search.",
+    "source": "https://github.com/cslib-community/fad/blob/main/README.md",
+    "tags": [
+      "Textbooks",
+      "Functional programming",
+      "Dynamic programming"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/cslib-community/fad/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.0-rc1",
+    "toolchain_url": "https://github.com/cslib-community/fad/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "CyrusNuevoDia/lean-san-francisco-law",
+    "name": "San Francisco Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Tests city election rules against examples that combine time limits and exceptions.",
+    "scope": "An exception allowing a longer ballot digest can still leave the submission late.",
+    "source": "https://github.com/CyrusNuevoDia/lean-san-francisco-law/blob/main/README.md",
+    "tags": [
+      "United States",
+      "San Francisco",
+      "elections"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "toolchain_url": "https://github.com/CyrusNuevoDia/lean-san-francisco-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "DarthDanAmesh/CoK2010inLean4",
+    "name": "Kenya’s Constitution",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Formal theory",
+    "summary": "Expresses numerical requirements in Kenya’s 2010 Constitution as arithmetic statements.",
+    "scope": "The project links each encoded figure to a quotation in the pinned English text.",
+    "source": "https://github.com/DarthDanAmesh/CoK2010inLean4/blob/master/README.md",
+    "tags": [
+      "Kenya",
+      "constitution"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/DarthDanAmesh/CoK2010inLean4/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "dbolser/BioLean",
+    "name": "BioLean",
+    "group": "Natural sciences",
+    "domain": "Life sciences",
+    "kind": "Data audit",
+    "summary": "Connects biological claims to ontology terms and publication identifiers, then checks how the claims fit together.",
+    "scope": "A separate uncertainty score represents confidence in the evidence behind each argument.",
+    "source": "https://github.com/dbolser/BioLean/blob/main/README.md",
+    "tags": [
+      "evidence graphs",
+      "ontologies",
+      "uncertainty"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/dbolser/BioLean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "degrootruben/lean-dutch-law",
+    "name": "Dutch Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Computes which tagged references fail for each instrument.",
+    "scope": "The result depends on the source tags, so an untagged citation could escape the check.",
+    "source": "https://github.com/degrootruben/lean-dutch-law",
+    "tags": [
+      "Netherlands",
+      "citations"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/degrootruben/lean-dutch-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/degrootruben/lean-dutch-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "devitltduk/uk-tax-lean",
+    "name": "UK Tax & Benefits",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Computes UK tax and benefits for a model household in integer pence.",
+    "scope": "The 2026–27 scenarios include Scottish rates, pension relief and charitable giving.",
+    "source": "https://github.com/devitltduk/uk-tax-lean/blob/main/README.md",
+    "tags": [
+      "UK",
+      "households"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/devitltduk/uk-tax-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "dg996/dvns-law",
+    "name": "DVNS Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "The authors report 1,647 findings across Italian national and regional legislation, including references to repealed provisions.",
+    "scope": "The authors publish sampling limitations and warn that regional coverage varies.",
+    "source": "https://github.com/dg996/dvns-law",
+    "tags": [
+      "Italy",
+      "regional law"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/dg996/dvns-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/dg996/dvns-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "djcopp/nz-law-lean",
+    "name": "New Zealand Employment Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks links in New Zealand employment legislation using the official XML documents.",
+    "scope": "The scope is limited to the project’s selected employment law corpus.",
+    "source": "https://github.com/djcopp/nz-law-lean/blob/main/README.md",
+    "tags": [
+      "New Zealand",
+      "employment"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/djcopp/nz-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "dsyme/raft-lean-squad",
+    "name": "Raft Lean Squad",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Formal theory",
+    "summary": "Models how a Raft cluster maintains agreement as it elects leaders and appends entries.",
+    "scope": "The project separately tests whether parts of the Rust implementation match the Lean model.",
+    "source": "https://github.com/dsyme/raft-lean-squad/blob/main/formal-verification/REPORT.md",
+    "tags": [
+      "Distributed systems",
+      "Consensus",
+      "Rust"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/dsyme/raft-lean-squad/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "edu-ap/legal-lean",
+    "name": "LegalLean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Reference library",
+    "summary": "Represents obligations, evidence and exceptions in a shared vocabulary for legal reasoning.",
+    "scope": "A separate argument graph records how evidence supports or defeats a claim.",
+    "source": "https://github.com/edu-ap/legal-lean/blob/main/README.md",
+    "tags": [
+      "legal reasoning",
+      "evidence"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/edu-ap/legal-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "toolchain_url": "https://github.com/edu-ap/legal-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "elazarg/GameTheory",
+    "name": "Game Theory in Lean",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Models simultaneous and sequential games and includes algorithms for finding pure Nash equilibria.",
+    "scope": "Examples explain why mutual defection is an equilibrium in the prisoner’s dilemma and why matching pennies has no pure equilibrium.",
+    "source": "https://github.com/elazarg/GameTheory/blob/main/README.md",
+    "tags": [
+      "game theory",
+      "Nash equilibrium",
+      "algorithms"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/elazarg/GameTheory/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/elazarg/GameTheory/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "emad-ii/tfp",
+    "name": "The First Principle",
+    "group": "Society & culture",
+    "domain": "Philosophy",
+    "kind": "Formal theory",
+    "summary": "Formalises selected results about inference, probability and updating beliefs.",
+    "scope": "A companion notebook explores how two different mechanisms can predict identical observations.",
+    "source": "https://github.com/emad-ii/tfp",
+    "tags": [
+      "epistemology",
+      "probability"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "erikplato/phillib",
+    "name": "PhilLib",
+    "group": "Society & culture",
+    "domain": "Philosophy",
+    "kind": "Formal theory",
+    "summary": "Uses a small model inspired by Kant to ask whether a conceivable action can defeat its own purpose.",
+    "scope": "The experiment examines what extra assumptions connect the two tests and leaves a full reconstruction of Kant’s argument open.",
+    "source": "https://github.com/erikplato/phillib/blob/main/README.md",
+    "tags": [
+      "Kant",
+      "ethics",
+      "assumptions"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/erikplato/phillib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "evelynmitchell/sql_equiv",
+    "name": "SQL Equiv",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Formal theory",
+    "summary": "Provides a typed SQL evaluator and tools to prove that queries yield identical results across databases.",
+    "scope": "Its typed model rejects some comparisons between numbers and text that SQLite accepts.",
+    "source": "https://github.com/evelynmitchell/sql_equiv/blob/master/README.md",
+    "tags": [
+      "Databases",
+      "SQL",
+      "Query equivalence"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/evelynmitchell/sql_equiv/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0-rc2",
+    "toolchain_url": "https://github.com/evelynmitchell/sql_equiv/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "facebookresearch/ProvenChance",
+    "name": "ProvenChance",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Verified software",
+    "summary": "Connects executable samplers to distributions and numerical error bounds.",
+    "scope": "Includes Gumbel sampling and correction steps in speculative decoding.",
+    "source": "https://github.com/facebookresearch/ProvenChance",
+    "tags": [
+      "Meta",
+      "random sampling",
+      "LLMs"
+    ],
+    "license": "CC BY-NC 4.0",
+    "license_url": "https://github.com/facebookresearch/ProvenChance/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/facebookresearch/ProvenChance/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "formal-applied-math/formal-mathfin",
+    "name": "Formal MathFin",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Reference library",
+    "summary": "Covers mathematical results behind derivative pricing, portfolio choice and risk measurement.",
+    "scope": "One proof shows when a binomial model’s call price converges to the Black–Scholes price as the number of steps grows.",
+    "source": "https://github.com/formal-applied-math/formal-mathfin/blob/main/README.md",
+    "tags": [
+      "options",
+      "pricing",
+      "risk"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/formal-applied-math/formal-mathfin/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/formal-applied-math/formal-mathfin/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "formal-phylogenetics/lean4-phylo-statistics",
+    "name": "Phylogenetic Inference",
+    "group": "Natural sciences",
+    "domain": "Life sciences",
+    "kind": "Formal theory",
+    "summary": "Asks how much data it takes to recover an evolutionary tree and when inference can fail.",
+    "scope": "The collection covers model misspecification, conflicting gene trees and the limits of inference from finite samples.",
+    "source": "https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/README.md",
+    "tags": [
+      "evolution",
+      "phylogenetics",
+      "sample complexity"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "toolchain_url": "https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "FormalChem/FormalChem",
+    "name": "FormalChem",
+    "group": "Natural sciences",
+    "domain": "Chemistry",
+    "kind": "Reference library",
+    "summary": "Organises reusable proofs in chemistry around a common mathematical library called ChemPaperLib.",
+    "scope": "The registry distinguishes completed proofs from entries where only the statement has been audited.",
+    "source": "https://github.com/FormalChem/FormalChem/blob/main/README.md",
+    "tags": [
+      "chemical theory",
+      "proof catalogue",
+      "Mathlib"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/FormalChem/FormalChem/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/FormalChem/FormalChem/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "fractastical/delphi",
+    "name": "DELPHI",
+    "group": "Natural sciences",
+    "domain": "Life sciences",
+    "kind": "Data audit",
+    "summary": "Connects source-cited biological claims in a graph that software agents can query.",
+    "scope": "The project uses Lean proofs for mathematical claims and separately records empirical tests against public data.",
+    "source": "https://github.com/fractastical/delphi/blob/main/README.md",
+    "tags": [
+      "knowledge graphs",
+      "MCP",
+      "evidence"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "gametheoryinlean/EconCSLib",
+    "name": "EconCSLib",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Connects game theory, fair division, matching and auctions in a shared library for computational economics.",
+    "scope": "Its companion guide distinguishes results already formalised from concepts still awaiting proofs.",
+    "source": "https://github.com/gametheoryinlean/EconCSLib/blob/main/README.md",
+    "tags": [
+      "matching",
+      "fair division",
+      "auctions"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/gametheoryinlean/EconCSLib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/gametheoryinlean/EconCSLib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "gecrooks/PhysicsAI",
+    "name": "PhysicsAI",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Formal theory",
+    "summary": "Pairs theoretical physics papers with Lean proofs and numerical checks.",
+    "scope": "One study examines which distributions of entropy production satisfy the detailed fluctuation theorem.",
+    "source": "https://github.com/gecrooks/PhysicsAI/blob/main/README.md",
+    "tags": [
+      "thermodynamics",
+      "entropy",
+      "numerical checks"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/gecrooks/PhysicsAI/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "GustavFredrikson/lean-swedish-law",
+    "name": "Swedish Statute Book",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks citations across the Swedish statute book against provisions still in force.",
+    "scope": "When a target has been repealed, legal interpretation is still needed to assess the effect.",
+    "source": "https://github.com/GustavFredrikson/lean-swedish-law/blob/main/README.md",
+    "tags": [
+      "Sweden",
+      "repeals"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/GustavFredrikson/lean-swedish-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/GustavFredrikson/lean-swedish-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "haraldschilly/austrian-law-lean",
+    "name": "Austrian Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Checks Austrian statutes for conflicts, missing cases and exceptions that can never apply.",
+    "scope": "An open legal question can stay open in the model.",
+    "source": "https://github.com/haraldschilly/austrian-law-lean",
+    "tags": [
+      "Austria",
+      "statutory exceptions"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/haraldschilly/austrian-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "toolchain_url": "https://github.com/haraldschilly/austrian-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "hristovassilev/lean-montreal-law",
+    "name": "Montréal Bylaws",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Examines how municipal bylaws assign fines and define eligibility.",
+    "scope": "The project uses Python for a catalogue audit and translates selected provisions on nine subjects into Lean.",
+    "source": "https://github.com/hristovassilev/lean-montreal-law/blob/main/README.md",
+    "tags": [
+      "Canada",
+      "municipal law"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/hristovassilev/lean-montreal-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "toolchain_url": "https://github.com/hristovassilev/lean-montreal-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "iasakura/lean-yjs",
+    "name": "Lean Yjs",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Formal theory",
+    "summary": "Proves when two replicas of a collaboratively edited sequence converge despite different edit orders.",
+    "scope": "Both replicas must receive the same operations in an order that respects causal dependencies.",
+    "source": "https://github.com/iasakura/lean-yjs/blob/main/README.md",
+    "tags": [
+      "Collaborative editing",
+      "CRDT",
+      "Distributed systems"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/iasakura/lean-yjs/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.26.0-rc2",
+    "toolchain_url": "https://github.com/iasakura/lean-yjs/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "jdhart81/ecolib",
+    "name": "EcoLib",
+    "group": "Natural sciences",
+    "domain": "Life sciences",
+    "kind": "Reference library",
+    "summary": "Collects mathematical results from conservation science in a reusable Lean library.",
+    "scope": "A companion benchmark removes the proofs so researchers can test whether AI systems can reconstruct them.",
+    "source": "https://github.com/jdhart81/ecolib/blob/main/README.md",
+    "tags": [
+      "conservation",
+      "ecology",
+      "benchmark"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/jdhart81/ecolib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/jdhart81/ecolib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "jnmarti/lean-tax-sv",
+    "name": "El Salvador Tax Code",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Reference library",
+    "summary": "Represents six titles of a historical compilation of El Salvador’s tax code.",
+    "scope": "An article index retains repealed items so readers can trace the source structure.",
+    "source": "https://github.com/jnmarti/lean-tax-sv/blob/main/README.md",
+    "tags": [
+      "El Salvador",
+      "tax code"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/jnmarti/lean-tax-sv/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "jonbaldie/nietzsche",
+    "name": "Nietzsche in Lean",
+    "group": "Society & culture",
+    "domain": "Humanities",
+    "kind": "Formal theory",
+    "summary": "Pairs models of Nietzsche’s philosophical arguments with bibliographic records for 26 selected works.",
+    "scope": "The project separates checks on chronology and titles from deductions about concepts such as eternal recurrence and perspectivism.",
+    "source": "https://github.com/jonbaldie/nietzsche/blob/main/README.md",
+    "tags": [
+      "philosophy",
+      "bibliography",
+      "Nietzsche"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/jonbaldie/nietzsche/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "JUCK-Kurohasu/law-jp-lean",
+    "name": "Japanese Law Kernel",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks relationships among Japanese statutes retrieved from the e-Gov API.",
+    "scope": "Generated legislative data and a handwritten checking library can be inspected separately.",
+    "source": "https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/README.md",
+    "tags": [
+      "Japan",
+      "citations"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "jxia3/formal-quantization",
+    "name": "Formal Quantization",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Formal theory",
+    "summary": "Bounds how far a neural network’s outputs can move after rounding its weights to lower precision.",
+    "scope": "The proofs model exact rational arithmetic, while the experiments use finite precision.",
+    "source": "https://github.com/jxia3/formal-quantization/blob/main/README.md",
+    "tags": [
+      "Quantization",
+      "Neural networks",
+      "Error bounds"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/jxia3/formal-quantization/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "kalbornoz-vibe/br-tax-lean",
+    "name": "Brazilian Tax Reform",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Parses legislation into stable nodes, uses an LLM to triage candidates and models selected calculations in integer cents.",
+    "scope": "Searches examples before proving general statements.",
+    "source": "https://github.com/kalbornoz-vibe/br-tax-lean",
+    "tags": [
+      "Brazil",
+      "consumption tax"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/kalbornoz-vibe/br-tax-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.16.0",
+    "toolchain_url": "https://github.com/kalbornoz-vibe/br-tax-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "l0cka/lean-aus-law",
+    "name": "Australian Commonwealth Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Audits the structure of Australian federal legislation using official compilations.",
+    "scope": "The project distinguishes principal acts, regulations and other legislative instruments.",
+    "source": "https://github.com/l0cka/lean-aus-law/blob/main/README.md",
+    "tags": [
+      "Australia",
+      "federal law"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.16.0",
+    "toolchain_url": "https://github.com/l0cka/lean-aus-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lean-cn-law/lean-cn-law",
+    "name": "Lean China Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Combines broad checks on statutes with selected executable models.",
+    "scope": "Looks for sudden jumps in outcomes when inputs cross a boundary and tests proposed changes.",
+    "source": "https://github.com/lean-cn-law/lean-cn-law/blob/main/README_EN.md",
+    "tags": [
+      "China",
+      "thresholds"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LeanEconomics/InternationalEconomics",
+    "name": "International Economics",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Reconstructs models of cross-border trade, sovereign borrowing and exchange rates from Obstfeld and Rogoff.",
+    "scope": "The capital markets chapter explores how a government’s reputation can affect its incentives to repay debt.",
+    "source": "https://github.com/LeanEconomics/InternationalEconomics/blob/main/README.md",
+    "tags": [
+      "trade",
+      "sovereign debt",
+      "exchange rates"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LeanEconomics/InternationalEconomics/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LeanEconomics/LeanEconomics",
+    "name": "LeanEconomics",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Formal theory",
+    "summary": "Studies when a market with households facing uncertain earnings has a unique equilibrium interest rate.",
+    "scope": "Its Aiyagari model uses log utility and no borrowing, and the convergence proof concerns the mathematical algorithm rather than floating-point code.",
+    "source": "https://github.com/LeanEconomics/LeanEconomics/blob/main/README.md",
+    "tags": [
+      "macroeconomics",
+      "households",
+      "convergence"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LeanEconomics/LeanEconomics/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.34.0",
+    "toolchain_url": "https://github.com/LeanEconomics/LeanEconomics/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LeanEconomics/MonetaryEconomics",
+    "name": "Monetary Economics",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Connects Lean proofs about inflation and monetary policy to the equations in macroeconomics textbooks.",
+    "scope": "Chapter guides record corrections to printed results and give the assumptions behind each model.",
+    "source": "https://github.com/LeanEconomics/MonetaryEconomics/blob/main/README.md",
+    "tags": [
+      "inflation",
+      "textbooks",
+      "monetary policy"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LeanEconomics/MonetaryEconomics/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LeanMachineLearning/LML",
+    "name": "Lean Machine Learning",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Reference library",
+    "summary": "Collects reviewed definitions and foundational theorems for machine learning research.",
+    "scope": "The maintainers distinguish this curated core from the faster-growing AI-generated companion library, LMLExplore.",
+    "source": "https://github.com/LeanMachineLearning/LML/blob/main/README.md",
+    "tags": [
+      "Machine learning",
+      "Learning theory"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LeanMachineLearning/LML/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "toolchain_url": "https://github.com/LeanMachineLearning/LML/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/lean-perfectoid-spaces",
+    "name": "Perfectoid Spaces",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Translates the definition of a perfectoid space into Lean’s type system.",
+    "scope": "The historical project focuses on the definitions and the underlying mathematical infrastructure.",
+    "source": "https://github.com/leanprover-community/lean-perfectoid-spaces/blob/master/README.md",
+    "tags": [
+      "geometry",
+      "Lean 3"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/lean-perfectoid-spaces/blob/master/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/lean4-metaprogramming-book",
+    "name": "Metaprogramming in Lean",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Teaching",
+    "summary": "Teaches how to write programs that inspect expressions and automate proofs in Lean.",
+    "scope": "Examples in the companion repository illustrate tactics and the internals of proof construction.",
+    "source": "https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/README.md",
+    "tags": [
+      "tactics",
+      "tutorial"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "toolchain_url": "https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/mathematics_in_lean",
+    "name": "Mathematics in Lean",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Teaching",
+    "summary": "Pairs a mathematics textbook with interactive exercises in the Lean editor.",
+    "scope": "Readers work with Mathlib definitions as they learn to construct proofs.",
+    "source": "https://github.com/leanprover-community/mathematics_in_lean/blob/master/README.md",
+    "tags": [
+      "tutorial",
+      "exercises"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/mathematics_in_lean/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.34.0",
+    "toolchain_url": "https://github.com/leanprover-community/mathematics_in_lean/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover-community/mathlib4",
+    "name": "Mathlib",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Reference library",
+    "summary": "Provides the shared mathematical definitions and theorems used by many Lean 4 projects.",
+    "scope": "Its scope ranges from basic data structures to advanced algebra and analysis.",
+    "source": "https://github.com/leanprover-community/mathlib4/blob/master/README.md",
+    "tags": [
+      "foundations",
+      "library"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/mathlib4/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "toolchain_url": "https://github.com/leanprover-community/mathlib4/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leanprover/cslib",
+    "name": "CSLib",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Reference library",
+    "summary": "Develops shared foundations for computer science and software verification in Lean.",
+    "scope": "Its reusable definitions and interfaces let separate formalisation projects build on common concepts.",
+    "source": "https://github.com/leanprover/cslib/blob/main/README.md",
+    "tags": [
+      "Computer science",
+      "Formal methods",
+      "Lean 4"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover/cslib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc2",
+    "toolchain_url": "https://github.com/leanprover/cslib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "leloykun/steepest-descent-lean",
+    "name": "Steepest Descent",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Formal theory",
+    "summary": "Derives convergence bounds for steepest descent and relates them to training hyperparameters.",
+    "scope": "The author investigates choices of norm and batch size and invites review of the formal assumptions.",
+    "source": "https://github.com/leloykun/steepest-descent-lean/blob/main/README.md",
+    "tags": [
+      "Optimisation",
+      "Machine learning",
+      "Convergence"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/leloykun/steepest-descent-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lexifina/lean-africa-law",
+    "name": "African Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Represents dated provisions from multiple African jurisdictions in a common model.",
+    "scope": "Checks include whether national copies of a regional text agree with the shared version.",
+    "source": "https://github.com/lexifina/lean-africa-law/blob/main/README.md",
+    "tags": [
+      "Africa",
+      "regional law"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/lexifina/lean-africa-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/lexifina/lean-africa-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lexifina/lean-brazil-law",
+    "name": "Brazilian Federal Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Tracks citations that became stale when amendments changed numbering.",
+    "scope": "The authors highlight two constitutional references to paragraphs that were renumbered.",
+    "source": "https://github.com/lexifina/lean-brazil-law",
+    "tags": [
+      "Brazil",
+      "constitution"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/lexifina/lean-brazil-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/lexifina/lean-brazil-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lexifina/lean-romania-law",
+    "name": "Romanian Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Distinguishes a repealed provision from a referenced act for which no consolidated text was available.",
+    "scope": "The latter is counted but left unchecked.",
+    "source": "https://github.com/lexifina/lean-romania-law",
+    "tags": [
+      "Romania",
+      "consolidation"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/lexifina/lean-romania-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/lexifina/lean-romania-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "LightLikeProject/lightlike",
+    "name": "Lightlike",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Reference library",
+    "summary": "Brings together mathematical results behind quantum gravity, including spin foams and the geometry of general relativity.",
+    "scope": "The catalogue distinguishes proved results, conditional proofs and open targets, and flags gaps in source attribution.",
+    "source": "https://github.com/LightLikeProject/lightlike/blob/main/README.md",
+    "tags": [
+      "quantum gravity",
+      "relativity",
+      "geometry"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/LightLikeProject/lightlike/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/LightLikeProject/lightlike/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "lszoszk/iccpr-lean",
+    "name": "ICCPR in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Compares five authentic language versions of the International Covenant on Civil and Political Rights.",
+    "scope": "The model also records restrictions on rights and the Article 4 derogation register.",
+    "source": "https://github.com/lszoszk/iccpr-lean/blob/main/README.md",
+    "tags": [
+      "human rights",
+      "treaties"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/lszoszk/iccpr-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "toolchain_url": "https://github.com/lszoszk/iccpr-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "madeyexz/taiwan-law-lean",
+    "name": "Taiwan’s Constitution",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Models successive versions of temporary provisions and additional articles.",
+    "scope": "A date query shows which provisions apply in the reconstructed timeline.",
+    "source": "https://github.com/madeyexz/taiwan-law-lean",
+    "tags": [
+      "Taiwan",
+      "constitutional history"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/madeyexz/taiwan-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "marekkowalczyk/polish-law-lean",
+    "name": "PolishLawLean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Represents formal prerequisites for Polish civil procedure alongside published court decisions.",
+    "scope": "Hypothetical cases illustrate which conditions can be evaluated directly.",
+    "source": "https://github.com/marekkowalczyk/polish-law-lean/blob/main/README.md",
+    "tags": [
+      "Poland",
+      "civil procedure"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/marekkowalczyk/polish-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "toolchain_url": "https://github.com/marekkowalczyk/polish-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "maria-rcks/chiLEAN",
+    "name": "chiLEAN",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Reconstructs changes to Chile’s Constitution by replaying the amendments since 1980.",
+    "scope": "Checking the resulting sequence of texts reveals how much wording each reform changed.",
+    "source": "https://github.com/maria-rcks/chiLEAN/blob/main/README.md",
+    "tags": [
+      "Chile",
+      "constitutional history"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/maria-rcks/chiLEAN/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/maria-rcks/chiLEAN/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "matanyall/lean-ketubah",
+    "name": "Lean Ketubah",
+    "group": "Society & culture",
+    "domain": "Humanities",
+    "kind": "Rule engine",
+    "summary": "Models a Jewish marriage contract, including payment bounds, witnesses and dates.",
+    "scope": "Edge cases cover leap years and invalid witnesses. The optional module adds engagement conditions.",
+    "source": "https://github.com/matanyall/lean-ketubah",
+    "tags": [
+      "contracts",
+      "Jewish law"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/matanyall/lean-ketubah/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/matanyall/lean-ketubah/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Mati46p/pl-law-verify",
+    "name": "PL Law Verify",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Builds a hierarchy of Polish statutory provisions from parliamentary records and checks it for inconsistencies.",
+    "scope": "The authors distinguish proving consequences from checking the initial classification of each norm.",
+    "source": "https://github.com/Mati46p/pl-law-verify/blob/main/README.md",
+    "tags": [
+      "Poland",
+      "statutes"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/Mati46p/pl-law-verify/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Mati46p/pl-law-verify/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "mfurkanakinci/lean-turkish-law",
+    "name": "Turkish Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Pairs a graph of Turkish statutory references with executable legal calculations.",
+    "scope": "The project separates formal verification experiments from its broader citation audit.",
+    "source": "https://github.com/mfurkanakinci/lean-turkish-law/blob/main/README.md",
+    "tags": [
+      "Türkiye",
+      "calculators"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/mfurkanakinci/lean-turkish-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/mfurkanakinci/lean-turkish-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "michalasobczak/nomystria-polskie-prawo-lean",
+    "name": "Nomystria",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks references across the Constitution and 1,176 statutes in a 5 November 2026 snapshot.",
+    "scope": "The project separately records Claude’s analysis and GPT’s review of references.",
+    "source": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean",
+    "tags": [
+      "Poland",
+      "cross-references",
+      "AI review"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "microchipgnu/portugalean",
+    "name": "Portugalean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Assigns stable identifiers down to article subdivisions.",
+    "scope": "Checks missing and repealed targets in Lean, then compares findings with the published acts.",
+    "source": "https://github.com/microchipgnu/portugalean",
+    "tags": [
+      "Portugal",
+      "codes"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/microchipgnu/portugalean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/microchipgnu/portugalean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "MiquelNoguerAlonso/Formal-Verification",
+    "name": "US Equity Market Microstructure",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Rule engine",
+    "summary": "Models how exchange rules allocate trades among competing orders in US equity markets.",
+    "scope": "A companion study asks which features of the allocation rules can be inferred from the observations a researcher has.",
+    "source": "https://github.com/MiquelNoguerAlonso/Formal-Verification/blob/main/README.md",
+    "tags": [
+      "order books",
+      "market design",
+      "auctions"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/MiquelNoguerAlonso/Formal-Verification/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "mit-pdos/xv6iris",
+    "name": "xv6iris",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Reasons about compiled instructions in the xv6 operating system and its user programs.",
+    "scope": "The model includes registers, memory, disk devices and a power cut followed by a reboot.",
+    "source": "https://github.com/mit-pdos/xv6iris/blob/lean/README.md",
+    "tags": [
+      "Operating systems",
+      "RISC-V",
+      "Separation logic"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/mit-pdos/xv6iris/blob/lean/LICENSE",
+    "toolchain": "leanprover/lean4:v4.32.2",
+    "toolchain_url": "https://github.com/mit-pdos/xv6iris/blob/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "nikhgarg/AppliedModelingLib",
+    "name": "AppliedModelingLib",
+    "group": "Economics & finance",
+    "domain": "Economics",
+    "kind": "Reference library",
+    "summary": "Helps researchers translate economics papers into Lean and review the resulting proofs.",
+    "scope": "A review dashboard separates proof checking from the question of whether a translation captures the paper’s claims.",
+    "source": "https://github.com/nikhgarg/AppliedModelingLib/blob/main/README.md",
+    "tags": [
+      "research papers",
+      "AI assistance",
+      "review"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/nikhgarg/AppliedModelingLib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.30.0-rc2",
+    "toolchain_url": "https://github.com/nikhgarg/AppliedModelingLib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "nlaanait/us-tax-lean",
+    "name": "US Tax Lean",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Pairs a model of IRC §351 with a JSON evaluator, an inventory of statutory clauses and mutation tests.",
+    "scope": "The project tracks incomplete coverage explicitly.",
+    "source": "https://github.com/nlaanait/us-tax-lean",
+    "tags": [
+      "US",
+      "corporate tax"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/nlaanait/us-tax-lean/blob/main/LICENSE.md",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/nlaanait/us-tax-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "oe-parks/Blossom",
+    "name": "Edmonds’ Blossom",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Formal theory",
+    "summary": "Explores how to find the largest possible set of disjoint edges in a graph.",
+    "scope": "The project marks open proof obligations, including whether shrinking a blossom preserves the required matching property.",
+    "source": "https://github.com/oe-parks/Blossom/blob/main/README.md",
+    "tags": [
+      "Graph theory",
+      "Matching",
+      "Work in progress"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "toolchain_url": "https://github.com/oe-parks/Blossom/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ok-co/pllex",
+    "name": "pllex",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Converts Polish statutory text into typed duties, permissions and prohibitions.",
+    "scope": "A renderer turns structured model output into Lean data for a separately written conflict check.",
+    "source": "https://github.com/ok-co/pllex/blob/main/README.md",
+    "tags": [
+      "Poland",
+      "labour law",
+      "AI extraction"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/ok-co/pllex/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "opencompl/lean-mlir",
+    "name": "Lean MLIR",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Reference library",
+    "summary": "Helps compiler developers prove that local rewrites preserve the meaning of programs.",
+    "scope": "It models intermediate code where each variable is assigned once and connects that theory to MLIR tooling.",
+    "source": "https://github.com/opencompl/lean-mlir/blob/main/README.md",
+    "tags": [
+      "Compilers",
+      "Optimisation",
+      "Program semantics"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/opencompl/lean-mlir/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:nightly-2025-12-01",
+    "toolchain_url": "https://github.com/opencompl/lean-mlir/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "openvm-org/openvm-fv",
+    "name": "OpenVM",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Verified software",
+    "summary": "Checks whether OpenVM’s arithmetic circuits implement the intended RISC-V instructions.",
+    "scope": "The project covers 45 RV32IM instructions with circuits extracted from OpenVM version 2.0.0.",
+    "source": "https://github.com/openvm-org/openvm-fv/blob/main/README.md",
+    "tags": [
+      "RISC-V",
+      "Zero knowledge",
+      "Virtual machines"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.26.0",
+    "toolchain_url": "https://github.com/openvm-org/openvm-fv/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "peyton-thalman/retirement-tax-proofs",
+    "name": "Retirement Tax Proofs",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Formal theory",
+    "summary": "Identifies where overlapping US tax rules can create sharp increases in a retiree’s marginal rate.",
+    "scope": "A theorem covers households within a stated range of the 2026 model.",
+    "source": "https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/README.md",
+    "tags": [
+      "United States",
+      "retirement"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "pragyaangaur/BNS-Lean-Check",
+    "name": "BNS Lean Check",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks how India’s criminal code links definitions, sections and penalty clauses.",
+    "scope": "One test asks whether every provision in a given list actually states a penalty.",
+    "source": "https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/README.md",
+    "tags": [
+      "India",
+      "criminal law"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "PrototypeVersions/PhilosophyInLean",
+    "name": "Philosophy in Lean",
+    "group": "Society & culture",
+    "domain": "Philosophy",
+    "kind": "Teaching",
+    "summary": "Lets readers remove premises from philosophical arguments to see which conclusions still follow.",
+    "scope": "Examples include Fitch’s paradox of knowability and van Inwagen’s argument about free will.",
+    "source": "https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/README.md",
+    "tags": [
+      "free will",
+      "logic",
+      "countermodels"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "pzauner/eu-law-lean",
+    "name": "EU Law in German",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Turns selected European Union provisions into definitions and proofs of their consequences.",
+    "scope": "Quotations are compared with the official German text, an additional check on transcription.",
+    "source": "https://github.com/pzauner/eu-law-lean/blob/main/README.md",
+    "tags": [
+      "EU",
+      "legislation",
+      "German"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/pzauner/eu-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/pzauner/eu-law-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "richardsondx/lean-canadian-law",
+    "name": "Canadian Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Parses English and French federal acts and regulations, keeping repealed sections visible.",
+    "scope": "Checks whether references resolve within the encoded structure. Translation equivalence is a separate question.",
+    "source": "https://github.com/richardsondx/lean-canadian-law",
+    "tags": [
+      "Canada",
+      "bilingual law"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.23.0",
+    "toolchain_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "richardsondx/lean-geophysics-climate",
+    "name": "Geophysics in Lean",
+    "group": "Natural sciences",
+    "domain": "Earth science",
+    "kind": "Formal theory",
+    "summary": "Checks scaling relationships in simple models of magnetic fields, geothermal gradients and climate response.",
+    "scope": "The dipole model gives an eightfold drop in field strength when distance doubles, while several larger models remain statements only.",
+    "source": "https://github.com/richardsondx/lean-geophysics-climate/blob/main/README.md",
+    "tags": [
+      "geophysics",
+      "magnetism",
+      "scaling"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/richardsondx/lean-geophysics-climate/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/richardsondx/lean-geophysics-climate/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Robby955/FormalSLT",
+    "name": "FormalSLT",
+    "group": "AI & statistics",
+    "domain": "AI",
+    "kind": "Formal theory",
+    "summary": "Studies how much confidence to place in measured model error after model selection or repeated evaluation.",
+    "scope": "Results cover PAC-Bayes bounds and confidence sequences, each with its own sampling assumptions.",
+    "source": "https://github.com/Robby955/FormalSLT/blob/main/README.md",
+    "tags": [
+      "Learning theory",
+      "Generalisation",
+      "Statistics"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/Robby955/FormalSLT/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.32.2",
+    "toolchain_url": "https://github.com/Robby955/FormalSLT/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "rodolfor-s/lean-quinfo-lectures",
+    "name": "Quantum Information Lectures",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Teaching",
+    "summary": "Pairs quantum information lectures with Lean demonstrations and student projects.",
+    "scope": "The repository includes the course materials and an executable that builds the slides from source.",
+    "source": "https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/README.md",
+    "tags": [
+      "quantum information",
+      "lectures",
+      "education"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.0",
+    "toolchain_url": "https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "roigecode/formal-quant",
+    "name": "Formal Quant",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Formal theory",
+    "summary": "Tracks how a financial policy passes evaluation and which exact program is then authorised to run.",
+    "scope": "The proofs cover finite sequences of events in a reference model, while a separate Rust service is tested independently.",
+    "source": "https://github.com/roigecode/formal-quant/blob/main/README.md",
+    "tags": [
+      "governance",
+      "model risk",
+      "authorisation"
+    ],
+    "license": "See licence",
+    "license_url": "https://github.com/roigecode/formal-quant/blob/main/LICENSE",
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "sachsmc/causaloptim-lean",
+    "name": "CausalOptim",
+    "group": "AI & statistics",
+    "domain": "Statistics",
+    "kind": "Formal theory",
+    "summary": "Formalises a method for bounding causal effects when observed data cannot determine a single answer.",
+    "scope": "Its theorem map follows the research paper behind the causaloptim R package and identifies the relevant Lean files.",
+    "source": "https://github.com/sachsmc/causaloptim-lean/blob/main/README.md",
+    "tags": [
+      "causal inference",
+      "partial identification",
+      "linear programming"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/sachsmc/causaloptim-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.31.0",
+    "toolchain_url": "https://github.com/sachsmc/causaloptim-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "santiberis/godel-americas",
+    "name": "Gödel Americas",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Formal theory",
+    "summary": "Compares constitutional amendment procedures through a model of political transitions.",
+    "scope": "Voting thresholds and term limits are explicit choices in each constitutional model.",
+    "source": "https://github.com/santiberis/godel-americas/blob/master/README.md",
+    "tags": [
+      "Americas",
+      "constitutional design"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/santiberis/godel-americas/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/santiberis/godel-americas/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Seinarukiro2/lean-token",
+    "name": "Lean Token",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Models 28 token instructions and compares fixed and random scenarios against the existing program.",
+    "scope": "The proofs apply to the model. The link to the original binary is tested.",
+    "source": "https://github.com/Seinarukiro2/lean-token",
+    "tags": [
+      "Solana",
+      "token program"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Seinarukiro2/lean-token/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Seinarukiro2/lean-token/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "ShirleyLIYuxin/Lean4PHYS",
+    "name": "Lean4PHYS",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Benchmark",
+    "summary": "Tests whether language models can solve university physics problems in Lean.",
+    "scope": "LeanPhysBench contains 200 theorem statements drawn from textbooks and competitions, alongside a library of physical units.",
+    "source": "https://github.com/ShirleyLIYuxin/Lean4PHYS/blob/main/README.md",
+    "tags": [
+      "LLM evaluation",
+      "units",
+      "physics education"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": null,
+    "toolchain_url": null,
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "starkbbk/lean-quorum",
+    "name": "Lean Quorum",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Formal theory",
+    "summary": "Studies when two groups of voters must agree even if some participants misbehave.",
+    "scope": "An executable vote collector tracks an invariant across finite sequences of inputs.",
+    "source": "https://github.com/starkbbk/lean-quorum/blob/main/README.md",
+    "tags": [
+      "Consensus",
+      "Byzantine faults",
+      "Distributed systems"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/starkbbk/lean-quorum/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.33.0-rc1",
+    "toolchain_url": "https://github.com/starkbbk/lean-quorum/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "substratum-labs/harmonia",
+    "name": "Harmonia",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Reference library",
+    "summary": "Provides building blocks for modelling distributed systems with delayed messages and restarts.",
+    "scope": "A three-node example shows why votes must survive restarts to prevent conflicting leadership certificates.",
+    "source": "https://github.com/substratum-labs/harmonia/blob/main/README.md",
+    "tags": [
+      "Distributed systems",
+      "Crash recovery",
+      "Consensus"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/substratum-labs/harmonia/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/substratum-labs/harmonia/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "succinctlabs/sp1-lean",
+    "name": "SP1 Hypercube",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Formal theory",
+    "summary": "Proves that rows satisfying a circuit’s constraints compute the expected RISC-V result.",
+    "scope": "The authors identify unfinished proofs in the reverse direction, where a valid result must satisfy the constraints.",
+    "source": "https://github.com/succinctlabs/sp1-lean/blob/main/README.md",
+    "tags": [
+      "Zero knowledge",
+      "RISC-V",
+      "Circuits"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/succinctlabs/sp1-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "swissspidy/lean-ch-law",
+    "name": "Swiss Federal Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Audits Swiss federal legislation and sends suspected errors through individual review.",
+    "scope": "The project reports coverage at the level of acts and publishes an explorer for its findings.",
+    "source": "https://github.com/swissspidy/lean-ch-law/blob/main/README.md",
+    "tags": [
+      "Switzerland",
+      "statutes"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/swissspidy/lean-ch-law/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/swissspidy/lean-ch-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "tajo48/lean-pl-konstytucja",
+    "name": "Polish Constitution",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Turns the text of Poland’s 1997 Constitution into data for checking its internal references.",
+    "scope": "The audit is confined to the encoded constitutional text.",
+    "source": "https://github.com/tajo48/lean-pl-konstytucja/blob/main/README.md",
+    "tags": [
+      "Poland",
+      "constitution"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/tajo48/lean-pl-konstytucja/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/tajo48/lean-pl-konstytucja/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "TankTechnology/CLRS-Lean",
+    "name": "CLRS Lean",
+    "group": "Computing",
+    "domain": "Algorithms",
+    "kind": "Teaching",
+    "summary": "Pairs selected chapters of Introduction to Algorithms with executable definitions and proofs.",
+    "scope": "Chapter guides connect correctness arguments with invariants and bounds on computational cost.",
+    "source": "https://github.com/TankTechnology/CLRS-Lean/blob/main/README.md",
+    "tags": [
+      "Textbooks",
+      "Complexity",
+      "Algorithms"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.32.0-rc1",
+    "toolchain_url": "https://github.com/TankTechnology/CLRS-Lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "team-mirai/jp-law-lean",
+    "name": "Team Mirai · Japanese Law",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Checks cited provisions in a snapshot of nearly 9,000 Japanese legal instruments.",
+    "scope": "Models review possible wording problems separately from the Lean reference checks.",
+    "source": "https://github.com/team-mirai/jp-law-lean/blob/main/README.md",
+    "tags": [
+      "Japan",
+      "e-Gov"
+    ],
+    "license": "AGPL",
+    "license_url": "https://github.com/team-mirai/jp-law-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/team-mirai/jp-law-lean/blob/main/lean/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "teorth/equational_theories",
+    "name": "Equational Theories",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Maps which simple algebraic identities imply one another.",
+    "scope": "A counterexample can rule out an implication, while a deduction can establish it for every structure in scope.",
+    "source": "https://github.com/teorth/equational_theories/blob/main/README.md",
+    "tags": [
+      "algebra",
+      "counterexamples"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/teorth/equational_theories/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.29.1",
+    "toolchain_url": "https://github.com/teorth/equational_theories/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "teorth/pfr",
+    "name": "Polynomial Freiman–Ruzsa",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Formal theory",
+    "summary": "Formalises a proof of Marton’s conjecture about the structure of sets with small sumsets.",
+    "scope": "The development uses inequalities about Shannon entropy to tackle a combinatorics problem.",
+    "source": "https://github.com/teorth/pfr/blob/master/README.md",
+    "tags": [
+      "combinatorics",
+      "entropy"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/teorth/pfr/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.0-rc1",
+    "toolchain_url": "https://github.com/teorth/pfr/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "the-matter-lab/fqchem",
+    "name": "FQChem",
+    "group": "Natural sciences",
+    "domain": "Chemistry",
+    "kind": "Reference library",
+    "summary": "Links quantum chemistry papers to the Lean statements and proofs that reconstruct their results.",
+    "scope": "Examples range from the Rayleigh–Ritz minimum to a conditional result on potential uniqueness, with open conjectures listed separately.",
+    "source": "https://github.com/the-matter-lab/fqchem/blob/main/README.md",
+    "tags": [
+      "quantum chemistry",
+      "density functionals",
+      "dependency graph"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/the-matter-lab/fqchem/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0-rc2",
+    "toolchain_url": "https://github.com/the-matter-lab/fqchem/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "thewulf7/lean-cz-law",
+    "name": "Czech Law in Lean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Data audit",
+    "summary": "Uses official Czech legislative data to look for inconsistencies in statutes.",
+    "scope": "The project builds formal representations from the Ministry of the Interior’s e-Sbírka source.",
+    "source": "https://github.com/thewulf7/lean-cz-law/blob/main/README.md",
+    "tags": [
+      "Czechia",
+      "statutes"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/thewulf7/lean-cz-law/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "thoriqakbar0/hukum-id-lean",
+    "name": "Hukum Indonesia",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Rule engine",
+    "summary": "Compiles selected rules from Indonesian legislation into deterministic calculations.",
+    "scope": "Tests exercise boundary values and link the rules back to promulgated sources.",
+    "source": "https://github.com/thoriqakbar0/hukum-id-lean/blob/main/README.md",
+    "tags": [
+      "Indonesia",
+      "boundaries"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/thoriqakbar0/hukum-id-lean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.19.0",
+    "toolchain_url": "https://github.com/thoriqakbar0/hukum-id-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Trinkle23897/lean-us-ca-tax",
+    "name": "California & Federal Tax",
+    "group": "Law & policy",
+    "domain": "Tax & trade",
+    "kind": "Rule engine",
+    "summary": "Combines US federal and California tax calculations for the same household.",
+    "scope": "The main examples use the 2025 tax year and include synthetic cases for comparison with other calculators.",
+    "source": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/README.md",
+    "tags": [
+      "California",
+      "US tax"
+    ],
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "unbalancedparentheses/lean4-baremetal",
+    "name": "Bare-metal Lean",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Verified software",
+    "summary": "Runs Lean programs directly on RISC-V hardware using a custom runtime.",
+    "scope": "One proof shows that decoding a well-formed CAN bus frame after encoding it recovers the original frame.",
+    "source": "https://github.com/unbalancedparentheses/lean4-baremetal/blob/main/README.md",
+    "tags": [
+      "Embedded systems",
+      "RISC-V",
+      "Data formats"
+    ],
+    "license": null,
+    "license_url": null,
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/unbalancedparentheses/lean4-baremetal/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Verilean/hesper",
+    "name": "Hesper",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Reference library",
+    "summary": "Lets developers write GPU shaders and tensor operations in Lean for WebGPU and CUDA.",
+    "scope": "The alpha project includes work on automatic differentiation and describes its compiler and verification features as experimental.",
+    "source": "https://github.com/Verilean/hesper/blob/main/README.md",
+    "tags": [
+      "GPU",
+      "CUDA",
+      "WebGPU"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Verilean/hesper/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/Verilean/hesper/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "Vikmanou/lean-roblox-creator-docs",
+    "name": "Roblox Creator Docs",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Data audit",
+    "summary": "Proves the exact output of checks over a pinned documentation snapshot.",
+    "scope": "Classifies exceptions and rejected hypotheses separately from documentation defects.",
+    "source": "https://github.com/Vikmanou/lean-roblox-creator-docs",
+    "tags": [
+      "Roblox",
+      "documentation"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/Vikmanou/lean-roblox-creator-docs/blob/master/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/Vikmanou/lean-roblox-creator-docs/blob/master/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "vinicius-pi/PrecedentLean-Capstone",
+    "name": "PrecedentLean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Formal theory",
+    "summary": "Asks whether a ruling can be justified under every remaining reading of earlier decisions.",
+    "scope": "The model assigns factors to sides and requires the ruling to cite support for its conclusion.",
+    "source": "https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/README.md",
+    "tags": [
+      "precedent",
+      "court rulings"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "vinicius-pi/SeldenLean",
+    "name": "SeldenLean",
+    "group": "Law & policy",
+    "domain": "Law",
+    "kind": "Formal theory",
+    "summary": "Studies precedents that agree on a decision but disagree about which facts supported it.",
+    "scope": "A new ruling can be tested against several possible readings of the record.",
+    "source": "https://github.com/vinicius-pi/SeldenLean/blob/main/README.md",
+    "tags": [
+      "precedent",
+      "interpretation"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/vinicius-pi/SeldenLean/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/vinicius-pi/SeldenLean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "xiyin137/PhysicsLogic",
+    "name": "PhysicsLogic",
+    "group": "Natural sciences",
+    "domain": "Physics",
+    "kind": "Formal theory",
+    "summary": "Reconstructs how papers in theoretical physics reach their conclusions from stated assumptions.",
+    "scope": "Its light-cone example makes the speed limit for signals an explicit premise that the proof can use.",
+    "source": "https://github.com/xiyin137/PhysicsLogic/blob/main/README.md",
+    "tags": [
+      "relativity",
+      "assumptions",
+      "paper reconstruction"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/xiyin137/PhysicsLogic/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.29.0-rc1",
+    "toolchain_url": "https://github.com/xiyin137/PhysicsLogic/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  },
+  {
+    "repo": "yuiseki/LeanSpatialStatistics",
+    "name": "Spatial Statistics in Lean",
+    "group": "AI & statistics",
+    "domain": "Statistics",
+    "kind": "Formal theory",
+    "summary": "Studies what a finite set of observations can reveal about a quantity that varies across space.",
+    "scope": "The library formalises spatial correlation measures and the assumptions behind kriging, a method for predicting values at unobserved locations.",
+    "source": "https://github.com/yuiseki/LeanSpatialStatistics/blob/main/README.md",
+    "tags": [
+      "spatial statistics",
+      "interpolation",
+      "kriging"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/yuiseki/LeanSpatialStatistics/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/yuiseki/LeanSpatialStatistics/blob/main/lean-toolchain",
+    "reviewed": "2026-12-12"
+  }
+]

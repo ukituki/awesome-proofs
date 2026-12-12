@@ -1,0 +1,110 @@
+[
+  {
+    "title": "Rules you can run",
+    "description": "Follow a written rule from legal text to a decision about a concrete case.",
+    "projects": [
+      "LeanVidhan",
+      "Cap Lab",
+      "TradeLean",
+      "New York Apartment Law",
+      "UK Tax & Benefits",
+      "Cedar",
+      "ReinsuranceLean",
+      "San Francisco Law"
+    ]
+  },
+  {
+    "title": "Proofs for AI",
+    "description": "Explore judge weighting, causal inference, model selection and sampling.",
+    "projects": [
+      "JudgeFolio",
+      "ProvenChance",
+      "CausalSmith",
+      "TorchLean",
+      "FormalSLT",
+      "Formal Quantization",
+      "Lean4PHYS",
+      "Lean Machine Learning"
+    ]
+  },
+  {
+    "title": "Markets & incentives",
+    "description": "Explore trade, truthful reporting, corporate leverage and auction design.",
+    "projects": [
+      "Capital Structure",
+      "Investment Guarantees",
+      "Roberts’ Theorem",
+      "US Equity Market Microstructure",
+      "MathEconLib",
+      "Crawford–Sobel",
+      "EconCSLib",
+      "International Economics"
+    ]
+  },
+  {
+    "title": "Law in Poland",
+    "description": "Compare teams working from Polish legislation, across constitutional and procedural law.",
+    "projects": [
+      "Polish Law Lean",
+      "PolishLawLean",
+      "Nomystria",
+      "pllex",
+      "Polish Constitution",
+      "PL Law Verify"
+    ]
+  },
+  {
+    "title": "Models of nature",
+    "description": "See where mathematical assumptions meet physical and empirical observations.",
+    "projects": [
+      "Physlib",
+      "Climate Science in Lean",
+      "Stereolib",
+      "Phylogenetic Inference",
+      "FormalChem",
+      "EcoLib",
+      "FQChem",
+      "Geophysics in Lean"
+    ]
+  },
+  {
+    "title": "Competing interpretations",
+    "description": "Study what follows when a legal, philosophical or linguistic assumption changes.",
+    "projects": [
+      "Verified Talmud",
+      "YangmingLean",
+      "SeldenLean",
+      "Linglib",
+      "Philosophy in Lean",
+      "EthicsIR",
+      "PrecedentLean"
+    ]
+  },
+  {
+    "title": "Learning Lean",
+    "description": "Start with textbook exercises, then explore how teams tackle larger proofs.",
+    "projects": [
+      "Mathematics in Lean",
+      "Functional Algorithms Design",
+      "Hansen Books",
+      "Quantum Information Lectures",
+      "Metaprogramming in Lean",
+      "Liquid Tensor Experiment",
+      "Fermat’s Last Theorem"
+    ]
+  },
+  {
+    "title": "From model to software",
+    "description": "Look at how formal models relate to deployed code through testing, compilation or proofs.",
+    "projects": [
+      "Cedar",
+      "Lean Token",
+      "Lean Yjs",
+      "SQL Equiv",
+      "Sparkle HDL",
+      "QueryBridge",
+      "Raft Lean Squad",
+      "Perennial"
+    ]
+  }
+]
