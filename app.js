@@ -133,8 +133,9 @@ dlg.oncancel=e=>{e.preventDefault();closeDialog()}
 dlg.onclick=e=>{if(e.target===dlg){let r=dlg.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)closeDialog()}}
 window.onpopstate=()=>{params=new URLSearchParams(location.search);render()}
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!dlg.open&&e.target!==query&&!e.metaKey&&!e.ctrlKey){e.preventDefault();query.focus()}})
+const buildQuery = document.currentScript ? new URL(document.currentScript.src).search : ''
 async function readData(path) {
-  const response = await fetch(path)
+  const response = await fetch(path + buildQuery)
   if (!response.ok) throw new Error(path + ' failed with ' + response.status)
   return response.json()
 }

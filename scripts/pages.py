@@ -1,5 +1,6 @@
 """Static routes for the directory. All content and navigation work without JS."""
 from html import escape as h
+import hashlib
 import json
 from pathlib import Path
 import re
@@ -55,6 +56,11 @@ def build(rows, collections, check):
                 raise ValueError(r['slug'])
     check_cards()
     routes=[]
+    def version(*files):
+        return hashlib.sha256(b''.join((ROOT/f).read_bytes() for f in files)).hexdigest()[:12]
+    stylesheet=version('style.css')
+    sharing=version('share.js')
+    explorer=version('app.js','projects.json','collections.json')
     def emit(file, value):
         out=ROOT/file
         if check:
@@ -86,7 +92,7 @@ def build(rows, collections, check):
         actions=('<button id="saved"><i data-icon="bookmark"></i> Saved <span id="savedNum"></span></button>'
                  '<button class="solid" id="export"><i data-icon="download"></i> Export<span class="wide"> data</span></button>'
                  if not path else anchor(root+'?saved=1','Saved')+anchor(root+'projects.json','JSON ↓','btn'))
-        extra='' if path else f'<meta name="google-site-verification" content="{VERIFY}" />\n<script defer src="app.js"></script>'
+        extra='' if path else f'<meta name="google-site-verification" content="{VERIFY}" />\n<script defer src="app.js?v={explorer}"></script>'
         sharebar=share(q,url,root+card)
         if path:
             crumbs=' &nbsp; / &nbsp; '.join(anchor(root+link,name) for name,link in [('Explore',''),*trail])
@@ -110,10 +116,10 @@ def build(rows, collections, check):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{SITE+card}">
 <meta name="twitter:title" content="{h(q)}"><meta name="twitter:description" content="{h(short or desc)}">
-<link rel="icon" href="{root}logo.svg"><link rel="stylesheet" href="{root}style.css">
+<link rel="icon" href="{root}logo.svg"><link rel="stylesheet" href="{root}style.css?v={stylesheet}">
 <script type="application/ld+json">{structured}</script>
 {extra}
-<script defer src="{root}share.js"></script>
+<script defer src="{root}share.js?v={sharing}"></script>
 </head><body>
 <header><nav class="wrap"><a class="brand" href="{root}"><img src="{root}logo.svg" alt="" width="39" height="39">Awesome Proofs</a>
 <div class="tabs">{tabs}</div><div class="actions">{actions}</div></nav></header>
