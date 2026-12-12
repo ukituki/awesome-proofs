@@ -49,9 +49,9 @@
   }
 })()
 
-// Enter the public site code only after the owner has claimed it at GoatCounter.
+// Public GoatCounter subdomain. Never embed an API token here.
 ;(() => {
-  const code = ''
+  const code = 'ukituki'
   if (!/^[a-z0-9-]+$/.test(code) || location.hostname !== 'ukituki.github.io' ||
       navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return
   const path = new URL(document.querySelector('link[rel="canonical"]').href).pathname
@@ -67,7 +67,9 @@
   count(path)
   document.addEventListener('click', event => {
     if (event.target.closest('a[href^="https://wa.me/"]')) count('whatsapp'+path,true)
-    if (event.target.closest('[data-copy]')) count('copy'+path,true)
+    const copy = event.target.closest('[data-copy]')
+    if (copy) count((copy.closest('details') ? 'badge-copy' : 'link-copy')+path,true)
+    if (event.target.closest('[data-native]')) count('native-share'+path,true)
   })
   document.querySelector('#query')?.addEventListener('change', event => {
     if (event.target.value.trim()) count('directory-search',true)
