@@ -11,7 +11,9 @@
       "Cedar",
       "ReinsuranceLean",
       "San Francisco Law"
-    ]
+    ],
+    "slug": "rules-you-can-run",
+    "question": "When can a rule become a working calculator?"
   },
   {
     "title": "Proofs for AI",
@@ -25,7 +27,9 @@
       "Formal Quantization",
       "Lean4PHYS",
       "Lean Machine Learning"
-    ]
+    ],
+    "slug": "proofs-for-ai",
+    "question": "What can we prove about AI decisions?"
   },
   {
     "title": "Markets & incentives",
@@ -39,7 +43,9 @@
       "Crawford–Sobel",
       "EconCSLib",
       "International Economics"
-    ]
+    ],
+    "slug": "markets-incentives",
+    "question": "How do incentives change a market?"
   },
   {
     "title": "Law in Poland",
@@ -51,7 +57,9 @@
       "pllex",
       "Polish Constitution",
       "PL Law Verify"
-    ]
+    ],
+    "slug": "law-in-poland",
+    "question": "Can Lean find problems in Polish law?"
   },
   {
     "title": "Models of nature",
@@ -65,7 +73,9 @@
       "EcoLib",
       "FQChem",
       "Geophysics in Lean"
-    ]
+    ],
+    "slug": "models-of-nature",
+    "question": "Where do proofs meet observations in science?"
   },
   {
     "title": "Competing interpretations",
@@ -78,7 +88,9 @@
       "Philosophy in Lean",
       "EthicsIR",
       "PrecedentLean"
-    ]
+    ],
+    "slug": "competing-interpretations",
+    "question": "What if two interpretations both fit the evidence?"
   },
   {
     "title": "Learning Lean",
@@ -91,7 +103,9 @@
       "Metaprogramming in Lean",
       "Liquid Tensor Experiment",
       "Fermat’s Last Theorem"
-    ]
+    ],
+    "slug": "learning-lean",
+    "question": "Where should you start learning Lean?"
   },
   {
     "title": "From model to software",
@@ -105,6 +119,8 @@
       "QueryBridge",
       "Raft Lean Squad",
       "Perennial"
-    ]
+    ],
+    "slug": "from-model-to-software",
+    "question": "When does a proof cover the code that runs?"
   }
 ]

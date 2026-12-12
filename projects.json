@@ -17,7 +17,10 @@
     "license_url": "https://github.com/Kuberwastaken/leanvidhan/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Kuberwastaken/leanvidhan/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "leanvidhan",
+    "question": "Can you replay every change to India’s Constitution?",
+    "prompt": "Choose a provision that changed twice. Compare its text after the first amendment with the version immediately before the second. Can you identify the edit responsible for each difference?"
   },
   {
     "repo": "leanprover-community/physlib",
@@ -37,7 +40,10 @@
     "license_url": "https://github.com/leanprover-community/physlib/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/leanprover-community/physlib/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "physlib",
+    "question": "What can a library of physics proofs share across theories?",
+    "prompt": "Find a result in the experimental collection and follow its imports. Which definitions come from the core, and which depend on choices specific to this physical theory?"
   },
   {
     "repo": "mzfrank/lean-capital-structure",
@@ -56,7 +62,10 @@
     "license_url": "https://github.com/mzfrank/lean-capital-structure/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "toolchain_url": "https://github.com/mzfrank/lean-capital-structure/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "capital-structure",
+    "question": "Should a more profitable company borrow more?",
+    "prompt": "Write down the proposed link between profitability and debt. Which extra premise supplies the direction of the relationship, and could two otherwise comparable firms violate that premise?"
   },
   {
     "repo": "cedar-policy/cedar-spec",
@@ -76,7 +85,10 @@
     "license_url": "https://github.com/cedar-policy/cedar-spec/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/cedar-policy/cedar-spec/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "cedar",
+    "question": "When should a policy let an action through?",
+    "prompt": "Compare an access request that matches both an allow and a forbid policy with one that matches neither. Where is the decision specified, and how is the Rust result compared?"
   },
   {
     "repo": "Chao1208/judgefolio",
@@ -95,7 +107,10 @@
     "license_url": "https://github.com/Chao1208/judgefolio/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc2",
     "toolchain_url": "https://github.com/Chao1208/judgefolio/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "judgefolio",
+    "question": "What if your AI judges make the same mistakes?",
+    "prompt": "Imagine copying the same judge twice. How does the weighting rule account for the two copies sharing errors, and what evidence would tell you how correlated real judges are?"
   },
   {
     "repo": "firstpair/verifiedtalmud",
@@ -115,7 +130,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/firstpair/verifiedtalmud/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "verified-talmud",
+    "question": "Do three incidents on one day change liability?",
+    "prompt": "Keep the number of incidents fixed and change only their dates. Locate the step at which the two interpretations first assign different statuses to the same animal."
   },
   {
     "repo": "leanprover-community/lean-liquid",
@@ -134,7 +152,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "liquid-tensor-experiment",
+    "question": "Can Lean check a theorem about liquid vector spaces?",
+    "prompt": "Trace one intermediate result back to its dependencies. Check which statements were developed for this project and which were already available in the Lean 3 library."
   },
   {
     "repo": "sonyabytes/trade-lean",
@@ -155,7 +176,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/sonyabytes/trade-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "tradelean",
+    "question": "When do two trade rules agree on a product’s origin?",
+    "prompt": "Hold the costs fixed and vary the product classification. Where would you need an annex to decide whether the general origin calculation is the right test?"
   },
   {
     "repo": "graviterra/stereolib",
@@ -175,7 +199,10 @@
     "license_url": "https://github.com/graviterra/stereolib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/graviterra/stereolib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "stereolib",
+    "question": "Can a proof tell mirror-image molecules apart?",
+    "prompt": "Draw a chain and its mirror image, then connect two ends to form a ring. Which condition in the correctness statement stops you from applying it to the second example?"
   },
   {
     "repo": "lblommesteyn/cap-lab-lean",
@@ -195,7 +222,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/lblommesteyn/cap-lab-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "cap-lab",
+    "question": "Can this NBA trade fit under the salary cap?",
+    "prompt": "Find a trade close to a salary threshold. Change one salary by a dollar and compare the two engines. Which independently designed case would catch a mistake they both share?"
   },
   {
     "repo": "LAguilon/ReinsuranceLean",
@@ -215,7 +245,10 @@
     "license_url": "https://github.com/LAguilon/ReinsuranceLean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/LAguilon/ReinsuranceLean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "reinsurancelean",
+    "question": "How much insurance cover remains after a claim?",
+    "prompt": "Follow two claims that together exceed the available limit. After the first claim, calculate the remaining capacity and use it to predict the largest possible second payment."
   },
   {
     "repo": "djachoc/hansen-books-lean",
@@ -234,7 +267,10 @@
     "license_url": "https://github.com/djachoc/hansen-books-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.34.1",
     "toolchain_url": "https://github.com/djachoc/hansen-books-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "hansen-books",
+    "question": "Which assumptions do econometrics textbooks leave implicit?",
+    "prompt": "Pick a result marked as requiring extra conditions. Compare the printed statement with the formal one, then follow the dependency graph to see which later results use the stronger assumptions."
   },
   {
     "repo": "linglib-community/linglib",
@@ -254,7 +290,10 @@
     "license_url": "https://github.com/linglib-community/linglib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/linglib-community/linglib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "linglib",
+    "question": "Do rival theories of language predict the same thing?",
+    "prompt": "Choose a pair of competing linguistic analyses. Find an example on which they predict different outcomes and inspect how the original observation was encoded."
   },
   {
     "repo": "Jiyuan-Tan/CausalSmith",
@@ -274,7 +313,10 @@
     "license_url": "https://github.com/Jiyuan-Tan/CausalSmith/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.0",
     "toolchain_url": "https://github.com/Jiyuan-Tan/CausalSmith/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "causalsmith",
+    "question": "When can observations reveal cause and effect?",
+    "prompt": "Draw a graph with a common cause of treatment and outcome. Which path must be blocked, and what changes if the proposed adjustment variable is measured after treatment?"
   },
   {
     "repo": "mateuszkardas/polish-law-lean",
@@ -294,7 +336,10 @@
     "license_url": "https://github.com/mateuszkardas/polish-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/mateuszkardas/polish-law-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "polish-law-lean",
+    "question": "Was this Polish legal citation broken from day one?",
+    "prompt": "Compare one reference at enactment with the same reference on the audit date. Which finding comes from the date comparison, and which part of the review was prioritised by a model?"
   },
   {
     "repo": "google-deepmind/formal-papers",
@@ -313,7 +358,10 @@
     "license_url": "https://github.com/google-deepmind/formal-papers/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/google-deepmind/formal-papers/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formal-papers",
+    "question": "How much of a research paper has Lean checked?",
+    "prompt": "Select a theorem attributed to another paper. Is its proof imported, reproduced locally or treated as an assumption? Follow that dependency before interpreting the completion status."
   },
   {
     "repo": "lean-dojo/TorchLean",
@@ -333,7 +381,10 @@
     "license_url": "https://github.com/lean-dojo/TorchLean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/lean-dojo/TorchLean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "torchlean",
+    "question": "Can rounding change a neural network’s prediction?",
+    "prompt": "Start with a classifier whose top two scores are nearly tied. Compare their gap with the rounding bound and ask whether the predicted winner is guaranteed to stay the same."
   },
   {
     "repo": "jkuncheria/nyc-apartment-law-lean",
@@ -352,7 +403,10 @@
     "license_url": "https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc2",
     "toolchain_url": "https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "new-york-apartment-law",
+    "question": "How small could a New York apartment legally be?",
+    "prompt": "Hold the floor area constant and vary the age of the building. Which provision changes the result, and what other conditions would a real building assessment still need?"
   },
   {
     "repo": "ImperialCollegeLondon/FLT",
@@ -371,7 +425,10 @@
     "license_url": "https://github.com/ImperialCollegeLondon/FLT/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0-rc2",
     "toolchain_url": "https://github.com/ImperialCollegeLondon/FLT/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "fermats-last-theorem",
+    "question": "What remains to formalise Fermat’s Last Theorem?",
+    "prompt": "Choose an unfinished step on the project roadmap and locate its statement. Which earlier results does it need before it can support the final argument?"
   },
   {
     "repo": "lexifina/lean-tax-models",
@@ -390,7 +447,10 @@
     "license_url": "https://github.com/lexifina/lean-tax-models/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-tax-models",
+    "question": "Can one tax model follow a payment across borders?",
+    "prompt": "Take the same payment through two tax years. Separate changes caused by different parameters from changes in which kinds of income the model can represent."
   },
   {
     "repo": "Timeroot/Lean-QuantumInfo",
@@ -410,7 +470,10 @@
     "license_url": "https://github.com/Timeroot/Lean-QuantumInfo/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.0",
     "toolchain_url": "https://github.com/Timeroot/Lean-QuantumInfo/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "quantumlib",
+    "question": "What can we prove about quantum error correction?",
+    "prompt": "Follow one imported quantum information definition into Physlib. Which parts of the result depend on that shared foundation, and which are established in this repository?"
   },
   {
     "repo": "DominikPeters/SocialChoiceLean",
@@ -430,7 +493,10 @@
     "license_url": "https://github.com/DominikPeters/SocialChoiceLean/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/DominikPeters/SocialChoiceLean/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "socialchoicelean",
+    "question": "Can a voting rule be both fair and hard to manipulate?",
+    "prompt": "Construct a profile with three voters and a head-to-head winner. Change one ballot while keeping the voter’s actual preferences fixed. Who benefits from the change?"
   },
   {
     "repo": "mit-pdos/perennial",
@@ -450,7 +516,10 @@
     "license_url": "https://github.com/mit-pdos/perennial/blob/lean/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/mit-pdos/perennial/blob/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "perennial",
+    "question": "How do you prove a Go function behaves as intended?",
+    "prompt": "Look for the boundary between the state at a crash and execution after a restart. Which facts about persistence would a separate recovery proof need?"
   },
   {
     "repo": "xi-zhao/yangming-lean",
@@ -470,7 +539,10 @@
     "license_url": "https://github.com/xi-zhao/yangming-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/xi-zhao/yangming-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "yangminglean",
+    "question": "Which readings of Wang Yangming fit together?",
+    "prompt": "Choose two combinations that differ by a single interpretive premise. If only one is consistent, which other commitments conflict with the changed premise?"
   },
   {
     "repo": "lexifina/lean-us-law",
@@ -490,7 +562,10 @@
     "license_url": "https://github.com/lexifina/lean-us-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/lexifina/lean-us-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "us-law-in-lean",
+    "question": "Does US law point to rules that no longer exist?",
+    "prompt": "Inspect a reference that fails to resolve. Can you distinguish missing source material, an obsolete identifier and an actual gap by reading the text around it?"
   },
   {
     "repo": "matheconlib/matheconlib",
@@ -510,7 +585,10 @@
     "license_url": "https://github.com/matheconlib/matheconlib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/matheconlib/matheconlib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "matheconlib",
+    "question": "Can markets clear when buyers have several best choices?",
+    "prompt": "Try a buyer who is indifferent between two bundles. Check where the formal argument allows multiple optimal choices and how it selects allocations that clear the market."
   },
   {
     "repo": "richardsondx/lean-climate-science",
@@ -530,7 +608,10 @@
     "license_url": "https://github.com/richardsondx/lean-climate-science/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/richardsondx/lean-climate-science/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "climate-science-in-lean",
+    "question": "How do climate models account for stored carbon?",
+    "prompt": "Pick a carbon stock and write down its units. Does the corresponding task define the quantity, specify an equation for its change, or prove a property of that equation?"
   },
   {
     "repo": "Verilean/sparkle",
@@ -550,7 +631,10 @@
     "license_url": "https://github.com/Verilean/sparkle/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Verilean/sparkle/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "sparkle-hdl",
+    "question": "Can you trace a circuit design back to its Lean model?",
+    "prompt": "Follow a supported circuit into the intermediate language. Which observable output is preserved, and what further steps separate that representation from a physical device?"
   },
   {
     "repo": "ValentinStrach/eu-law-lean",
@@ -570,7 +654,10 @@
     "license_url": "https://github.com/ValentinStrach/eu-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/ValentinStrach/eu-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "eu-law-lean",
+    "question": "Can a longer flight delay mean less compensation?",
+    "prompt": "Compare flights just below, exactly at and just above a delay threshold. Identify which version of the regulation supplies the boundary and whether equality changes the outcome."
   },
   {
     "repo": "fractastical/leanbio",
@@ -590,7 +677,10 @@
     "license_url": "https://github.com/fractastical/leanbio/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/fractastical/leanbio/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "leanbio",
+    "question": "Which proposed laws of biology are still contested?",
+    "prompt": "Find a contested entry and compare its current status with its source module. What empirical observation could challenge the claim even if the formal deduction succeeds?"
   },
   {
     "repo": "tribrach-dev/specpack-http",
@@ -609,7 +699,10 @@
     "license_url": "https://github.com/tribrach-dev/specpack-http/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/tribrach-dev/specpack-http/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "specpack-http",
+    "question": "When should an HTTP client stop retrying?",
+    "prompt": "Trace an unusual HTTP status through the model. Is the resulting behaviour required by the protocol, chosen by a client default or specific to a proxy?"
   },
   {
     "repo": "santiberis/lean-usmca",
@@ -629,7 +722,10 @@
     "license_url": "https://github.com/santiberis/lean-usmca/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/santiberis/lean-usmca/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "usmca-in-lean",
+    "question": "How does a car qualify under North American trade rules?",
+    "prompt": "Select one example in the simulator and change one fact about where an input was produced. Which chapter supplies the test that changes the result?"
   },
   {
     "repo": "1105623876/EthicsIR",
@@ -648,7 +744,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.19.0",
     "toolchain_url": "https://github.com/1105623876/EthicsIR/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "ethicsir",
+    "question": "Does prior involvement change the duty to justify an act?",
+    "prompt": "Take two outcomes that a countermodel leaves unordered. Which additional ethical commitment would be enough to rank them, and is that commitment part of the original argument?"
   },
   {
     "repo": "snu-causality-lab/open-causal-science",
@@ -668,7 +767,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/snu-causality-lab/open-causal-science/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "open-causal-science",
+    "question": "Can a causal inference proof survive missing data?",
+    "prompt": "Try a case where observations are missing more often for one group. Which parts of the guide give a general identification result and which still require an assumption about selection?"
   },
   {
     "repo": "Salt-555/verified-economics",
@@ -687,7 +789,10 @@
     "license_url": "https://github.com/Salt-555/verified-economics/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Salt-555/verified-economics/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "verified-economics",
+    "question": "Which economic conclusions depend on the starting assumptions?",
+    "prompt": "Find two results with a shared conclusion. Compare the weakest assumptions used in each argument and identify a market where only one set of assumptions would hold."
   },
   {
     "repo": "google-deepmind/formal-conjectures",
@@ -706,7 +811,10 @@
     "license_url": "https://github.com/google-deepmind/formal-conjectures/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.1",
     "toolchain_url": "https://github.com/google-deepmind/formal-conjectures/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formal-conjectures",
+    "question": "Can you state an open conjecture precisely enough to test it?",
+    "prompt": "Compare the original wording of a conjecture with the quantifiers in Lean. In particular, check the smallest permitted input and whether the statement asserts existence or uniqueness."
   },
   {
     "repo": "0hEve/lean-german-law",
@@ -725,7 +833,10 @@
     "license_url": "https://github.com/0hEve/lean-german-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.23.0",
     "toolchain_url": "https://github.com/0hEve/lean-german-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "german-federal-law",
+    "question": "Do references in German federal law still resolve?",
+    "prompt": "Choose a cross-reference that names an annex. Check how the target is represented and whether the same number could also identify an article or section in the act."
   },
   {
     "repo": "0xAttrition/banks-group-manipulation",
@@ -744,7 +855,10 @@
     "license_url": "https://github.com/0xAttrition/banks-group-manipulation/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/0xAttrition/banks-group-manipulation/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "banks-set-manipulation",
+    "question": "Can a voting coalition achieve what one voter cannot?",
+    "prompt": "Compare the original preference profile with the manipulated one. Which coordinated changes are essential, and what prevents a single voter from achieving the same outcome?"
   },
   {
     "repo": "alecgard/uk-law-as-lean",
@@ -763,7 +877,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/alecgard/uk-law-as-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "uk-social-security",
+    "question": "Can two UK benefit rules give conflicting answers?",
+    "prompt": "Find a provision containing an exception. Compare the proposed machine-readable condition with the wording and test a claimant who meets only part of the exception."
   },
   {
     "repo": "alektebel/boe2lean",
@@ -782,7 +899,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/alektebel/boe2lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "boe2lean",
+    "question": "Which Spanish labour rules translate into precise code?",
+    "prompt": "Follow a labour provision from its official source through the pilot’s evaluation. Which parts of the translation are checked against the text and which rely on interpretation?"
   },
   {
     "repo": "AlexKontorovich/PrimeNumberTheoremAnd",
@@ -801,7 +921,10 @@
     "license_url": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "prime-number-theorem",
+    "question": "How tightly can we bound the number of primes?",
+    "prompt": "Locate the statement about the total count of primes. Which extra restrictions would a result about primes in one residue class impose on the modulus and remainder?"
   },
   {
     "repo": "anachronisticmonk/QueryBridge",
@@ -821,7 +944,10 @@
     "license_url": "https://github.com/anachronisticmonk/QueryBridge/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "querybridge",
+    "question": "Can a JSON query and a SQL query mean the same thing?",
+    "prompt": "Start from the generated jq expression and write an input where a field is missing. Even if the translation preserves the result, would that output answer the original question?"
   },
   {
     "repo": "Arthur742Ramos/crawford-sobel-lean",
@@ -840,7 +966,10 @@
     "license_url": "https://github.com/Arthur742Ramos/crawford-sobel-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Arthur742Ramos/crawford-sobel-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "crawfordsobel",
+    "question": "How much bias can a useful conversation tolerate?",
+    "prompt": "Keep the sender’s preferred action fixed and vary the prior. Identify the point where two distinct messages stop inducing different actions by the receiver."
   },
   {
     "repo": "Arthur742Ramos/investment-guarantees-lean",
@@ -859,7 +988,10 @@
     "license_url": "https://github.com/Arthur742Ramos/investment-guarantees-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Arthur742Ramos/investment-guarantees-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "investment-guarantees",
+    "question": "Can payment rules encourage truthful investment decisions?",
+    "prompt": "Compare an agent’s payoff from a truthful report with the payoff from a deviation. Which costs are already sunk when the reporting decision is made?"
   },
   {
     "repo": "Arthur742Ramos/maskin-nash-implementation-lean",
@@ -879,7 +1011,10 @@
     "license_url": "https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0-rc2",
     "toolchain_url": "https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "maskins-implementation-theorem",
+    "question": "When can a game implement a social choice rule?",
+    "prompt": "Identify where the construction uses a third participant. Then consider a preference profile in which all but one agent agree on the best alternative."
   },
   {
     "repo": "Arthur742Ramos/private-forecast",
@@ -898,7 +1033,10 @@
     "license_url": "https://github.com/Arthur742Ramos/private-forecast/blob/claude/laughing-hypatia-940f8w/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/Arthur742Ramos/private-forecast/blob/claude/laughing-hypatia-940f8w/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "private-forecast",
+    "question": "What is the incentive cost of correlated forecasts?",
+    "prompt": "Read the standalone statement first and list the information available to each forecaster. Which of those restrictions is essential to interpreting the proof?"
   },
   {
     "repo": "Arthur742Ramos/roberts-theorem-lean",
@@ -918,7 +1056,10 @@
     "license_url": "https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0-rc2",
     "toolchain_url": "https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "roberts-theorem",
+    "question": "When must a truthful mechanism use weighted scores?",
+    "prompt": "Examine what happens if one outcome can never be selected. Which hypothesis fails before you can use the theorem to characterise the rule?"
   },
   {
     "repo": "asouther4/lean-social-choice",
@@ -938,7 +1079,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "social-choice-theory-in-lean",
+    "question": "Can individual preferences form a fair collective choice?",
+    "prompt": "Compare the object chosen by a choice function with the ordering produced by a social welfare function. Which consistency requirements apply to each object?"
   },
   {
     "repo": "ATOMSLab/LeanChemicalTheories",
@@ -958,7 +1102,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "chemical-theories-in-lean",
+    "question": "Which assumptions lead to the Langmuir adsorption model?",
+    "prompt": "Check the predicted surface coverage as pressure approaches zero and as it becomes large. Which assumptions about adsorption sites make those limits plausible?"
   },
   {
     "repo": "benfavre/impots-lean",
@@ -977,7 +1124,10 @@
     "license_url": "https://github.com/benfavre/impots-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.1",
     "toolchain_url": "https://github.com/benfavre/impots-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "impots-lean",
+    "question": "Can a French tax rule disagree with official guidance?",
+    "prompt": "Pick a legislative change and find the corresponding passage in the administrative guidance. Do the two sources describe the same tax year and the same category of taxpayer?"
   },
   {
     "repo": "bryanquocle/food-law-lean",
@@ -996,7 +1146,10 @@
     "license_url": "https://github.com/bryanquocle/food-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/bryanquocle/food-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "food-law-lean",
+    "question": "Which federal food rules apply to a processor?",
+    "prompt": "Take a product close to a category boundary. Which definition brings it into scope, and which substantive requirements would still need separate checks?"
   },
   {
     "repo": "CharlesHoskinson/defiformal",
@@ -1016,7 +1169,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.33.0-rc2",
     "toolchain_url": "https://github.com/CharlesHoskinson/defiformal/blob/semantic-kernel-pivot/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "defi-kernel",
+    "question": "What happens to a balance when a withdrawal fails?",
+    "prompt": "Write down the balance before a deposit and after an unsuccessful withdrawal. Does failure leave the deposit intact, and where does the model specify that transition?"
   },
   {
     "repo": "chasenorman/verified-encodings-social-choice",
@@ -1036,7 +1192,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "verified-social-choice",
+    "question": "Can a solver’s voting problem be trusted?",
+    "prompt": "Choose a voting profile that violates the proposition. Which constraints would encode that profile for the solver, and how does the translation proof connect them to the original statement?"
   },
   {
     "repo": "CodeBBakGoSu/krlaw",
@@ -1055,7 +1214,10 @@
     "license_url": "https://github.com/CodeBBakGoSu/krlaw/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/CodeBBakGoSu/krlaw/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "krlaw",
+    "question": "Which apparent faults in Korean law survived review?",
+    "prompt": "Compare a withdrawn finding with an active one. What evidence changed the assessment, and did the underlying reference check itself change?"
   },
   {
     "repo": "ColombanD/open-source-game-theory",
@@ -1075,7 +1237,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "open-source-game-theory",
+    "question": "Can agents cooperate by reading each other’s code?",
+    "prompt": "Start with an opponent whose code is fully visible. Replace that information with a noisy signal and check which strategies can still condition on the opponent’s behaviour."
   },
   {
     "repo": "CoyStan/lean-mexican-law",
@@ -1094,7 +1259,10 @@
     "license_url": "https://github.com/CoyStan/lean-mexican-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/CoyStan/lean-mexican-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "mexican-law-in-lean",
+    "question": "Do statutory citations cross Mexican jurisdictions correctly?",
+    "prompt": "Read the correction history for one reported defect. Did the repair change a source transcription, a target identifier or the interpretation of a legal provision?"
   },
   {
     "repo": "cslib-community/AlgoLib",
@@ -1114,7 +1282,10 @@
     "license_url": "https://github.com/cslib-community/AlgoLib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/cslib-community/AlgoLib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "algolib",
+    "question": "Can a textbook algorithm be both runnable and provable?",
+    "prompt": "Compare the mathematical definition of a graph with the data structure used by an algorithm. Which property guarantees that two representations describe the same edges?"
   },
   {
     "repo": "cslib-community/fad",
@@ -1134,7 +1305,10 @@
     "license_url": "https://github.com/cslib-community/fad/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.0-rc1",
     "toolchain_url": "https://github.com/cslib-community/fad/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "functional-algorithms-design",
+    "question": "How do you turn a functional algorithm into a proof?",
+    "prompt": "Follow the same small input through an exhaustive solution and an optimised one. What lets the second algorithm discard a candidate without losing the best answer?"
   },
   {
     "repo": "CyrusNuevoDia/lean-san-francisco-law",
@@ -1154,7 +1328,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.33.1",
     "toolchain_url": "https://github.com/CyrusNuevoDia/lean-san-francisco-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "san-francisco-law",
+    "question": "Does a longer ballot digest excuse a late submission?",
+    "prompt": "Test a digest that qualifies for extra words but arrives after the deadline. Identify which requirements the exception changes and which are evaluated independently."
   },
   {
     "repo": "DarthDanAmesh/CoK2010inLean4",
@@ -1173,7 +1350,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/DarthDanAmesh/CoK2010inLean4/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "kenyas-constitution",
+    "question": "Do Kenya’s constitutional thresholds match the enacted text?",
+    "prompt": "Pick a numerical threshold and read the quoted provision. Check the denominator, the rounding rule and whether an exact tie reaches the required threshold."
   },
   {
     "repo": "dbolser/BioLean",
@@ -1193,7 +1373,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/dbolser/BioLean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "biolean",
+    "question": "Can a biological argument be valid on uncertain evidence?",
+    "prompt": "Compare two arguments with the same logical structure and different evidence scores. Does the score change what follows from the premises or how much confidence to place in them?"
   },
   {
     "repo": "degrootruben/lean-dutch-law",
@@ -1212,7 +1395,10 @@
     "license_url": "https://github.com/degrootruben/lean-dutch-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/degrootruben/lean-dutch-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "dutch-law-in-lean",
+    "question": "Which links in Dutch legislation lead nowhere?",
+    "prompt": "Find a reference written in ordinary prose and compare it with a tagged link. Can both enter the audit, and what denominator should a reported coverage rate use?"
   },
   {
     "repo": "devitltduk/uk-tax-lean",
@@ -1231,7 +1417,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/devitltduk/uk-tax-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "uk-tax-benefits",
+    "question": "How do UK taxes and benefits interact for one household?",
+    "prompt": "Compare two otherwise identical scenarios with different pension contributions. Follow the change through taxable income and check which regional rates and year apply."
   },
   {
     "repo": "dg996/dvns-law",
@@ -1250,7 +1439,10 @@
     "license_url": "https://github.com/dg996/dvns-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/dg996/dvns-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "dvns-law",
+    "question": "How many Italian laws still cite repealed rules?",
+    "prompt": "Choose two regions with different sampling coverage. What counts as an observed item in each, and could the apparent difference come from the sampling method?"
   },
   {
     "repo": "djcopp/nz-law-lean",
@@ -1269,7 +1461,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/djcopp/nz-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "new-zealand-employment-law",
+    "question": "Do New Zealand employment laws cite valid provisions?",
+    "prompt": "Identify which employment statutes are present before checking a reference that points outside them. Would a missing target count as a defect or a coverage gap?"
   },
   {
     "repo": "dsyme/raft-lean-squad",
@@ -1289,7 +1484,10 @@
     "license_url": "https://github.com/dsyme/raft-lean-squad/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "raft-lean-squad",
+    "question": "Can a Raft cluster agree after a leadership change?",
+    "prompt": "Select one protocol transition and compare its preconditions with a Rust test case. Which other interleavings does the Lean result cover, and which need a separate comparison?"
   },
   {
     "repo": "edu-ap/legal-lean",
@@ -1308,7 +1506,10 @@
     "license_url": "https://github.com/edu-ap/legal-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.29.1",
     "toolchain_url": "https://github.com/edu-ap/legal-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "legallean",
+    "question": "Where does a formal legal argument need human judgment?",
+    "prompt": "Take away one supporting fact in an argument graph. Does the conclusion lose all support, or can another chain of evidence still justify it?"
   },
   {
     "repo": "elazarg/GameTheory",
@@ -1328,7 +1529,10 @@
     "license_url": "https://github.com/elazarg/GameTheory/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/elazarg/GameTheory/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "game-theory-in-lean",
+    "question": "Why does mutual defection form an equilibrium?",
+    "prompt": "Write out the payoff for each unilateral deviation in matching pennies. Compare that table with mutual defection in the prisoner’s dilemma to see why the equilibrium arguments differ."
   },
   {
     "repo": "emad-ii/tfp",
@@ -1347,7 +1551,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "the-first-principle",
+    "question": "Can two mechanisms explain the same observations?",
+    "prompt": "Find two mechanisms that agree on all current observations. What measurement or intervention would force their predictions apart?"
   },
   {
     "repo": "erikplato/phillib",
@@ -1367,7 +1574,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/erikplato/phillib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "phillib",
+    "question": "Can an action defeat its own purpose?",
+    "prompt": "Choose a case accepted by one test. Which extra premise is needed to show that it also passes the second, and where does that premise enter the reconstruction?"
   },
   {
     "repo": "evelynmitchell/sql_equiv",
@@ -1387,7 +1597,10 @@
     "license_url": "https://github.com/evelynmitchell/sql_equiv/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0-rc2",
     "toolchain_url": "https://github.com/evelynmitchell/sql_equiv/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "sql-equiv",
+    "question": "Will two SQL queries agree on every allowed database?",
+    "prompt": "Compare a numeric column with a text literal containing the same digits. Does the typed model admit that expression, and which conversions would the database perform?"
   },
   {
     "repo": "facebookresearch/ProvenChance",
@@ -1407,7 +1620,10 @@
     "license_url": "https://github.com/facebookresearch/ProvenChance/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/facebookresearch/ProvenChance/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "provenchance",
+    "question": "Can a randomised program deliver its promised probabilities?",
+    "prompt": "Track the probability of one token through proposal, acceptance and correction. Does adding the rejected branch recover the target distribution?"
   },
   {
     "repo": "formal-applied-math/formal-mathfin",
@@ -1427,7 +1643,10 @@
     "license_url": "https://github.com/formal-applied-math/formal-mathfin/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/formal-applied-math/formal-mathfin/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formal-mathfin",
+    "question": "When does a binomial option model reach Black–Scholes?",
+    "prompt": "Hold maturity fixed while increasing the number of steps. Check how the time interval and price increments scale and which quantity the limit theorem concerns."
   },
   {
     "repo": "formal-phylogenetics/lean4-phylo-statistics",
@@ -1447,7 +1666,10 @@
     "license_url": "https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "toolchain_url": "https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "phylogenetic-inference",
+    "question": "How much evidence can recover an evolutionary tree?",
+    "prompt": "Look for a case in which two genes suggest different trees. Separate uncertainty due to a small sample from disagreement that would persist under the assumed model."
   },
   {
     "repo": "FormalChem/FormalChem",
@@ -1467,7 +1689,10 @@
     "license_url": "https://github.com/FormalChem/FormalChem/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/FormalChem/FormalChem/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formalchem",
+    "question": "Which chemistry results have proofs beyond their statements?",
+    "prompt": "Compare the status of an audited statement with a completed proof. Which chemical assumptions were checked during transcription, and which are formal hypotheses?"
   },
   {
     "repo": "fractastical/delphi",
@@ -1487,7 +1712,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "delphi",
+    "question": "How can you trace a biological claim back to evidence?",
+    "prompt": "Find a mathematical prediction and the public series used to assess it. Which observations would count against the model even if every deduction were correct?"
   },
   {
     "repo": "gametheoryinlean/EconCSLib",
@@ -1507,7 +1735,10 @@
     "license_url": "https://github.com/gametheoryinlean/EconCSLib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/gametheoryinlean/EconCSLib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "econcslib",
+    "question": "What do auctions and fair division have in common?",
+    "prompt": "Follow one concept from the guide to its formal declaration. Is the result available to import, or does the guide describe a proof that remains to be written?"
   },
   {
     "repo": "gecrooks/PhysicsAI",
@@ -1527,7 +1758,10 @@
     "license_url": "https://github.com/gecrooks/PhysicsAI/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "physicsai",
+    "question": "Which entropy distributions satisfy a fluctuation theorem?",
+    "prompt": "Try a distribution with mass at both positive and negative entropy production. What relation between the two probabilities does the theorem require?"
   },
   {
     "repo": "GustavFredrikson/lean-swedish-law",
@@ -1546,7 +1780,10 @@
     "license_url": "https://github.com/GustavFredrikson/lean-swedish-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/GustavFredrikson/lean-swedish-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "swedish-statute-book",
+    "question": "Do Swedish statutes still cite law in force?",
+    "prompt": "Check the date of repeal against the date of the referring text. Does the reference concern historical conduct, a transitional provision or a rule meant to apply today?"
   },
   {
     "repo": "haraldschilly/austrian-law-lean",
@@ -1565,7 +1802,10 @@
     "license_url": "https://github.com/haraldschilly/austrian-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "toolchain_url": "https://github.com/haraldschilly/austrian-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "austrian-law-in-lean",
+    "question": "Can a statutory exception ever apply in Austria?",
+    "prompt": "Find an unresolved issue and inspect how it is represented. Can the model record conflicting interpretations without silently selecting one as a default?"
   },
   {
     "repo": "hristovassilev/lean-montreal-law",
@@ -1584,7 +1824,10 @@
     "license_url": "https://github.com/hristovassilev/lean-montreal-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.1",
     "toolchain_url": "https://github.com/hristovassilev/lean-montreal-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "montreal-bylaws",
+    "question": "Can the same ride trigger two different Montréal fines?",
+    "prompt": "Choose a bylaw from the catalogue and locate its provision in the Lean files. Which observations came from scanning metadata and which depend on a translated rule?"
   },
   {
     "repo": "iasakura/lean-yjs",
@@ -1604,7 +1847,10 @@
     "license_url": "https://github.com/iasakura/lean-yjs/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.26.0-rc2",
     "toolchain_url": "https://github.com/iasakura/lean-yjs/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-yjs",
+    "question": "Will two documents converge after edits arrive out of order?",
+    "prompt": "Try delivering two independent edits in opposite orders to two replicas. Then repeat with a deletion that depends on a prior insertion. Which schedules satisfy the theorem?"
   },
   {
     "repo": "jdhart81/ecolib",
@@ -1624,7 +1870,10 @@
     "license_url": "https://github.com/jdhart81/ecolib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/jdhart81/ecolib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "ecolib",
+    "question": "Can an AI reconstruct proofs in conservation science?",
+    "prompt": "Compare a benchmark statement with its fully proved counterpart. Which imported results remain available to a solver once the original proof is removed?"
   },
   {
     "repo": "jnmarti/lean-tax-sv",
@@ -1643,7 +1892,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/jnmarti/lean-tax-sv/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "el-salvador-tax-code",
+    "question": "How did El Salvador organise its tax code?",
+    "prompt": "Look up a repealed article and follow a citation to its number. How does the index distinguish a historical target from a provision still in force?"
   },
   {
     "repo": "jonbaldie/nietzsche",
@@ -1663,7 +1915,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/jonbaldie/nietzsche/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "nietzsche-in-lean",
+    "question": "Which claims follow from a reading of Nietzsche?",
+    "prompt": "Compare a claim about the date of a work with an inference about eternal recurrence. Which one depends on a contested interpretation of Nietzsche’s concepts?"
   },
   {
     "repo": "JUCK-Kurohasu/law-jp-lean",
@@ -1682,7 +1937,10 @@
     "license_url": "https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "japanese-law-kernel",
+    "question": "Can a small checker find broken Japanese legal references?",
+    "prompt": "Trace an article identifier from generated data into the handwritten checker. Could an extraction mistake produce a successful check of the wrong target?"
   },
   {
     "repo": "jxia3/formal-quantization",
@@ -1702,7 +1960,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/jxia3/formal-quantization/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formal-quantization",
+    "question": "How far can rounding a network’s weights move its output?",
+    "prompt": "Choose a small weight close to a rounding boundary. Compare the rational calculation with a finite-precision run and locate the first place the two could disagree."
   },
   {
     "repo": "kalbornoz-vibe/br-tax-lean",
@@ -1721,7 +1982,10 @@
     "license_url": "https://github.com/kalbornoz-vibe/br-tax-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.16.0",
     "toolchain_url": "https://github.com/kalbornoz-vibe/br-tax-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "brazilian-tax-reform",
+    "question": "Can a rounding rule change Brazilian consumption taxes?",
+    "prompt": "Begin with a worked example and identify the variables in the corresponding general claim. Which restrictions on those variables would exclude a plausible transaction?"
   },
   {
     "repo": "l0cka/lean-aus-law",
@@ -1740,7 +2004,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.16.0",
     "toolchain_url": "https://github.com/l0cka/lean-aus-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "australian-commonwealth-law",
+    "question": "How do Australian regulations connect to federal acts?",
+    "prompt": "Find an instrument that refers to its enabling act. Does the audit resolve references across both document types, and how does it handle different versions?"
   },
   {
     "repo": "lean-cn-law/lean-cn-law",
@@ -1759,7 +2026,10 @@
     "license_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/lean-cn-law/lean-cn-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-china-law",
+    "question": "Where do Chinese statutory thresholds create sudden jumps?",
+    "prompt": "Calculate the result on both sides of one threshold. Compare the size of the jump under the existing rule with the jump after a proposed amendment."
   },
   {
     "repo": "LeanEconomics/InternationalEconomics",
@@ -1779,7 +2049,10 @@
     "license_url": "https://github.com/LeanEconomics/InternationalEconomics/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "international-economics",
+    "question": "Why might a sovereign borrower repay its debt?",
+    "prompt": "Compare the immediate gain from default with the future cost of losing access to borrowing. Which assumption makes the government value its future reputation?"
   },
   {
     "repo": "LeanEconomics/LeanEconomics",
@@ -1799,7 +2072,10 @@
     "license_url": "https://github.com/LeanEconomics/LeanEconomics/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.34.0",
     "toolchain_url": "https://github.com/LeanEconomics/LeanEconomics/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "leaneconomics",
+    "question": "Can an economy with uncertain earnings have a unique rate?",
+    "prompt": "Find the constraint on household assets. Would allowing even a small negative balance change the admissible choices used by the convergence argument?"
   },
   {
     "repo": "LeanEconomics/MonetaryEconomics",
@@ -1819,7 +2095,10 @@
     "license_url": "https://github.com/LeanEconomics/MonetaryEconomics/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "monetary-economics",
+    "question": "What assumptions connect monetary policy and inflation?",
+    "prompt": "Choose a correction in a chapter guide and compare the printed expression with its formal replacement. Which step of the derivation depends on the correction?"
   },
   {
     "repo": "LeanMachineLearning/LML",
@@ -1838,7 +2117,10 @@
     "license_url": "https://github.com/LeanMachineLearning/LML/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "toolchain_url": "https://github.com/LeanMachineLearning/LML/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-machine-learning",
+    "question": "What belongs in a shared library for machine learning?",
+    "prompt": "Check which library supplies a result before using it. How does a reader establish whether the theorem has passed the core library’s review process?"
   },
   {
     "repo": "leanprover-community/lean-perfectoid-spaces",
@@ -1857,7 +2139,10 @@
     "license_url": "https://github.com/leanprover-community/lean-perfectoid-spaces/blob/master/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "perfectoid-spaces",
+    "question": "How do you define a perfectoid space in Lean?",
+    "prompt": "Trace the definition of a perfectoid space to one of its underlying algebraic structures. Which compatibility requirements must hold before the definition can be applied?"
   },
   {
     "repo": "leanprover-community/lean4-metaprogramming-book",
@@ -1876,7 +2161,10 @@
     "license_url": "https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc2",
     "toolchain_url": "https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "metaprogramming-in-lean",
+    "question": "How can a Lean program construct a proof?",
+    "prompt": "Run a tactic on a small goal and inspect what it constructs. Which parts of the search are specific to the tactic and which are checked by the kernel?"
   },
   {
     "repo": "leanprover-community/mathematics_in_lean",
@@ -1895,7 +2183,10 @@
     "license_url": "https://github.com/leanprover-community/mathematics_in_lean/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.34.0",
     "toolchain_url": "https://github.com/leanprover-community/mathematics_in_lean/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "mathematics-in-lean",
+    "question": "How do you write your first mathematical proof in Lean?",
+    "prompt": "Choose an exercise with a familiar mathematical statement. Find its definition in Mathlib and try proving the first step by unfolding that definition."
   },
   {
     "repo": "leanprover-community/mathlib4",
@@ -1914,7 +2205,10 @@
     "license_url": "https://github.com/leanprover-community/mathlib4/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc2",
     "toolchain_url": "https://github.com/leanprover-community/mathlib4/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "mathlib",
+    "question": "Which mathematical building blocks can Lean projects reuse?",
+    "prompt": "Find a theorem with more general hypotheses than your example needs. Which structure must an object provide to reuse the theorem without writing a new proof?"
   },
   {
     "repo": "leanprover/cslib",
@@ -1934,7 +2228,10 @@
     "license_url": "https://github.com/leanprover/cslib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc2",
     "toolchain_url": "https://github.com/leanprover/cslib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "cslib",
+    "question": "What foundations can computer science proofs share?",
+    "prompt": "Choose a concept shared by two computer science projects. Compare the interface requirements with the information available in each concrete implementation."
   },
   {
     "repo": "leloykun/steepest-descent-lean",
@@ -1954,7 +2251,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/leloykun/steepest-descent-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "steepest-descent",
+    "question": "How does the choice of norm affect steepest descent?",
+    "prompt": "Hold the objective and starting point fixed and change the norm. Does the same direction still give the steepest decrease under the new constraint?"
   },
   {
     "repo": "lexifina/lean-africa-law",
@@ -1973,7 +2273,10 @@
     "license_url": "https://github.com/lexifina/lean-africa-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/lexifina/lean-africa-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "african-law-in-lean",
+    "question": "Do national copies agree with regional African law?",
+    "prompt": "Compare a regional provision with one national copy. Before treating a discrepancy as a legal difference, check dates, language and whether both texts are complete."
   },
   {
     "repo": "lexifina/lean-brazil-law",
@@ -1992,7 +2295,10 @@
     "license_url": "https://github.com/lexifina/lean-brazil-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/lexifina/lean-brazil-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "brazilian-federal-law",
+    "question": "Which Brazilian references broke after renumbering?",
+    "prompt": "Trace a paragraph through a renumbering. Does the old identifier now point nowhere, or does it resolve to a different provision with a different meaning?"
   },
   {
     "repo": "lexifina/lean-romania-law",
@@ -2011,7 +2317,10 @@
     "license_url": "https://github.com/lexifina/lean-romania-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/lexifina/lean-romania-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "romanian-law-in-lean",
+    "question": "Is a Romanian provision repealed or missing from the data?",
+    "prompt": "Locate the category of references the audit counts without resolving. Recalculate the denominator using only the references for which a target was actually checked."
   },
   {
     "repo": "LightLikeProject/lightlike",
@@ -2031,7 +2340,10 @@
     "license_url": "https://github.com/LightLikeProject/lightlike/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/LightLikeProject/lightlike/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lightlike",
+    "question": "Which quantum gravity claims still need assumptions?",
+    "prompt": "Pick a result marked conditional and inspect its source attribution. Which claim would have to be established separately to remove the condition?"
   },
   {
     "repo": "lszoszk/iccpr-lean",
@@ -2050,7 +2362,10 @@
     "license_url": "https://github.com/lszoszk/iccpr-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.23.0",
     "toolchain_url": "https://github.com/lszoszk/iccpr-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "iccpr-in-lean",
+    "question": "Do language versions of a rights treaty line up?",
+    "prompt": "Compare an ordinary restriction on a right with an exceptional derogation. How does the representation distinguish their conditions and the affected provisions?"
   },
   {
     "repo": "madeyexz/taiwan-law-lean",
@@ -2069,7 +2384,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/madeyexz/taiwan-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "taiwans-constitution",
+    "question": "Which version of Taiwan’s Constitution applied on a given day?",
+    "prompt": "Choose an amendment date and inspect the day before, the effective day and the following day. Which version controls on the boundary itself?"
   },
   {
     "repo": "marekkowalczyk/polish-law-lean",
@@ -2088,7 +2406,10 @@
     "license_url": "https://github.com/marekkowalczyk/polish-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.29.1",
     "toolchain_url": "https://github.com/marekkowalczyk/polish-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "polishlawlean",
+    "question": "Can a Polish civil procedure prerequisite be decided by code?",
+    "prompt": "Take a hypothetical civil procedure case and remove one factual input. Which conditions become undecidable, and which procedural consequences still follow?"
   },
   {
     "repo": "maria-rcks/chiLEAN",
@@ -2107,7 +2428,10 @@
     "license_url": "https://github.com/maria-rcks/chiLEAN/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/maria-rcks/chiLEAN/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "chilean",
+    "question": "How much of Chile’s Constitution has changed since 1980?",
+    "prompt": "Compare a short amendment replacing a decisive phrase with a long amendment reorganising text. Which difference would a count of changed words make visible?"
   },
   {
     "repo": "matanyall/lean-ketubah",
@@ -2126,7 +2450,10 @@
     "license_url": "https://github.com/matanyall/lean-ketubah/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/matanyall/lean-ketubah/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-ketubah",
+    "question": "Which conditions change a ketubah payment?",
+    "prompt": "Try a date in an extra month of a leap year, then hold the date fixed and change one witness. Which checks operate independently of each other?"
   },
   {
     "repo": "Mati46p/pl-law-verify",
@@ -2145,7 +2472,10 @@
     "license_url": "https://github.com/Mati46p/pl-law-verify/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Mati46p/pl-law-verify/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "pl-law-verify",
+    "question": "What can a structural audit of Polish statutes establish?",
+    "prompt": "Find a norm whose classification determines a later result. If it were classified as permission instead of obligation, which conclusions would need to be reconsidered?"
   },
   {
     "repo": "mfurkanakinci/lean-turkish-law",
@@ -2164,7 +2494,10 @@
     "license_url": "https://github.com/mfurkanakinci/lean-turkish-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/mfurkanakinci/lean-turkish-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "turkish-law-in-lean",
+    "question": "How do Turkish legal calculators use statutory references?",
+    "prompt": "Select a flagged citation and look for the matching Lean declaration. Which part of the finding can be reproduced by the formal experiment?"
   },
   {
     "repo": "michalasobczak/nomystria-polskie-prawo-lean",
@@ -2184,7 +2517,10 @@
     "license_url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/michalasobczak/nomystria-polskie-prawo-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "nomystria",
+    "question": "Can a second review confirm a Polish citation error?",
+    "prompt": "Follow one reference from the initial analysis through the second review. If the models agree, what independent evidence from the statute would still settle the issue?"
   },
   {
     "repo": "microchipgnu/portugalean",
@@ -2203,7 +2539,10 @@
     "license_url": "https://github.com/microchipgnu/portugalean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/microchipgnu/portugalean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "portugalean",
+    "question": "Where do references in Portugal’s nine codes fail?",
+    "prompt": "Read the published version of a provision that the checker flags. Is the target absent from the source, missing in the dataset or present in an earlier version?"
   },
   {
     "repo": "MiquelNoguerAlonso/Formal-Verification",
@@ -2223,7 +2562,10 @@
     "license_url": "https://github.com/MiquelNoguerAlonso/Formal-Verification/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "us-equity-market-microstructure",
+    "question": "How do competing orders share a trade?",
+    "prompt": "Imagine two allocation rules that produce the same observed trades. What additional order-level information would distinguish them?"
   },
   {
     "repo": "mit-pdos/xv6iris",
@@ -2243,7 +2585,10 @@
     "license_url": "https://github.com/mit-pdos/xv6iris/blob/lean/LICENSE",
     "toolchain": "leanprover/lean4:v4.32.2",
     "toolchain_url": "https://github.com/mit-pdos/xv6iris/blob/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "xv6iris",
+    "question": "What survives a power cut in an operating system model?",
+    "prompt": "Trace a write interrupted by a power failure. Which parts of state survive reboot, and what must be reconstructed before execution can continue?"
   },
   {
     "repo": "nikhgarg/AppliedModelingLib",
@@ -2263,7 +2608,10 @@
     "license_url": "https://github.com/nikhgarg/AppliedModelingLib/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.30.0-rc2",
     "toolchain_url": "https://github.com/nikhgarg/AppliedModelingLib/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "appliedmodelinglib",
+    "question": "Does a checked proof capture the economist’s original claim?",
+    "prompt": "Compare a paper’s claim with the corresponding declaration. Check the range of each quantified variable and any extra assumptions flagged by the review dashboard."
   },
   {
     "repo": "nlaanait/us-tax-lean",
@@ -2282,7 +2630,10 @@
     "license_url": "https://github.com/nlaanait/us-tax-lean/blob/main/LICENSE.md",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/nlaanait/us-tax-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "us-tax-lean",
+    "question": "How do you test a model of US corporate tax rules?",
+    "prompt": "Choose a household with two sources of income. Check the coverage record before assuming both are included in the calculation."
   },
   {
     "repo": "oe-parks/Blossom",
@@ -2302,7 +2653,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.29.1",
     "toolchain_url": "https://github.com/oe-parks/Blossom/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "edmonds-blossom",
+    "question": "Can shrinking a blossom preserve a graph matching?",
+    "prompt": "Draw an odd cycle and contract it to one vertex. What information must survive contraction so that a matching can be lifted back to the original graph?"
   },
   {
     "repo": "ok-co/pllex",
@@ -2322,7 +2676,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/ok-co/pllex/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "pllex",
+    "question": "Can a Polish statute both permit and forbid an action?",
+    "prompt": "Inspect a pair of provisions classified as conflicting. Change one extracted condition and check whether the conflict depends on that reading of the text."
   },
   {
     "repo": "opencompl/lean-mlir",
@@ -2342,7 +2699,10 @@
     "license_url": "https://github.com/opencompl/lean-mlir/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:nightly-2025-12-01",
     "toolchain_url": "https://github.com/opencompl/lean-mlir/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-mlir",
+    "question": "Does a compiler rewrite preserve program behaviour?",
+    "prompt": "Choose a rewrite that replaces two expressions with one. What evidence shows that the new value is available at every point where it is used?"
   },
   {
     "repo": "openvm-org/openvm-fv",
@@ -2362,7 +2722,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.26.0",
     "toolchain_url": "https://github.com/openvm-org/openvm-fv/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "openvm",
+    "question": "Do arithmetic circuits implement the intended instruction?",
+    "prompt": "Choose one covered instruction and compare its expected register changes with the extracted circuit. Which version of the circuit is the claim about?"
   },
   {
     "repo": "peyton-thalman/retirement-tax-proofs",
@@ -2381,7 +2744,10 @@
     "license_url": "https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "retirement-tax-proofs",
+    "question": "Where do marginal tax rates spike in retirement?",
+    "prompt": "Find the limits on household income and age in the theorem. Which comparison becomes unsupported if one household member moves outside that range?"
   },
   {
     "repo": "pragyaangaur/BNS-Lean-Check",
@@ -2400,7 +2766,10 @@
     "license_url": "https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "bns-lean-check",
+    "question": "Does every cited section of India’s criminal code set a penalty?",
+    "prompt": "Compare a provision defining an offence with one specifying its punishment. Does the test distinguish a direct penalty from a reference to another section?"
   },
   {
     "repo": "PrototypeVersions/PhilosophyInLean",
@@ -2420,7 +2789,10 @@
     "license_url": "https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "philosophy-in-lean",
+    "question": "Which premises does a philosophical argument need?",
+    "prompt": "Pick a step in the knowability argument and identify the modal principle it uses. Would a weaker interpretation of knowledge support the same inference?"
   },
   {
     "repo": "pzauner/eu-law-lean",
@@ -2440,7 +2812,10 @@
     "license_url": "https://github.com/pzauner/eu-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/pzauner/eu-law-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "eu-law-in-german",
+    "question": "Can you trace an EU rule to its official German wording?",
+    "prompt": "Compare a quoted clause against the German source, then inspect its translation into a predicate. Which interpretive decisions remain even when every word matches?"
   },
   {
     "repo": "richardsondx/lean-canadian-law",
@@ -2459,7 +2834,10 @@
     "license_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.23.0",
     "toolchain_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "canadian-law-in-lean",
+    "question": "Can both language versions of Canadian law resolve a citation?",
+    "prompt": "Look up the same reference in both language versions. Does successful resolution tell you whether the surrounding obligations have the same meaning?"
   },
   {
     "repo": "richardsondx/lean-geophysics-climate",
@@ -2479,7 +2857,10 @@
     "license_url": "https://github.com/richardsondx/lean-geophysics-climate/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/richardsondx/lean-geophysics-climate/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "geophysics-in-lean",
+    "question": "What happens to a dipole field when distance doubles?",
+    "prompt": "Calculate the predicted field strength at twice and three times the initial distance. Which assumptions about the source geometry are necessary for this scaling?"
   },
   {
     "repo": "Robby955/FormalSLT",
@@ -2499,7 +2880,10 @@
     "license_url": "https://github.com/Robby955/FormalSLT/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.32.2",
     "toolchain_url": "https://github.com/Robby955/FormalSLT/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formalslt",
+    "question": "How reliable is a model score after repeated evaluation?",
+    "prompt": "Compare a bound for one fixed sample size with a guarantee intended to hold over time. Which one permits deciding when to stop after seeing the data?"
   },
   {
     "repo": "rodolfor-s/lean-quinfo-lectures",
@@ -2519,7 +2903,10 @@
     "license_url": "https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.0",
     "toolchain_url": "https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "quantum-information-lectures",
+    "question": "Can a quantum information lecture run as a Lean program?",
+    "prompt": "Find the source of a slide with a displayed theorem. Which lines are checked mathematical statements and which are explanatory material rendered for the lecture?"
   },
   {
     "repo": "roigecode/formal-quant",
@@ -2539,7 +2926,10 @@
     "license_url": "https://github.com/roigecode/formal-quant/blob/main/LICENSE",
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "formal-quant",
+    "question": "Which trading program actually passed the evaluation?",
+    "prompt": "Trace a short sequence of events in the reference model. What test would show whether the service processes the same events in the same order?"
   },
   {
     "repo": "sachsmc/causaloptim-lean",
@@ -2559,7 +2949,10 @@
     "license_url": "https://github.com/sachsmc/causaloptim-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.31.0",
     "toolchain_url": "https://github.com/sachsmc/causaloptim-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "causaloptim",
+    "question": "Can data bound an effect without identifying it exactly?",
+    "prompt": "Choose a bound in the paper and follow the theorem map to Lean. Which assumptions about unobserved outcomes determine whether the bound applies?"
   },
   {
     "repo": "santiberis/godel-americas",
@@ -2578,7 +2971,10 @@
     "license_url": "https://github.com/santiberis/godel-americas/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/santiberis/godel-americas/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "godel-americas",
+    "question": "How do voting thresholds shape constitutional change?",
+    "prompt": "Compare two constitutional models on a tied vote. Check how each defines the denominator and whether an absent member changes the threshold."
   },
   {
     "repo": "Seinarukiro2/lean-token",
@@ -2597,7 +2993,10 @@
     "license_url": "https://github.com/Seinarukiro2/lean-token/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Seinarukiro2/lean-token/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-token",
+    "question": "Does a token model match the running program?",
+    "prompt": "Trace one input through the model and the original program. Which property is proved for every model input, and what would an untested input reveal about the comparison?"
   },
   {
     "repo": "ShirleyLIYuxin/Lean4PHYS",
@@ -2617,7 +3016,10 @@
     "license_url": null,
     "toolchain": null,
     "toolchain_url": null,
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean4phys",
+    "question": "Can language models formalise university physics problems?",
+    "prompt": "Pick a textbook task and inspect its formal units. Does the benchmark require deriving the numerical answer, proving a relation or supplying a missing argument?"
   },
   {
     "repo": "starkbbk/lean-quorum",
@@ -2637,7 +3039,10 @@
     "license_url": "https://github.com/starkbbk/lean-quorum/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.33.0-rc1",
     "toolchain_url": "https://github.com/starkbbk/lean-quorum/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "lean-quorum",
+    "question": "When must two voting quorums agree?",
+    "prompt": "Feed the same voter’s choice to the collector twice. Which invariant would prevent duplicate input from being mistaken for support from two different voters?"
   },
   {
     "repo": "substratum-labs/harmonia",
@@ -2657,7 +3062,10 @@
     "license_url": "https://github.com/substratum-labs/harmonia/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/substratum-labs/harmonia/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "harmonia",
+    "question": "Which votes must a distributed system remember after a crash?",
+    "prompt": "Work through the three-node example with one restart between votes. Which fact has to persist to stop a node supporting two incompatible certificates?"
   },
   {
     "repo": "succinctlabs/sp1-lean",
@@ -2677,7 +3085,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/succinctlabs/sp1-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "sp1-hypercube",
+    "question": "Do circuit constraints force the right processor result?",
+    "prompt": "Write the correspondence as two implications. Which direction rules out an incorrect result, and which ensures that every correct result is accepted?"
   },
   {
     "repo": "swissspidy/lean-ch-law",
@@ -2696,7 +3107,10 @@
     "license_url": "https://github.com/swissspidy/lean-ch-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/swissspidy/lean-ch-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "swiss-federal-law",
+    "question": "Which Swiss drafting issues survive a manual review?",
+    "prompt": "Compare the number of acts represented with the number of provisions checked within one act. What does the published coverage figure actually count?"
   },
   {
     "repo": "tajo48/lean-pl-konstytucja",
@@ -2715,7 +3129,10 @@
     "license_url": "https://github.com/tajo48/lean-pl-konstytucja/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/tajo48/lean-pl-konstytucja/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "polish-constitution",
+    "question": "Does Poland’s Constitution refer consistently to itself?",
+    "prompt": "Pick an internal constitutional reference and then one pointing to an ordinary statute. Which target can be resolved using the encoded text alone?"
   },
   {
     "repo": "TankTechnology/CLRS-Lean",
@@ -2735,7 +3152,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.32.0-rc1",
     "toolchain_url": "https://github.com/TankTechnology/CLRS-Lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "clrs-lean",
+    "question": "How do you prove a textbook algorithm’s running time?",
+    "prompt": "Find the invariant for one loop. Which argument shows that the output is correct, and which separate argument bounds how often the loop can run?"
   },
   {
     "repo": "team-mirai/jp-law-lean",
@@ -2754,7 +3174,10 @@
     "license_url": "https://github.com/team-mirai/jp-law-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/team-mirai/jp-law-lean/blob/main/lean/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "team-mirai-japanese-law",
+    "question": "How can Japanese law be checked at national scale?",
+    "prompt": "Choose a passage flagged for wording and locate any references it contains. Could every reference resolve successfully while the wording remains ambiguous?"
   },
   {
     "repo": "teorth/equational_theories",
@@ -2773,7 +3196,10 @@
     "license_url": "https://github.com/teorth/equational_theories/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.29.1",
     "toolchain_url": "https://github.com/teorth/equational_theories/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "equational-theories",
+    "question": "Which algebraic identities imply one another?",
+    "prompt": "Inspect a small counterexample and evaluate both equations on it. Which one must hold for all assignments, and which needs only a single failing assignment?"
   },
   {
     "repo": "teorth/pfr",
@@ -2792,7 +3218,10 @@
     "license_url": "https://github.com/teorth/pfr/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.37.0-rc1",
     "toolchain_url": "https://github.com/teorth/pfr/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "polynomial-freimanruzsa",
+    "question": "Can entropy explain the structure of a sumset?",
+    "prompt": "Locate an entropy inequality used in the proof. How does the argument move from a distribution on a finite set back to a claim about the set itself?"
   },
   {
     "repo": "the-matter-lab/fqchem",
@@ -2812,7 +3241,10 @@
     "license_url": "https://github.com/the-matter-lab/fqchem/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0-rc2",
     "toolchain_url": "https://github.com/the-matter-lab/fqchem/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "fqchem",
+    "question": "When does a quantum potential become unique?",
+    "prompt": "Compare a variational minimum with the conditional uniqueness result. Which hypotheses about the system are supplied externally in each case?"
   },
   {
     "repo": "thewulf7/lean-cz-law",
@@ -2831,7 +3263,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/thewulf7/lean-cz-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "czech-law-in-lean",
+    "question": "Can official Czech legal records reveal drafting errors?",
+    "prompt": "Trace a provision from the ministry’s record to its Lean representation. Check how an amendment changes both the text and the identifiers used by later references."
   },
   {
     "repo": "thoriqakbar0/hukum-id-lean",
@@ -2850,7 +3285,10 @@
     "license_url": "https://github.com/thoriqakbar0/hukum-id-lean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.19.0",
     "toolchain_url": "https://github.com/thoriqakbar0/hukum-id-lean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "hukum-indonesia",
+    "question": "Where do Indonesian legal calculations change at a boundary?",
+    "prompt": "Pick an encoded threshold and compare equality with the nearest admissible values above and below. Which word in the published provision decides the equality case?"
   },
   {
     "repo": "Trinkle23897/lean-us-ca-tax",
@@ -2869,7 +3307,10 @@
     "license_url": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "california-federal-tax",
+    "question": "How do California and US federal taxes interact?",
+    "prompt": "Compare one synthetic household across both calculations. Which federal amount enters the state calculation, and does the comparison calculator use the same tax year?"
   },
   {
     "repo": "unbalancedparentheses/lean4-baremetal",
@@ -2889,7 +3330,10 @@
     "license_url": null,
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/unbalancedparentheses/lean4-baremetal/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "bare-metal-lean",
+    "question": "Can a Lean program run directly on a processor?",
+    "prompt": "Choose a valid frame and trace it through encoding and decoding. Which inputs fall outside that round-trip guarantee, and where is validity defined?"
   },
   {
     "repo": "Verilean/hesper",
@@ -2909,7 +3353,10 @@
     "license_url": "https://github.com/Verilean/hesper/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.28.0",
     "toolchain_url": "https://github.com/Verilean/hesper/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "hesper",
+    "question": "Can Lean express a GPU computation?",
+    "prompt": "Take a simple function with a known derivative. Compare the symbolic derivative with the value produced by the experimental implementation and identify the claimed guarantee."
   },
   {
     "repo": "Vikmanou/lean-roblox-creator-docs",
@@ -2928,7 +3375,10 @@
     "license_url": "https://github.com/Vikmanou/lean-roblox-creator-docs/blob/master/LICENSE",
     "toolchain": "leanprover/lean4:v4.36.0",
     "toolchain_url": "https://github.com/Vikmanou/lean-roblox-creator-docs/blob/master/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "roblox-creator-docs",
+    "question": "Which documentation inconsistencies are intentional?",
+    "prompt": "Review one rejected hypothesis about the documentation. What evidence would distinguish an intentional exception from an inconsistency in the published reference?"
   },
   {
     "repo": "vinicius-pi/PrecedentLean-Capstone",
@@ -2947,7 +3397,10 @@
     "license_url": "https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "precedentlean",
+    "question": "Can one ruling fit every live reading of a precedent?",
+    "prompt": "Change one factor supporting the losing side. Which reasons could still justify the original outcome, and does the model require the ruling to mention them?"
   },
   {
     "repo": "vinicius-pi/SeldenLean",
@@ -2966,7 +3419,10 @@
     "license_url": "https://github.com/vinicius-pi/SeldenLean/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/vinicius-pi/SeldenLean/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "seldenlean",
+    "question": "What if judges agree on the outcome but dispute the facts?",
+    "prompt": "Keep the proposed ruling fixed and vary the interpretation of one earlier decision. Which readings allow the new decision to remain consistent with the record?"
   },
   {
     "repo": "xiyin137/PhysicsLogic",
@@ -2986,7 +3442,10 @@
     "license_url": "https://github.com/xiyin137/PhysicsLogic/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.29.0-rc1",
     "toolchain_url": "https://github.com/xiyin137/PhysicsLogic/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "physicslogic",
+    "question": "Which assumptions give signals a speed limit?",
+    "prompt": "Find where the maximum signal speed enters the light-cone argument. If that premise were removed, which step could no longer exclude a distant event?"
   },
   {
     "repo": "yuiseki/LeanSpatialStatistics",
@@ -3006,6 +3465,9 @@
     "license_url": "https://github.com/yuiseki/LeanSpatialStatistics/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.35.0",
     "toolchain_url": "https://github.com/yuiseki/LeanSpatialStatistics/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12"
+    "reviewed": "2026-12-12",
+    "slug": "spatial-statistics-in-lean",
+    "question": "What can nearby observations tell us about an unseen location?",
+    "prompt": "Compare two unsampled locations at the same distance from an observation. Which assumptions about direction and covariance make their predicted values comparable?"
   }
 ]

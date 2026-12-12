@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite this directory when using its catalogue data."
+type: dataset
+title: "Awesome Proofs — Lean in the wild"
+authors:
+  - name: "Awesome Proofs contributors"
+url: "https://ukituki.github.io/awesome-proofs/"
+repository-code: "https://github.com/ukituki/awesome-proofs"
+license: CC0-1.0
+keywords:
+  - Lean
+  - formal verification
+  - theorem proving

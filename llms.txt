@@ -1,0 +1,43 @@
+# Awesome Proofs
+
+> Browse 154 public Lean projects across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+
+Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
+
+## Directory
+
+- [Project data in JSON](https://ukituki.github.io/awesome-proofs/projects.json)
+- [Review method](https://ukituki.github.io/awesome-proofs/about/)
+- [GitHub repository](https://github.com/ukituki/awesome-proofs)
+- [Citation](https://github.com/ukituki/awesome-proofs/blob/main/CITATION.cff)
+
+## Collections
+
+- [Rules you can run](https://ukituki.github.io/awesome-proofs/collections/rules-you-can-run/) — When can a rule become a working calculator?
+- [Proofs for AI](https://ukituki.github.io/awesome-proofs/collections/proofs-for-ai/) — What can we prove about AI decisions?
+- [Markets & incentives](https://ukituki.github.io/awesome-proofs/collections/markets-incentives/) — How do incentives change a market?
+- [Law in Poland](https://ukituki.github.io/awesome-proofs/collections/law-in-poland/) — Can Lean find problems in Polish law?
+- [Models of nature](https://ukituki.github.io/awesome-proofs/collections/models-of-nature/) — Where do proofs meet observations in science?
+- [Competing interpretations](https://ukituki.github.io/awesome-proofs/collections/competing-interpretations/) — What if two interpretations both fit the evidence?
+- [Learning Lean](https://ukituki.github.io/awesome-proofs/collections/learning-lean/) — Where should you start learning Lean?
+- [From model to software](https://ukituki.github.io/awesome-proofs/collections/from-model-to-software/) — When does a proof cover the code that runs?
+
+## Subjects
+
+- [Law](https://ukituki.github.io/awesome-proofs/subject/law/) — Can Lean spot a broken legal reference?
+- [Tax & trade](https://ukituki.github.io/awesome-proofs/subject/tax-trade/) — When do tax and trade thresholds change an outcome?
+- [Physics](https://ukituki.github.io/awesome-proofs/subject/physics/) — What does it take to prove a result in physics?
+- [Chemistry](https://ukituki.github.io/awesome-proofs/subject/chemistry/) — Which chemical claims can a proof assistant check?
+- [Life sciences](https://ukituki.github.io/awesome-proofs/subject/life-sciences/) — What can formal proofs tell us about living systems?
+- [Earth science](https://ukituki.github.io/awesome-proofs/subject/earth-science/) — How do you check a model of the Earth?
+- [Economics](https://ukituki.github.io/awesome-proofs/subject/economics/) — Which economic results depend on hidden assumptions?
+- [Finance](https://ukituki.github.io/awesome-proofs/subject/finance/) — Which financial guarantees survive a change of assumptions?
+- [Algorithms](https://ukituki.github.io/awesome-proofs/subject/algorithms/) — How can we tell if an algorithm always works?
+- [Hardware](https://ukituki.github.io/awesome-proofs/subject/hardware/) — Does a circuit implement its specification?
+- [Software](https://ukituki.github.io/awesome-proofs/subject/software/) — How close is a verified model to the software we run?
+- [AI](https://ukituki.github.io/awesome-proofs/subject/ai/) — What can Lean verify about an AI system?
+- [Statistics](https://ukituki.github.io/awesome-proofs/subject/statistics/) — What can the data actually identify?
+- [Mathematics](https://ukituki.github.io/awesome-proofs/subject/mathematics/) — How do mathematicians turn a paper into a proof?
+- [Society](https://ukituki.github.io/awesome-proofs/subject/society/) — What happens when people act strategically under a rule?
+- [Humanities](https://ukituki.github.io/awesome-proofs/subject/humanities/) — Can two readings of a text be compared formally?
+- [Philosophy](https://ukituki.github.io/awesome-proofs/subject/philosophy/) — What follows if we remove a premise?

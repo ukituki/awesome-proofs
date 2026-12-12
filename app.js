@@ -28,7 +28,6 @@ const palette={
 'Mathematics':['math','#4951ba','#ebedff'],
 'Society & culture':['book','#ab403c','#ffeaea']}
 let sets = []
-const definitions={'Formal theory':'Definitions and theorems about a mathematical or conceptual model.','Data audit':'Checks on a particular body of documents or data.','Rule engine':'Rules that compute an outcome from supplied facts.','Verified software':'Reasoning about a program or specification. Coverage varies by component.','Reference library':'Shared definitions, models or results intended for reuse.','Teaching':'Exercises, lectures or guided examples.','Benchmark':'Tasks or statements for evaluating solvers and methods.'}
 let all=[],list=[],saved=new Set(),limit=18,localOnly=false,params=new URLSearchParams(location.search)
 try{saved=new Set(JSON.parse(localStorage.getItem('awesome-proofs-saved')||'[]'))}catch{localOnly=true}
 const dlg=$('#dialog'),query=$('#query'),get=k=>params.get(k)||'',isSaved=()=>get('saved')==='1'
@@ -51,19 +50,17 @@ function selectRows(){
 }
 function label(r){let [symbol,tone,tint]=palette[r.group];return '<div class="label" style="--tone:'+tone+';--tint:'+tint+'"><div class="mark">'+icon(symbol)+'</div>'+esc(r.domain)+'</div>'}
 function bookmark(r){let is=saved.has(r.repo);return '<button class="save '+(is?'saved':'')+'" aria-label="'+(is?'Unsave ':'Save ')+esc(r.name)+'" aria-pressed="'+is+'" data-save="'+r.repo+'">'+icon('bookmark')+'</button>'}
-function card(r){const p=new URLSearchParams(params);p.set('project',r.repo);return '<article class="card"><div class="cardHead">'+label(r)+bookmark(r)+'</div><h3><a data-open="'+r.repo+'" href="'+esc(url(p))+'">'+esc(r.name)+'</a></h3><p>'+esc(r.summary)+'</p><div class="foot"><span class="kind">'+esc(r.kind)+'</span><span class="meta">'+icon('repo')+'<span>'+esc(r.repo.split('/')[0])+'</span></span></div></article>'}
+function card(r){return '<article class="card"><div class="cardHead">'+label(r)+bookmark(r)+'</div><h3><a href="p/'+r.slug+'/">'+esc(r.name)+'</a></h3><p>'+esc(r.summary)+'</p><div class="foot"><span class="kind">'+esc(r.kind)+'</span><span class="meta">'+icon('repo')+'<span>'+esc(r.repo.split('/')[0])+'</span></span></div></article>'}
 function cards(){
  $('#grid').innerHTML=list.length?list.slice(0,limit).map(card).join(''):'<div class="empty"><h2>'+(isSaved()&&!saved.size?'No saved projects yet':'No matching projects')+'</h2><p>'+(isSaved()&&!saved.size?'Use the bookmark on a project to save it on this device.':'Try a broader search or clear the current filters.')+'</p><button class="border" data-home>Explore all projects</button></div>'
  $('#more').innerHTML=list.length>limit?'<button class="border" id="load">Show more projects</button><span>Showing '+limit+' of '+list.length+'</span>':''
 }
 const activeKeys=['domain','kind','license']
 function render(){
- const page=['collections','about'].includes(get('page'))?get('page'):'explore'
+ const page='explore'
  els('.tabs a').forEach(x=>{x.classList.toggle('on',x.id===page&&!isSaved());if(x.classList.contains('on'))x.setAttribute('aria-current','page');else x.removeAttribute('aria-current')})
  $('#savedNum').textContent=saved.size||'';$('#saved').classList.toggle('on',isSaved())
- $('#directory').hidden=$('#hero').hidden=page!=='explore';$('#page').hidden=page==='explore'
  list=selectRows()
- if(page==='explore'){
  if(query.value!==get('q'))query.value=get('q')
  $('#sort').value=get('sort')
  const groups=['',...Object.keys(palette)]
@@ -72,26 +69,13 @@ function render(){
  $('#filterNum').textContent=activeKeys.filter(k=>get(k)).length||''
  $('#active').innerHTML=['selection','saved','collection',...activeKeys,'q'].filter(k=>get(k)).map(k=>'<button class="tag" data-clear="'+k+'">'+esc(k==='selection'?'Shared list':k==='saved'?'Saved on this device':get(k))+' '+icon('cross')+'</button>').join('')+(['selection','saved','collection',...activeKeys,'group','q'].some(k=>get(k))?'<button data-home>Clear all</button>':'')
  cards()
- }else $('#page').innerHTML=page==='about'?about():collectionPage()
- let project=findRepo(get('project'));document.title=(project?project.name:page==='explore'?'Lean in the wild':page==='about'?'About':'Collections')+' · Awesome Proofs'
- if(project)details(project);else if(dlg.open)dlg.close()
+ if(dlg.open)dlg.close()
 }
-function collectionPage(){return '<h1>Collections</h1><p>Short reading lists that bring different approaches to the same question together.</p><div class="collectionList">'+sets.map(([title,description,names])=>'<a class="collection" href="?collection='+encodeURIComponent(title)+'">'+label(all.find(r=>r.name===names[0])).replace(/<\/div>[^<]+<\/div>$/,'</div></div>')+'<h3>'+esc(title)+'</h3><p>'+esc(description)+'</p><span class="meta">'+names.length+' projects</span></a>').join('')+'</div>'}
-function about(){return '<h1>About Awesome Proofs</h1><p>Lean is a programming language and proof assistant. It can check whether a conclusion follows from explicit definitions and assumptions. This independent directory looks at how people use it across '+new Set(all.map(r=>r.domain)).size+' subjects.</p><h2>How to read an entry</h2><p>Start with the model, then read the scope note. A proof about a tax calculation depends on how the legislation was translated. A proof about software may apply only to its specification. Follow the source link to inspect each project’s own claims and limitations.</p><h2>Selection & sources</h2><p>We selected public repositories with a documented Lean application, library, teaching resource or benchmark, without a publication date cutoff. We used GitHub, project documentation and <a href="https://github.com/lexifina/awesome-formal-law">Awesome Formal Law</a> for discovery. The selection is curated and incomplete. The order highlights examples from different fields and does not rank quality.</p><h2>What was checked</h2><p>Descriptions reflect project documentation and selected source files. We did not rebuild the repositories or audit their proofs. A repository may include open obligations, assumed results or partial models. Counts come from the authors. Legal and financial examples describe research models.</p><h2>Project types</h2>'+Object.entries(definitions).map(([k,v])=>'<p><strong>'+k+'</strong> · '+v+'</p>').join('')+'<h2>Data & reuse</h2><p>Each record has one primary subject and type. Download the <a href="projects.json" download>JSON dataset</a> or export the current selection as CSV. Toolchain values come from linked configuration files. Licence labels reflect file headers, and separate terms can apply to data or code. A missing label means we haven’t classified the file. Check the original terms before reuse.</p><h2>Contribute</h2><p><a href="https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.md">Suggest a project</a> or <a href="https://github.com/ukituki/awesome-proofs/blob/main/CONTRIBUTING.md">submit a correction</a>. Each project has a review date in the exported dataset.</p><h2>Privacy</h2><p>Bookmarks stay in this browser. Searches and filters are stored in the URL so you can share a view. Sharing a saved list includes the repository names in the link.</p>'}
-
 function modal(body){
  dlg.innerHTML='<button class="close" aria-label="Close" data-close>'+icon('cross')+'</button>'+body
  if(!dlg.open)dlg.showModal();dlg.scrollTop=0
 }
-function closeDialog(){
- if(get('project')){if(history.state?.project)history.back();else change({project:''},'replace')}
- else dlg.close()
-}
-function details(r){
- const root='https://github.com/'+r.repo
- const link=(href,label)=>href?'<a rel="noopener" target="_blank" href="'+esc(href)+'">'+esc(label)+'</a>':'Unclassified'
- modal('<div class="row">'+label(r)+bookmark(r)+'</div><h2 id="modalHeading">'+esc(r.name)+'</h2><p>'+esc(r.summary)+'</p><h3>Scope & evidence</h3><p>'+esc(r.scope)+'</p><div class="detailTags">'+r.tags.map(t=>'<button class="tag" data-search="'+esc(t)+'">'+esc(t)+'</button>').join('')+'</div><dl><dt>Repository</dt><dd>'+link(root,r.repo)+'</dd><dt>Project type</dt><dd>'+esc(r.kind)+'</dd><dt>Toolchain</dt><dd>'+link(r.toolchain_url,r.toolchain?.replace("leanprover/lean4:","Lean "))+'</dd><dt>Reviewed</dt><dd>'+esc(r.reviewed)+'</dd><dt>Licence file</dt><dd>'+link(r.license_url,r.license)+'</dd></dl><div class="detailLinks"><a class="btn" target="_blank" rel="noopener" href="'+esc(r.source)+'">'+icon('repo')+' View source</a><button class="border" id="copyProject">'+icon('share')+' Copy link</button></div>')
-}
+function closeDialog(){dlg.close()}
 function filters(){
  const labels=['Subject','Project type','Licence label']
  const options=activeKeys.map((key,i)=>{
@@ -122,7 +106,6 @@ async function copy(button,p){
 document.addEventListener('click',e=>{
  let b=e.target.closest('button,a');if(!b)return
  const d=b.dataset
- if(d.open){if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();params.set('project',d.open);history.pushState({project:true},'',url(params));details(findRepo(d.open));document.title=findRepo(d.open).name+' · Awesome Proofs'}
  if(d.save){
  const id=d.save,adding=!saved.has(id)
  if(adding)saved.add(id);else saved.delete(id)
@@ -142,7 +125,6 @@ document.addEventListener('click',e=>{
  if(b.id==='export')exporter()
  if(b.id==='saved')home(isSaved()?{}:{saved:'1'})
  if(b.id==='load'){const n=limit;limit+=18;cards();$('#grid article:nth-child('+(n+1)+') a')?.focus({preventScroll:true})}
- if(b.id==='copyProject')copy(b,new URLSearchParams({project:get('project')}))
  if(b.id==='share'){let p=new URLSearchParams(params);if(isSaved()){p.delete('saved');p.set('selection',list.map(r=>r.repo).join(',')||'-')}copy(b,p)}
 })
 query.oninput=()=>change({q:query.value},'replace')
@@ -157,8 +139,16 @@ async function readData(path) {
   return response.json()
 }
 Promise.all([readData('projects.json'), readData('collections.json')]).then(([data, collections])=>{
+ const legacy = data.find(r=>r.repo===get('project'))
+ if(legacy)return location.replace('p/'+legacy.slug+'/')
+ const c = collections.find(r=>r.title===get('collection'))
+ if(c && !['q','group','domain','kind','license','saved','selection','sort','filter'].some(get))return location.replace('collections/'+c.slug+'/')
+ if(['collections','about'].includes(get('page')))return location.replace(get('page')+'/')
  sets = collections.map(({title, description, projects}) => [title, description, projects])
 
- all=data.map(r=>({...r,index:strip([r.name,r.domain,r.repo,r.group,r.kind,r.summary,r.scope,r.license,r.toolchain,...r.tags].join(' '))}));saved=new Set([...saved].filter(findRepo));render()
+ all=data.map(r=>({...r,index:strip([r.name,r.domain,r.repo,r.group,r.kind,r.summary,r.scope,r.question,r.prompt,r.license,r.toolchain,...r.tags].join(' '))}));saved=new Set([...saved].filter(findRepo));render()
 }).catch(err=>{$('#grid').innerHTML='<p>Unable to load the directory. <a class="link" href="./">Reload</a></p>';console.error(err)})
 
+window.addEventListener('pageshow',e=>{if(e.persisted && all.length){
+ try{saved=new Set(JSON.parse(localStorage.getItem('awesome-proofs-saved')||'[]'));if(isSaved())render();else cards();document.querySelector("#savedNum").textContent=saved.size||""}catch{}
+}})

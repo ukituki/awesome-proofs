@@ -1,0 +1,104 @@
+[
+  {
+    "title": "Law",
+    "slug": "law",
+    "question": "Can Lean spot a broken legal reference?",
+    "intro": "Try changing the date of a repeal. A citation can resolve on the day a statute passes and fail when someone uses it years later. Compare the provision, the text it points to and the effective date before deciding what the mismatch means."
+  },
+  {
+    "title": "Tax & trade",
+    "slug": "tax-trade",
+    "question": "When do tax and trade thresholds change an outcome?",
+    "intro": "Start with the amount just below a threshold, then repeat the calculation at equality. Look for rounding, exemptions and different definitions of value. Two schedules can share a formula and use different bases."
+  },
+  {
+    "title": "Physics",
+    "slug": "physics",
+    "question": "What does it take to prove a result in physics?",
+    "intro": "Follow a physical quantity from its units to the equation that uses it. Check whether a conservation law enters as an assumption or follows from other equations, and which measurements would test the model."
+  },
+  {
+    "title": "Chemistry",
+    "slug": "chemistry",
+    "question": "Which chemical claims can a proof assistant check?",
+    "intro": "Look for the step where a molecule becomes a graph or an experiment becomes an equation. A proof may rely on a restriction such as the absence of rings or the assumptions behind a particular adsorption model."
+  },
+  {
+    "title": "Life sciences",
+    "slug": "life-sciences",
+    "question": "What can formal proofs tell us about living systems?",
+    "intro": "Separate the structure of an argument from the observations that support its premises. These projects range from recovering ancestry from samples to tracing claims through a network of biological evidence."
+  },
+  {
+    "title": "Earth science",
+    "slug": "earth-science",
+    "question": "How do you check a model of the Earth?",
+    "intro": "Units, time scales and sign conventions matter in each model. Follow a stock or a field strength through a change in one input, then look for the physical assumptions that make the calculation meaningful."
+  },
+  {
+    "title": "Economics",
+    "slug": "economics",
+    "question": "Which economic results depend on hidden assumptions?",
+    "intro": "Try varying one assumption about information, preferences or what an agent can afford. An equilibrium in one environment can disappear in another, even when the rules of the market stay fixed."
+  },
+  {
+    "title": "Finance",
+    "slug": "finance",
+    "question": "Which financial guarantees survive a change of assumptions?",
+    "intro": "Look for the units in which risk is measured, the order in which payments occur and the conditions on a pricing argument. An identity about cash flows and a claim about market behaviour require different evidence."
+  },
+  {
+    "title": "Algorithms",
+    "slug": "algorithms",
+    "question": "How can we tell if an algorithm always works?",
+    "intro": "Check that a procedure terminates and returns a valid answer. For optimisation problems, look for a separate reason why no other valid answer can do better. A time bound adds another claim."
+  },
+  {
+    "title": "Hardware",
+    "slug": "hardware",
+    "question": "Does a circuit implement its specification?",
+    "intro": "Trace one instruction through its representation as bits, a circuit and an expected output. Ask which direction of the correspondence is proved and which compiler or simulation steps have their own tests."
+  },
+  {
+    "title": "Software",
+    "slug": "software",
+    "question": "How close is a verified model to the software we run?",
+    "intro": "A proof may describe source code, an intermediate language or an independent specification. Look for the step that connects it to the executable and whether that connection comes from translation, proof or testing."
+  },
+  {
+    "title": "AI",
+    "slug": "ai",
+    "question": "What can Lean verify about an AI system?",
+    "intro": "Follow one prediction from model parameters to a score. A bound on numerical error, a result about training and a guarantee about evaluation each depend on a different set of assumptions."
+  },
+  {
+    "title": "Statistics",
+    "slug": "statistics",
+    "question": "What can the data actually identify?",
+    "intro": "Try to describe two processes that generate the same observations. If they imply different answers, the data may support a range of values. Look for assumptions that narrow that range."
+  },
+  {
+    "title": "Mathematics",
+    "slug": "mathematics",
+    "question": "How do mathematicians turn a paper into a proof?",
+    "intro": "A named theorem can depend on years of work defining the objects it mentions. Follow the links from a statement to its definitions and check whether it has a proof, a conditional result or an open task."
+  },
+  {
+    "title": "Society",
+    "slug": "society",
+    "question": "What happens when people act strategically under a rule?",
+    "intro": "Start with a voter, a coalition or a team making a single change. Study who benefits and how the outcome is measured, especially when the rule can return more than one winner."
+  },
+  {
+    "title": "Humanities",
+    "slug": "humanities",
+    "question": "Can two readings of a text be compared formally?",
+    "intro": "Identify the choices made in translating a phrase or a dispute into a rule. A useful model makes competing readings explicit and reveals a case where they disagree."
+  },
+  {
+    "title": "Philosophy",
+    "slug": "philosophy",
+    "question": "What follows if we remove a premise?",
+    "intro": "Try weakening a premise or constructing a case where the conclusion fails. These projects examine how much of a philosophical argument depends on a particular interpretation of its starting concepts."
+  }
+]

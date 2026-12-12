@@ -29,3 +29,47 @@ dialog{padding:28px;border:none;border-radius:19px;box-shadow:0 30px 100px #1424
 @media(max-width:980px) and (min-width:761px){nav{gap:20px}.tabs{gap:14px}.brand{font-size:1.23rem}.actions{gap:10px}.wide{display:none}.actions .solid{padding:0 12px}}
 @media(max-width:480px){.brand{font-size:1.1rem;gap:3px}.brand img{width:26px}.actions{gap:9px}.actions .solid{padding:0 9px}.tabs{justify-content:space-between;gap:6px}.tabs a{font-size:.9rem}}
 @media(max-width:390px){.brand{font-size:1rem}.actions button{font-size:.78rem}.actions .solid svg,#saved svg{display:none}.tabs a{font-size:.85rem}}
+
+/* Standalone entries, reading lists and fallback content */
+.reading{padding:42px 0 0;overflow-wrap:anywhere}
+.reading h1{font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.04;text-wrap:balance}
+.reading h2,.hubs h2{font-size:1.34rem;margin:32px 0 10px}
+.reading .question{font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.24;margin-top:22px;text-wrap:balance}
+.reading p{max-width:70ch;margin:12px 0;font-size:1.06rem;line-height:1.64}
+.reading .lead{font-size:clamp(1.12rem,1.8vw,1.28rem);max-width:66ch}
+.crumbs{font-size:.94rem;color:var(--muted);margin:0 0 34px}
+.eyebrow,.tile small{font-size:.78rem;letter-spacing:.07em;color:var(--blue);text-transform:uppercase;font-weight:650;display:block;margin-bottom:12px}
+.columns{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(314px,1fr);gap:clamp(25px,6vw,90px);align-items:start}
+.columns aside,.tile{border:1px solid var(--edge);background:white;border-radius:17px;padding:26px}
+.columns aside h2:first-child,.scope h2{margin-top:0}
+.columns aside h2{font-size:1.16rem}
+.columns dl{margin:18px 0;display:grid;grid-template-columns:auto 1fr;gap:12px 18px;font-size:.95rem}
+.columns dt{color:var(--muted)}.columns dd{margin:0}
+.columns dd a,.listlink,.aboutText p a,.hubs p a,.sharing .link,.fine a{color:var(--blue);text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b4c6ff}
+.columns dd a:hover,.listlink:hover,.aboutText p a:hover,.hubs p a:hover{text-decoration-color:currentColor}
+.scope{margin:24px 0;background:#eaf0ff;padding:22px 24px;border-radius:12px}
+.scope p{margin:0;color:#354565}
+.sharing,.pills,.further{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0}
+.pills{gap:7px}.pill{border-radius:8px;font-size:.87rem;background:var(--pale);color:var(--blue);padding:4px 10px}
+.sharing .link{font-size:.94rem}
+aside details{border-top:1px solid var(--edge);padding-top:18px}
+aside summary{color:var(--blue);cursor:pointer;font-weight:550}
+aside details img{display:block;margin-top:18px}
+aside textarea{width:100%;margin:12px 0 5px;border:1px solid var(--edge);height:8em;font:14px/1.35 monospace;padding:10px;border-radius:8px;background:var(--paper);color:var(--ink);resize:vertical}
+.further{padding-top:32px;border-top:1px solid var(--edge);margin-top:42px;gap:12px 24px}
+.further h2{margin:0}.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:24px 0}
+.tile{display:flex;flex-direction:column;transition:border-color .15s,box-shadow .15s}
+.tile h3{font-size:1.45rem}.tile p{font-size:1rem;margin:12px 0;line-height:1.5}
+.tile strong{margin-top:auto;padding-top:10px;font-size:.93rem;font-weight:550;color:var(--blue)}
+.tile:hover{border-color:#9cacc6;box-shadow:0 5px 16px #16306209}
+.reading .fine{font-size:.95rem;max-width:84ch}
+.aboutText{max-width:790px;margin:auto}.hubs p{line-height:2}.hubs h2{margin-top:0}
+#grid>.tiles{grid-column:1/-1}
+nav{gap:clamp(16px,3vw,48px)}.tabs{gap:clamp(14px,2vw,28px)}
+@media(max-width:1090px){nav{gap:20px}.tabs{gap:15px}.actions{gap:12px}.wide{display:none}.brand{font-size:1.24rem}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:940px){nav{height:auto;flex-wrap:wrap;gap:0;justify-content:space-between;padding-top:12px}.tabs{order:3;flex-basis:100%;height:48px;gap:24px}.columns{grid-template-columns:minmax(0,1fr)}.reading{padding-top:22px}.crumbs{margin-bottom:24px}}
+@media(max-width:640px){.tiles{grid-template-columns:minmax(0,1fr);gap:14px}.columns aside,.tile,.scope{padding:19px}.tabs{gap:5px;justify-content:space-between}.tabs a{font-size:clamp(.77rem,3.55vw,.94rem)}.brand{font-size:1.09rem}.actions{font-size:.88rem;gap:9px}.actions .btn{height:35px;padding:0 10px}.sharing{gap:9px}.reading h1{font-size:2.55rem}.columns dl{gap:10px}.reading p{font-size:1rem}.reading .lead{font-size:1.12rem}}
+@media(max-width:365px){.brand{font-size:1rem}.tabs .github{display:none}.actions{gap:6px}.actions .btn{padding:0 8px;font-size:.8rem}}
+
+@media(max-width:940px){.tabs{display:flex}}
+@media(max-width:640px){.actions button{font-size:.82rem}}

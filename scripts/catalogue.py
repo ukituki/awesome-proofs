@@ -4,7 +4,8 @@ import datetime
 import json
 import re
 from pathlib import Path
-from urllib.parse import quote, urlsplit
+from urllib.parse import urlsplit
+from pages import build
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://ukituki.github.io/awesome-proofs/"
@@ -19,7 +20,7 @@ GROUPS = {
 }
 KINDS = {"Formal theory", "Data audit", "Rule engine", "Verified software",
          "Reference library", "Teaching", "Benchmark"}
-REQUIRED = "repo name group domain kind summary scope source reviewed".split()
+REQUIRED = "repo name group domain kind summary scope source reviewed question slug prompt".split()
 
 
 def require(condition, message):
@@ -76,8 +77,15 @@ def generate(rows, collections):
         f"**[{len(rows)} projects]({SITE})** using the [Lean proof assistant](https://lean-lang.org/) across "
         f"{len(subjects)} subjects, from constitutional amendments to quantum physics.",
         "",
-        f"[Explore the site]({SITE}) · [Browse collections]({SITE}?page=collections) · "
+        f"[Explore the site]({SITE}) · [Browse collections]({SITE}collections/) · "
         "[Download JSON](projects.json) · [Contribute](CONTRIBUTING.md)",
+        "",
+        "## Contents",
+        "",
+        "- [Start with a question](#start-with-a-question)",
+        "- [Reading lists](#reading-lists)",
+        "- [Subjects](#subjects)",
+        "- [Sources and reuse](#sources-and-reuse)",
         "",
         "## Start with a question",
         "",
@@ -85,12 +93,14 @@ def generate(rows, collections):
         "- Can an amendment break an existing law? [LeanVidhan](https://github.com/Kuberwastaken/leanvidhan) replays changes to India's Constitution.",
         "- How should you combine AI judges that make similar mistakes? [JudgeFolio](https://github.com/Chao1208/judgefolio) applies portfolio theory.",
         "",
+        "Open a scope link to share the project on WhatsApp, save its preview or copy a README badge linking to that entry.",
+        "",
         "## Reading lists",
         "",
     ]
     for item in collections:
         title = item["title"]
-        lines.append(f"- [{md(title)}]({SITE}?collection={quote(title)}) · {item['description']}")
+        lines.append(f"- [{md(title)}]({SITE}collections/{item['slug']}/) · {item['description']}")
     lines.extend(["", "## Subjects", ""])
     for group, domains in GROUPS.items():
         links = []
@@ -114,13 +124,16 @@ def generate(rows, collections):
             for row in sorted(section, key=lambda x: x["name"].casefold()):
                 repo = row["repo"]
                 lines.append(f"- [{md(row['name'])}](https://github.com/{repo}) — "
-                             f"{md(row['summary'])} [Scope]({SITE}?project={quote(repo, safe='')})")
+                             f"{md(row['summary'])} [Scope]({SITE}p/{row['slug']}/)")
             lines.append("")
     lines.extend(["## Sources and reuse", "",
                   "The catalogue draws on primary project documentation, selected Lean files and "
                   "[Awesome Formal Law](https://github.com/lexifina/awesome-formal-law). "
                   "Each [project record](projects.json) links to its evidence and records a review date.",
-                  "", "This repository uses the [MIT licence](LICENSE). Listed projects and their datasets "
+                  "See also the [Lean community project directory](https://leanprover-community.github.io/lean_projects.html).",
+                  "", "The directory was compiled with AI assistance. [Cite the dataset](CITATION.cff).",
+                  "", "The catalogue data, README and original editorial content are dedicated to the public domain "
+                  "under [CC0 1.0](LICENSE-DATA). Site code and scripts use the [MIT licence](LICENSE). Listed projects and their datasets "
                   "retain their own terms. See [Contributing](CONTRIBUTING.md) to add a project or correct an entry.", ""])
     return "\n".join(lines)
 
@@ -132,6 +145,7 @@ def main():
     rows, collections = (json.loads((ROOT / f).read_text(encoding="utf-8"))
                          for f in ("projects.json", "collections.json"))
     validate(rows, collections)
+    build(rows, collections, args.check)
     readme = ROOT / "README.md"
     content = generate(rows, collections)
     if args.check:

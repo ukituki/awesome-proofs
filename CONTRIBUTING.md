@@ -15,11 +15,14 @@ We include public Lean projects with a clear application, theory, teaching resou
 
 1. Add one record to [projects.json](projects.json) or update an existing one. The order determines the initial featured view.
 2. If the project fits a reading list, add its exact display name to [collections.json](collections.json). Update any affected lists when renaming a project.
-3. Run the following commands at the repository root with Python 3.10 or later. Commit the regenerated README with the data change.
+3. Run the following commands at the repository root with Python 3.10 or later. Commit the generated pages, images and README with the data change. Keep slugs stable when renaming a project.
 
 ```sh
+# When adding or changing card text, install Pillow and DejaVu Sans first
+python3 scripts/cards.py
 python3 scripts/catalogue.py
 python3 scripts/catalogue.py --check
+python3 scripts/check_links.py
 ```
 
 The check validates unique repositories and names, subject assignments, source links, dates, collection references and README consistency. It runs offline and does not check remote availability or build Lean projects.
@@ -29,6 +32,9 @@ The check validates unique repositories and names, subject assignments, source l
 | Field | What to provide |
 | --- | --- |
 | repo | GitHub owner/repository, unique regardless of case |
+| slug | Permanent lowercase URL segment with hyphens |
+| question | A specific question for the preview ending in a question mark |
+| prompt | A reading exercise specific to this project |
 | name | Distinct human-readable title |
 | group, domain | Subject group and subject from [the catalogue script](scripts/catalogue.py) |
 | kind | Formal theory, Data audit, Rule engine, Verified software, Reference library, Teaching or Benchmark |
@@ -42,4 +48,14 @@ The check validates unique repositories and names, subject assignments, source l
 
 ## Preview and deployment
 
-Run `python3 -m http.server 8000` from the repository root and visit [localhost](http://localhost:8000/). Try a project link, a collection and a filtered export. GitHub Pages serves the root of the main branch directly. The website reads both JSON files at runtime and requires no build step.
+Run `python3 -m http.server 8000` from the repository root and visit [localhost](http://localhost:8000/). Try a project link, a collection and a filtered export. GitHub Pages serves the root of the main branch directly. All directory pages are prebuilt. The explorer reads the JSON files for search and filters. Keep subjects in sync with [subjects.json](subjects.json). To remove a route, also remove its generated page and card, and consider a redirect for inbound links.
+
+## Reuse
+
+Submit original catalogue prose and data under [CC0](LICENSE-DATA), and code under [MIT](LICENSE). Upstream projects keep their own licences.
+
+## Maintainer setup
+
+- Run `sh scripts/repository.sh` with an authenticated GitHub CLI to apply the About fields. Under [repository settings](https://github.com/ukituki/awesome-proofs/settings), upload [the social preview](cards/repository.png).
+- Verify the [URL-prefix property](https://search.google.com/search-console/) for `https://ukituki.github.io/awesome-proofs/` and submit [sitemap.xml](https://ukituki.github.io/awesome-proofs/sitemap.xml). The verification meta tag is in the generator. A project-level robots.txt cannot configure the entire github.io host.
+- To enable analytics, claim a [GoatCounter](https://www.goatcounter.com/) site and set the empty code in [share.js](share.js) to its public subdomain. No API key is needed. The site counts canonical paths and button clicks. A click does not establish that a message was sent.
