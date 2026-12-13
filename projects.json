@@ -3469,5 +3469,51 @@
     "slug": "spatial-statistics-in-lean",
     "question": "What can nearby observations tell us about an unseen location?",
     "prompt": "Compare two unsampled locations at the same distance from an observation. Which assumptions about direction and covariance make their predicted values comparable?"
+  },
+  {
+    "repo": "google-deepmind/code-verification",
+    "name": "Signal Code Verification",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Proves security properties of compiled AArch64 machine code from Signal’s libsignal library.",
+    "scope": "The repository gives two independent proofs, one in a symbolic model and one in a computational model, and documents cryptographic idealisations and an exception for one compiled loop that may not terminate.",
+    "source": "https://github.com/google-deepmind/code-verification/blob/main/README.md",
+    "tags": [
+      "Signal",
+      "Security",
+      "AArch64"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google-deepmind/code-verification/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/google-deepmind/code-verification/blob/main/lean-toolchain",
+    "reviewed": "2026-12-13",
+    "slug": "signal-code-verification",
+    "question": "Can Lean check the security of compiled Signal code?",
+    "prompt": "Pick one headline theorem and follow it to the binary it describes. Which cryptographic or execution assumptions are stated separately from the machine-code proof?"
+  },
+  {
+    "repo": "teorth/analysis",
+    "name": "Analysis I in Lean",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Teaching",
+    "summary": "Formalises Terence Tao’s Analysis I textbook in Lean, following the book’s arrangement of definitions and proofs.",
+    "scope": "Passages the book leaves as exercises are recorded as sorry, and a few definitions are adjusted toward Mathlib conventions, such as sequences indexed from zero.",
+    "source": "https://github.com/teorth/analysis/blob/main/README.md",
+    "tags": [
+      "analysis",
+      "textbook",
+      "exercises"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/teorth/analysis/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/teorth/analysis/blob/main/lean-toolchain",
+    "reviewed": "2026-12-13",
+    "slug": "analysis-i-in-lean",
+    "question": "How closely can a textbook proof be written in Lean?",
+    "prompt": "Find an exercise that the book leaves to the reader and look at the sorry that stands in for it. Which definitions differ from the corresponding Mathlib ones?"
   }
 ]

@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-**[154 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
+**[156 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
 
 [Explore the site](https://ukituki.github.io/awesome-proofs/) · [Browse collections](https://ukituki.github.io/awesome-proofs/collections/) · [Download JSON](projects.json) · [Contribute](CONTRIBUTING.md)
 
@@ -35,9 +35,9 @@ Open a scope link to share the project on WhatsApp, save its preview or copy a R
 - **Law & policy** · [Law](#law) (46) · [Tax & trade](#tax--trade) (10)
 - **Natural sciences** · [Physics](#physics) (7) · [Chemistry](#chemistry) (4) · [Life sciences](#life-sciences) (5) · [Earth science](#earth-science) (2)
 - **Economics & finance** · [Economics](#economics) (14) · [Finance](#finance) (6)
-- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (5) · [Software](#software) (13)
+- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (5) · [Software](#software) (14)
 - **AI & statistics** · [AI](#ai) (7) · [Statistics](#statistics) (4)
-- **Mathematics** · [Mathematics](#mathematics) (10)
+- **Mathematics** · [Mathematics](#mathematics) (11)
 - **Society & culture** · [Society](#society) (6) · [Humanities](#humanities) (4) · [Philosophy](#philosophy) (5)
 
 Entries describe what authors model and what they report checking. Some projects contain open questions, partial proofs or teaching exercises. We have not independently rebuilt the proofs. Select a project name to read its source or use the scope link to see assumptions and limitations.
@@ -189,6 +189,7 @@ Entries describe what authors model and what they report checking. Some projects
 - [QueryBridge](https://github.com/anachronisticmonk/QueryBridge) — Translates supported jq expressions over JSON into SQL over corresponding relational data. [Scope](https://ukituki.github.io/awesome-proofs/p/querybridge/)
 - [Raft Lean Squad](https://github.com/dsyme/raft-lean-squad) — Models how a Raft cluster maintains agreement as it elects leaders and appends entries. [Scope](https://ukituki.github.io/awesome-proofs/p/raft-lean-squad/)
 - [Roblox Creator Docs](https://github.com/Vikmanou/lean-roblox-creator-docs) — Proves the exact output of checks over a pinned documentation snapshot. [Scope](https://ukituki.github.io/awesome-proofs/p/roblox-creator-docs/)
+- [Signal Code Verification](https://github.com/google-deepmind/code-verification) — Proves security properties of compiled AArch64 machine code from Signal’s libsignal library. [Scope](https://ukituki.github.io/awesome-proofs/p/signal-code-verification/)
 - [Specpack HTTP](https://github.com/tribrach-dev/specpack-http) — Encodes HTTP status handling and retry limits as configurable rules. [Scope](https://ukituki.github.io/awesome-proofs/p/specpack-http/)
 - [SQL Equiv](https://github.com/evelynmitchell/sql_equiv) — Provides a typed SQL evaluator and tools to prove that queries yield identical results across databases. [Scope](https://ukituki.github.io/awesome-proofs/p/sql-equiv/)
 - [xv6iris](https://github.com/mit-pdos/xv6iris) — Reasons about compiled instructions in the xv6 operating system and its user programs. [Scope](https://ukituki.github.io/awesome-proofs/p/xv6iris/)
@@ -212,6 +213,7 @@ Entries describe what authors model and what they report checking. Some projects
 
 ## Mathematics
 
+- [Analysis I in Lean](https://github.com/teorth/analysis) — Formalises Terence Tao’s Analysis I textbook in Lean, following the book’s arrangement of definitions and proofs. [Scope](https://ukituki.github.io/awesome-proofs/p/analysis-i-in-lean/)
 - [Equational Theories](https://github.com/teorth/equational_theories) — Maps which simple algebraic identities imply one another. [Scope](https://ukituki.github.io/awesome-proofs/p/equational-theories/)
 - [Fermat’s Last Theorem](https://github.com/ImperialCollegeLondon/FLT) — Develops the mathematical machinery for a formal proof of Fermat’s Last Theorem. [Scope](https://ukituki.github.io/awesome-proofs/p/fermats-last-theorem/)
 - [Formal Conjectures](https://github.com/google-deepmind/formal-conjectures) — Translates mathematical conjectures into precise Lean statements for research and evaluation. [Scope](https://ukituki.github.io/awesome-proofs/p/formal-conjectures/)

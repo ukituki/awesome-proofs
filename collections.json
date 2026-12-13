@@ -102,7 +102,8 @@
       "Quantum Information Lectures",
       "Metaprogramming in Lean",
       "Liquid Tensor Experiment",
-      "Fermat’s Last Theorem"
+      "Fermat’s Last Theorem",
+      "Analysis I in Lean"
     ],
     "slug": "learning-lean",
     "question": "Where should you start learning Lean?"
@@ -118,7 +119,8 @@
       "Sparkle HDL",
       "QueryBridge",
       "Raft Lean Squad",
-      "Perennial"
+      "Perennial",
+      "Signal Code Verification"
     ],
     "slug": "from-model-to-software",
     "question": "When does a proof cover the code that runs?"
