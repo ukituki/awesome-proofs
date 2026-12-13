@@ -222,8 +222,19 @@ def build(rows, collections, check):
     page('about/','about','About the catalogue',INDEX['about'][1],
          'How Awesome Proofs selects Lean projects, describes evidence and records the limits of each claim.',about)
     emit('llms.txt','\n'.join(llms)+'\n')
-    emit('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/1.0">\n'+
-         ''.join(f'  <url><loc>{SITE+path}</loc></url>\n' for path in sorted(routes))+'</urlset>\n')
+    # lastmod comes from the projects' reviewed dates, never the build time, so rebuilds do not churn.
+    newest=max(r['reviewed'] for r in rows)
+    lastmod={}
+    for r in rows:
+        lastmod[project_path(r)]=r['reviewed']
+    for c in collections:
+        members=[by_name[n] for n in c['projects']]
+        lastmod['collections/'+c['slug']+'/']=max((m['reviewed'] for m in members),default=newest)
+    for t in subjects:
+        members=[r for r in rows if r['domain']==t['title']]
+        lastmod['subject/'+t['slug']+'/']=max((m['reviewed'] for m in members),default=newest)
+    emit('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
+         ''.join(f'  <url><loc>{SITE+path}</loc><lastmod>{lastmod.get(path,newest)}</lastmod></url>\n' for path in sorted(routes))+'</urlset>\n')
     emit('404.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Page missing | Awesome Proofs</title><link rel="stylesheet" href="{SITE}style.css"></head>
