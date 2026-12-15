@@ -10,6 +10,34 @@ Short index: https://ukituki.github.io/awesome-proofs/llms.txt
 
 All projects grouped by subject: https://ukituki.github.io/awesome-proofs/projects/
 
+## Notes
+
+Index: https://ukituki.github.io/awesome-proofs/notes/
+
+### What is in Awesome Proofs at launch
+
+https://ukituki.github.io/awesome-proofs/notes/launch/ · 2026-12-15
+
+Awesome Proofs is a directory of public Lean 4 projects. It lists 161 projects in 17 subjects. Law is the largest, with 46 projects, followed by Software (17), Economics (14), Mathematics (12) and Tax and trade (10). The other subjects are Physics, Finance, AI, Society, Algorithms, Philosophy, Hardware, Life sciences, Humanities, Chemistry, Statistics and Earth science.
+
+Eight reading lists, called collections, group projects that are useful to read together: Rules you can run (https://ukituki.github.io/awesome-proofs/collections/rules-you-can-run/), Proofs for AI (https://ukituki.github.io/awesome-proofs/collections/proofs-for-ai/), Markets & incentives (https://ukituki.github.io/awesome-proofs/collections/markets-incentives/), Law in Poland (https://ukituki.github.io/awesome-proofs/collections/law-in-poland/), Models of nature (https://ukituki.github.io/awesome-proofs/collections/models-of-nature/), Competing interpretations (https://ukituki.github.io/awesome-proofs/collections/competing-interpretations/), Learning Lean (https://ukituki.github.io/awesome-proofs/collections/learning-lean/) and From model to software (https://ukituki.github.io/awesome-proofs/collections/from-model-to-software/).
+
+Each entry has a summary, a question to start from, and a scope note that says what the project covers and what it leaves open. Entries link to the source and record the Lean version, the licence and the date the documentation was read. We have not independently rebuilt the proofs, and counts come from the authors. The dataset (https://ukituki.github.io/awesome-proofs/projects.json) and the descriptions are released under CC0. All entries are on the full list of projects (https://ukituki.github.io/awesome-proofs/projects/).
+
+## A few projects to start with
+
+- New York Apartment Law (https://ukituki.github.io/awesome-proofs/p/new-york-apartment-law/) searches for the least livable apartment allowed by a model of 15 New York housing rules.
+- LeanVidhan (https://ukituki.github.io/awesome-proofs/p/leanvidhan/) replays India’s constitutional history by treating 106 amendments as 710 individual edits.
+- Signal Code Verification (https://ukituki.github.io/awesome-proofs/p/signal-code-verification/) proves security properties of compiled AArch64 machine code from Signal’s libsignal library.
+- American Put Convexity (https://ukituki.github.io/awesome-proofs/p/american-put-convexity/) proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate.
+- Retirement Tax Proofs (https://ukituki.github.io/awesome-proofs/p/retirement-tax-proofs/) identifies where overlapping US tax rules can create sharp increases in a retiree’s marginal rate.
+- Cap Lab (https://ukituki.github.io/awesome-proofs/p/cap-lab/) checks NBA trades against salary matching, roster limits and draft pick rules.
+- Verified Talmud (https://ukituki.github.io/awesome-proofs/p/verified-talmud/) models rival interpretations of the same Talmudic rules for property damage.
+
+## Follow along
+
+If a public Lean project is missing, you can suggest it with the form (https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.yml). New notes and recently reviewed entries appear in the feed (https://ukituki.github.io/awesome-proofs/feed.xml).
+
 ## Law
 
 Lean 4 projects that formalize laws, constitutions and regulations from many countries, checking citations, amendments, eligibility rules and drafting errors.
