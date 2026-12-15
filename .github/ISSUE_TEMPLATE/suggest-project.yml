@@ -1,0 +1,34 @@
+name: Suggest a project
+description: Recommend a Lean project for Awesome Proofs
+title: "Add "
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name and public GitHub URL
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to a Lean file or primary documentation
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: What question does the project address?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What does Lean check, and what remains assumed or incomplete?
+    validations:
+      required: true
+  - type: textarea
+    id: subject
+    attributes:
+      label: Suggested subject and search terms
+    validations:
+      required: false
