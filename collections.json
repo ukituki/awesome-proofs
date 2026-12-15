@@ -42,7 +42,8 @@
       "MathEconLib",
       "Crawford–Sobel",
       "EconCSLib",
-      "International Economics"
+      "International Economics",
+      "American Put Convexity"
     ],
     "slug": "markets-incentives",
     "question": "How do incentives change a market?"
@@ -103,7 +104,8 @@
       "Metaprogramming in Lean",
       "Liquid Tensor Experiment",
       "Fermat’s Last Theorem",
-      "Analysis I in Lean"
+      "Analysis I in Lean",
+      "Natural Number Game"
     ],
     "slug": "learning-lean",
     "question": "Where should you start learning Lean?"
@@ -120,7 +122,9 @@
       "QueryBridge",
       "Raft Lean Squad",
       "Perennial",
-      "Signal Code Verification"
+      "Signal Code Verification",
+      "Anneal",
+      "Solidity Lean"
     ],
     "slug": "from-model-to-software",
     "question": "When does a proof cover the code that runs?"

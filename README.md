@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-**[156 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
+**[161 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
 
 [Explore the site](https://ukituki.github.io/awesome-proofs/) · [Browse collections](https://ukituki.github.io/awesome-proofs/collections/) · [Download JSON](projects.json) · [Contribute](CONTRIBUTING.md)
 
@@ -34,10 +34,10 @@ Open a scope link to share the project on WhatsApp, save its preview or copy a R
 
 - **Law & policy** · [Law](#law) (46) · [Tax & trade](#tax--trade) (10)
 - **Natural sciences** · [Physics](#physics) (7) · [Chemistry](#chemistry) (4) · [Life sciences](#life-sciences) (5) · [Earth science](#earth-science) (2)
-- **Economics & finance** · [Economics](#economics) (14) · [Finance](#finance) (6)
-- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (5) · [Software](#software) (14)
+- **Economics & finance** · [Economics](#economics) (14) · [Finance](#finance) (7)
+- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (5) · [Software](#software) (17)
 - **AI & statistics** · [AI](#ai) (7) · [Statistics](#statistics) (4)
-- **Mathematics** · [Mathematics](#mathematics) (11)
+- **Mathematics** · [Mathematics](#mathematics) (12)
 - **Society & culture** · [Society](#society) (6) · [Humanities](#humanities) (4) · [Philosophy](#philosophy) (5)
 
 Entries describe what authors model and what they report checking. Some projects contain open questions, partial proofs or teaching exercises. We have not independently rebuilt the proofs. Select a project name to read its source or use the scope link to see assumptions and limitations.
@@ -153,6 +153,7 @@ Entries describe what authors model and what they report checking. Some projects
 
 ## Finance
 
+- [American Put Convexity](https://github.com/robertmartin8/AmericanPutConvexity) — Proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate. [Scope](https://ukituki.github.io/awesome-proofs/p/american-put-convexity/)
 - [Capital Structure](https://github.com/mzfrank/lean-capital-structure) — Murray Frank revisits classic capital structure models and asks whether greater profitability implies more borrowing. [Scope](https://ukituki.github.io/awesome-proofs/p/capital-structure/)
 - [DeFi Kernel](https://github.com/CharlesHoskinson/defiformal) — Models financial operations as composable steps with permissions and balance checks. [Scope](https://ukituki.github.io/awesome-proofs/p/defi-kernel/)
 - [Formal MathFin](https://github.com/formal-applied-math/formal-mathfin) — Covers mathematical results behind derivative pricing, portfolio choice and risk measurement. [Scope](https://ukituki.github.io/awesome-proofs/p/formal-mathfin/)
@@ -179,6 +180,7 @@ Entries describe what authors model and what they report checking. Some projects
 
 ## Software
 
+- [Anneal](https://github.com/google/anneal) — Checks Rust programs against specifications, with verification obligations stated in Lean 4 and checked by its kernel. [Scope](https://ukituki.github.io/awesome-proofs/p/anneal/)
 - [Cedar](https://github.com/cedar-policy/cedar-spec) — Models how Cedar policies decide whether to allow an action. [Scope](https://ukituki.github.io/awesome-proofs/p/cedar/)
 - [CSLib](https://github.com/leanprover/cslib) — Develops shared foundations for computer science and software verification in Lean. [Scope](https://ukituki.github.io/awesome-proofs/p/cslib/)
 - [Harmonia](https://github.com/substratum-labs/harmonia) — Provides building blocks for modelling distributed systems with delayed messages and restarts. [Scope](https://ukituki.github.io/awesome-proofs/p/harmonia/)
@@ -190,8 +192,10 @@ Entries describe what authors model and what they report checking. Some projects
 - [Raft Lean Squad](https://github.com/dsyme/raft-lean-squad) — Models how a Raft cluster maintains agreement as it elects leaders and appends entries. [Scope](https://ukituki.github.io/awesome-proofs/p/raft-lean-squad/)
 - [Roblox Creator Docs](https://github.com/Vikmanou/lean-roblox-creator-docs) — Proves the exact output of checks over a pinned documentation snapshot. [Scope](https://ukituki.github.io/awesome-proofs/p/roblox-creator-docs/)
 - [Signal Code Verification](https://github.com/google-deepmind/code-verification) — Proves security properties of compiled AArch64 machine code from Signal’s libsignal library. [Scope](https://ukituki.github.io/awesome-proofs/p/signal-code-verification/)
+- [Solidity Lean](https://github.com/paradigmxyz/solidity-lean) — Defines an executable semantics of single-contract Solidity programs in Lean. [Scope](https://ukituki.github.io/awesome-proofs/p/solidity-lean/)
 - [Specpack HTTP](https://github.com/tribrach-dev/specpack-http) — Encodes HTTP status handling and retry limits as configurable rules. [Scope](https://ukituki.github.io/awesome-proofs/p/specpack-http/)
 - [SQL Equiv](https://github.com/evelynmitchell/sql_equiv) — Provides a typed SQL evaluator and tools to prove that queries yield identical results across databases. [Scope](https://ukituki.github.io/awesome-proofs/p/sql-equiv/)
+- [Veil](https://github.com/verse-lab/veil) — Lets users specify state transition systems, such as distributed protocols, and check safety and liveness properties by model checking or interactive proof. [Scope](https://ukituki.github.io/awesome-proofs/p/veil/)
 - [xv6iris](https://github.com/mit-pdos/xv6iris) — Reasons about compiled instructions in the xv6 operating system and its user programs. [Scope](https://ukituki.github.io/awesome-proofs/p/xv6iris/)
 
 ## AI
@@ -221,6 +225,7 @@ Entries describe what authors model and what they report checking. Some projects
 - [Liquid Tensor Experiment](https://github.com/leanprover-community/lean-liquid) — Reconstructs a key result from Peter Scholze’s work on liquid vector spaces. [Scope](https://ukituki.github.io/awesome-proofs/p/liquid-tensor-experiment/)
 - [Mathematics in Lean](https://github.com/leanprover-community/mathematics_in_lean) — Pairs a mathematics textbook with interactive exercises in the Lean editor. [Scope](https://ukituki.github.io/awesome-proofs/p/mathematics-in-lean/)
 - [Mathlib](https://github.com/leanprover-community/mathlib4) — Provides the shared mathematical definitions and theorems used by many Lean 4 projects. [Scope](https://ukituki.github.io/awesome-proofs/p/mathlib/)
+- [Natural Number Game](https://github.com/leanprover-community/NNG4) — Teaches Lean tactics through a browser game in which players prove facts about natural numbers. [Scope](https://ukituki.github.io/awesome-proofs/p/natural-number-game/)
 - [Perfectoid Spaces](https://github.com/leanprover-community/lean-perfectoid-spaces) — Translates the definition of a perfectoid space into Lean’s type system. [Scope](https://ukituki.github.io/awesome-proofs/p/perfectoid-spaces/)
 - [Polynomial Freiman–Ruzsa](https://github.com/teorth/pfr) — Formalises a proof of Marton’s conjecture about the structure of sets with small sumsets. [Scope](https://ukituki.github.io/awesome-proofs/p/polynomial-freimanruzsa/)
 - [Prime Number Theorem](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd) — Develops proofs about how frequently primes occur and the size of the approximation error. [Scope](https://ukituki.github.io/awesome-proofs/p/prime-number-theorem/)
