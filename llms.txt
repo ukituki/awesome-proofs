@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-> Browse 161 public Lean projects across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+> Browse 161 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
 
 Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
 
