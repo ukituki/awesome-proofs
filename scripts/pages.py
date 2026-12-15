@@ -125,7 +125,7 @@ def build(rows, collections, check):
 <div class="tabs">{tabs}</div><div class="actions">{actions}</div></nav></header>
 {content}
 <footer><div class="wrap"><strong>Awesome Proofs</strong>
-<a href="{GIT}/issues/new?template=suggest-project.md">Suggest a project</a>
+<a href="{GIT}/issues/new?template=suggest-project.yml">Suggest a project</a>
 <a href="{root}about/">Methodology &amp; sources</a><a href="{GIT}/blob/main/CITATION.cff">Cite this directory</a>
 <a href="{root}llms.txt">llms.txt</a><a href="{root}sitemap.xml">Sitemap</a></div></footer>
 </body></html>

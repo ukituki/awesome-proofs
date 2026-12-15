@@ -1,6 +1,8 @@
 # Contributing to Awesome Proofs
 
-[Suggest a project](https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.md) with a link to a Lean file and a short description of what readers can learn. For a correction, [open an issue](https://github.com/ukituki/awesome-proofs/issues/new) linking to the claim and the source that changes it.
+[Suggest a project](https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.yml) with a link to a Lean file and a short description of what readers can learn. For a correction, [open an issue](https://github.com/ukituki/awesome-proofs/issues/new) linking to the claim and the source that changes it.
+
+If the project fields look like a lot, open an issue and a maintainer will write the entry.
 
 ## What belongs here
 
