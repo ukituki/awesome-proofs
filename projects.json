@@ -3515,5 +3515,120 @@
     "slug": "analysis-i-in-lean",
     "question": "How closely can a textbook proof be written in Lean?",
     "prompt": "Find an exercise that the book leaves to the reader and look at the sorry that stands in for it. Which definitions differ from the corresponding Mathlib ones?"
+  },
+  {
+    "repo": "robertmartin8/AmericanPutConvexity",
+    "name": "American Put Convexity",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Formal theory",
+    "summary": "Proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate.",
+    "scope": "The result is stated for the Black–Scholes model with constant parameters. The accompanying paper is a draft that has not yet been submitted or peer reviewed.",
+    "source": "https://github.com/robertmartin8/AmericanPutConvexity/blob/main/README.md",
+    "tags": [
+      "options",
+      "Black–Scholes",
+      "optimal stopping"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/robertmartin8/AmericanPutConvexity/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.32.0",
+    "toolchain_url": "https://github.com/robertmartin8/AmericanPutConvexity/blob/main/lean-toolchain",
+    "reviewed": "2026-12-15",
+    "slug": "american-put-convexity",
+    "question": "When is the exercise boundary of an American put convex?",
+    "prompt": "Find the condition on the dividend yield and the interest rate in the main theorem. What does the development say happens when the dividend yield is larger?"
+  },
+  {
+    "repo": "google/anneal",
+    "name": "Anneal",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Checks Rust programs against specifications, with verification obligations stated in Lean 4 and checked by its kernel.",
+    "scope": "The README describes Anneal as alpha software that is not yet a trustworthy oracle for program correctness. Its universal refinement proofs against a reference model cover the pointer-free scalar profile.",
+    "source": "https://github.com/google/anneal/blob/main/README.md",
+    "tags": [
+      "Rust",
+      "unsafe code",
+      "verification"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google/anneal/blob/main/LICENSE-APACHE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/google/anneal/blob/main/trusted/lean/lean-toolchain",
+    "reviewed": "2026-12-15",
+    "slug": "anneal",
+    "question": "What has a Rust verifier actually proved?",
+    "prompt": "Look at a verification receipt and separate what is listed as proved from what is listed as assumed. Which parts of the trusted computing base would a reader need to review?"
+  },
+  {
+    "repo": "paradigmxyz/solidity-lean",
+    "name": "Solidity Lean",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Formal theory",
+    "summary": "Defines an executable semantics of single-contract Solidity programs in Lean.",
+    "scope": "Agreement with pinned solc and the real EVM is tested by differential replay of a case corpus, not proved. External calls, inline assembly and gas introspection are outside the current scope.",
+    "source": "https://github.com/paradigmxyz/solidity-lean/blob/main/README.md",
+    "tags": [
+      "Solidity",
+      "EVM",
+      "semantics"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/paradigmxyz/solidity-lean/blob/main/LICENSE-APACHE",
+    "toolchain": "leanprover/lean4:v4.28.0",
+    "toolchain_url": "https://github.com/paradigmxyz/solidity-lean/blob/main/lean-toolchain",
+    "reviewed": "2026-12-15",
+    "slug": "solidity-lean",
+    "question": "Does a Lean model of Solidity behave like the real compiler?",
+    "prompt": "Pick a witness program and compare the outputs the Lean semantics and the compiled bytecode produce. Which differences would the replay corpus catch, and which features are excluded from scope?"
+  },
+  {
+    "repo": "verse-lab/veil",
+    "name": "Veil",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Lets users specify state transition systems, such as distributed protocols, and check safety and liveness properties by model checking or interactive proof.",
+    "scope": "Veil is a framework embedded in Lean. Results depend on the model and invariants a user writes, and some checks rely on automated solvers alongside Lean proofs.",
+    "source": "https://github.com/verse-lab/veil/blob/main/README.md",
+    "tags": [
+      "Distributed systems",
+      "Model checking",
+      "Transition systems"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/verse-lab/veil/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/verse-lab/veil/blob/main/lean-toolchain",
+    "reviewed": "2026-12-15",
+    "slug": "veil",
+    "question": "Can a protocol model be checked before it is proved?",
+    "prompt": "Follow the FloodSet tutorial from modelling to model checking. What does a counterexample tell you, and what does an invariant proof add?"
+  },
+  {
+    "repo": "leanprover-community/NNG4",
+    "name": "Natural Number Game",
+    "group": "Mathematics",
+    "domain": "Mathematics",
+    "kind": "Teaching",
+    "summary": "Teaches Lean tactics through a browser game in which players prove facts about natural numbers.",
+    "scope": "The levels are exercises for learners, so unfinished proofs are part of the design rather than gaps in a result.",
+    "source": "https://github.com/leanprover-community/NNG4/blob/main/README.md",
+    "tags": [
+      "tutorial",
+      "game",
+      "exercises"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover-community/NNG4/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/leanprover-community/NNG4/blob/main/lean-toolchain",
+    "reviewed": "2026-12-15",
+    "slug": "natural-number-game",
+    "question": "How can a game teach you to write proofs?",
+    "prompt": "Play an early level and note which tactic it introduces. Try the same goal with a tactic from a later world and compare the steps."
   }
 ]
