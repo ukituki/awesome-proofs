@@ -55,6 +55,13 @@ def build(rows, collections, check):
             if not re.fullmatch('[a-z0-9]+(-[a-z0-9]+)*',r['slug']) or not r['question'].endswith('?'):
                 raise ValueError(r['slug'])
     check_cards()
+    def elsewhere(r):
+        items=r.get('links') or []
+        if not items:
+            return ''
+        lis=''.join(f'<li><a href="{h(l["url"])}" rel="noopener">{h(l["label"])} ↗</a></li>' for l in items)
+        return f'<h2>Elsewhere</h2><ul class="elsewhere">{lis}</ul>'
+
     routes=[]
     def version(*files):
         return hashlib.sha256(b''.join((ROOT/f).read_bytes() for f in files)).hexdigest()[:12]
@@ -205,7 +212,7 @@ def build(rows, collections, check):
 {anchor(GIT+'/issues/new?title='+quote('Correction — '+name),'Suggest a correction','link')}</div>
 </article><aside>
 <h2>Project details</h2><dl>{details}</dl><div class="pills">{links}</div>
-<h2>Share this project</h2><!--share-->
+{elsewhere(r)}<h2>Share this project</h2><!--share-->
 <details><summary>Get the README badge</summary><img src="../../listed.svg" alt="Listed in Awesome Proofs" width="188" height="24">
 <textarea readonly aria-label="Badge Markdown">{h(badge)}</textarea><button class="border" data-copy="{h(badge)}" hidden>Copy Markdown</button></details>
 </aside></div>
@@ -215,12 +222,20 @@ def build(rows, collections, check):
         page(path,'p-'+r['slug'],name+' · Lean for '+r['domain'],r['question'],r['summary']+' '+r['scope'],body,
              {'@type':'SoftwareSourceCode','name':name,'description':r['summary'],'programmingLanguage':'Lean',
               'url':SITE+path,'codeRepository':'https://github.com/'+r['repo'],
+              **({'sameAs':[l['url'] for l in r['links'] if l['kind'] in ('site','docs')]} if any(l['kind'] in ('site','docs') for l in r.get('links') or []) else {}),
+              **({'subjectOf':[{'@type':{'post':'SocialMediaPosting','paper':'ScholarlyArticle','video':'VideoObject'}[l['kind']],'name':l['label'],'url':l['url']} for l in r['links'] if l['kind'] in ('post','paper','video')]} if any(l['kind'] in ('post','paper','video') for l in r.get('links') or []) else {}),
               **({'license':r['license_url']} if r['license_url'] else {})},
              [('Subjects','subjects/'),(topic['title'],sg)],r['summary'])
 
     about=(ROOT/'scripts/about.html').read_text()
     page('about/','about','About the catalogue',INDEX['about'][1],
          'How Awesome Proofs selects Lean projects, describes evidence and records the limits of each claim.',about)
+    extra=[(r,l) for r in rows for l in (r.get('links') or [])]
+    if extra:
+        llms.extend(['','## Elsewhere',''])
+        for r in rows:
+            for l in r.get('links') or []:
+                llms.append(f'- [{r["name"]}]({SITE+project_path(r)}): [{l["label"]}]({l["url"]})')
     emit('llms.txt','\n'.join(llms)+'\n')
     # lastmod comes from the projects' reviewed dates, never the build time, so rebuilds do not churn.
     newest=max(r['reviewed'] for r in rows)
