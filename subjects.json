@@ -3,102 +3,119 @@
     "title": "Law",
     "slug": "law",
     "question": "Can Lean spot a broken legal reference?",
-    "intro": "Try changing the date of a repeal. A citation can resolve on the day a statute passes and fail when someone uses it years later. Compare the provision, the text it points to and the effective date before deciding what the mismatch means."
+    "intro": "Try changing the date of a repeal. A citation can resolve on the day a statute passes and fail when someone uses it years later. Compare the provision, the text it points to and the effective date before deciding what the mismatch means.",
+    "about": "Lean 4 projects that formalize laws, constitutions and regulations from many countries, checking citations, amendments, eligibility rules and drafting errors."
   },
   {
     "title": "Tax & trade",
     "slug": "tax-trade",
     "question": "When do tax and trade thresholds change an outcome?",
-    "intro": "Start with the amount just below a threshold, then repeat the calculation at equality. Look for rounding, exemptions and different definitions of value. Two schedules can share a formula and use different bases."
+    "intro": "Start with the amount just below a threshold, then repeat the calculation at equality. Look for rounding, exemptions and different definitions of value. Two schedules can share a formula and use different bases.",
+    "about": "Lean 4 projects that model tax calculations, benefits and trade origin rules, linking computations to the provisions behind them."
   },
   {
     "title": "Physics",
     "slug": "physics",
     "question": "What does it take to prove a result in physics?",
-    "intro": "Follow a physical quantity from its units to the equation that uses it. Check whether a conservation law enters as an assumption or follows from other equations, and which measurements would test the model."
+    "intro": "Follow a physical quantity from its units to the equation that uses it. Check whether a conservation law enters as an assumption or follows from other equations, and which measurements would test the model.",
+    "about": "Lean 4 projects on physics, including libraries for quantum information and error correction, reconstructions of theoretical papers and teaching material."
   },
   {
     "title": "Chemistry",
     "slug": "chemistry",
     "question": "Which chemical claims can a proof assistant check?",
-    "intro": "Look for the step where a molecule becomes a graph or an experiment becomes an equation. A proof may rely on a restriction such as the absence of rings or the assumptions behind a particular adsorption model."
+    "intro": "Look for the step where a molecule becomes a graph or an experiment becomes an equation. A proof may rely on a restriction such as the absence of rings or the assumptions behind a particular adsorption model.",
+    "about": "Lean 4 projects on chemistry, covering libraries of chemical theory, quantum chemistry papers and checks on molecular labelling procedures."
   },
   {
     "title": "Life sciences",
     "slug": "life-sciences",
     "question": "What can formal proofs tell us about living systems?",
-    "intro": "Separate the structure of an argument from the observations that support its premises. These projects range from recovering ancestry from samples to tracing claims through a network of biological evidence."
+    "intro": "Separate the structure of an argument from the observations that support its premises. These projects range from recovering ancestry from samples to tracing claims through a network of biological evidence.",
+    "about": "Lean 4 projects on biology and ecology, including libraries of mathematical laws, graphs of source-cited biological claims and results on evolutionary trees."
   },
   {
     "title": "Earth science",
     "slug": "earth-science",
     "question": "How do you check a model of the Earth?",
-    "intro": "Units, time scales and sign conventions matter in each model. Follow a stock or a field strength through a change in one input, then look for the physical assumptions that make the calculation meaningful."
+    "intro": "Units, time scales and sign conventions matter in each model. Follow a stock or a field strength through a change in one input, then look for the physical assumptions that make the calculation meaningful.",
+    "about": "Lean 4 projects on earth and climate science, defining quantities used in energy balance and carbon models and checking simple geophysics models."
   },
   {
     "title": "Economics",
     "slug": "economics",
     "question": "Which economic results depend on hidden assumptions?",
-    "intro": "Try varying one assumption about information, preferences or what an agent can afford. An equilibrium in one environment can disappear in another, even when the rules of the market stay fixed."
+    "intro": "Try varying one assumption about information, preferences or what an agent can afford. An equilibrium in one environment can disappear in another, even when the rules of the market stay fixed.",
+    "about": "Lean 4 projects on economics, including libraries for auctions, games and equilibrium, results on incentives and truthful reporting, and textbook models."
   },
   {
     "title": "Finance",
     "slug": "finance",
     "question": "Which financial guarantees survive a change of assumptions?",
-    "intro": "Look for the units in which risk is measured, the order in which payments occur and the conditions on a pricing argument. An identity about cash flows and a claim about market behaviour require different evidence."
+    "intro": "Look for the units in which risk is measured, the order in which payments occur and the conditions on a pricing argument. An identity about cash flows and a claim about market behaviour require different evidence.",
+    "about": "Lean 4 projects on finance, covering derivative pricing, portfolio choice, reinsurance, market microstructure and the exercise boundary of American put options."
   },
   {
     "title": "Algorithms",
     "slug": "algorithms",
     "question": "How can we tell if an algorithm always works?",
-    "intro": "Check that a procedure terminates and returns a valid answer. For optimisation problems, look for a separate reason why no other valid answer can do better. A time bound adds another claim."
+    "intro": "Check that a procedure terminates and returns a valid answer. For optimisation problems, look for a separate reason why no other valid answer can do better. A time bound adds another claim.",
+    "about": "Lean 4 projects on algorithms, including executable textbook algorithms, proofs about graph matching, distributed replicas and quorum agreement."
   },
   {
     "title": "Hardware",
     "slug": "hardware",
     "question": "Does a circuit implement its specification?",
-    "intro": "Trace one instruction through its representation as bits, a circuit and an expected output. Ask which direction of the correspondence is proved and which compiler or simulation steps have their own tests."
+    "intro": "Trace one instruction through its representation as bits, a circuit and an expected output. Ask which direction of the correspondence is proved and which compiler or simulation steps have their own tests.",
+    "about": "Lean 4 projects on hardware, including circuits compiled to SystemVerilog, checks on RISC-V circuits in zero-knowledge VMs and GPU shader libraries."
   },
   {
     "title": "Software",
     "slug": "software",
     "question": "How close is a verified model to the software we run?",
-    "intro": "A proof may describe source code, an intermediate language or an independent specification. Look for the step that connects it to the executable and whether that connection comes from translation, proof or testing."
+    "intro": "A proof may describe source code, an intermediate language or an independent specification. Look for the step that connects it to the executable and whether that connection comes from translation, proof or testing.",
+    "about": "Lean 4 projects on software, including authorization policies, compilers, databases, distributed protocols, operating systems and proofs about machine code."
   },
   {
     "title": "AI",
     "slug": "ai",
     "question": "What can Lean verify about an AI system?",
-    "intro": "Follow one prediction from model parameters to a score. A bound on numerical error, a result about training and a guarantee about evaluation each depend on a different set of assumptions."
+    "intro": "Follow one prediction from model parameters to a score. A bound on numerical error, a result about training and a guarantee about evaluation each depend on a different set of assumptions.",
+    "about": "Lean 4 projects on artificial intelligence and machine learning, including libraries of learning theory, bounds on neural network error and convergence."
   },
   {
     "title": "Statistics",
     "slug": "statistics",
     "question": "What can the data actually identify?",
-    "intro": "Try to describe two processes that generate the same observations. If they imply different answers, the data may support a range of values. Look for assumptions that narrow that range."
+    "intro": "Try to describe two processes that generate the same observations. If they imply different answers, the data may support a range of values. Look for assumptions that narrow that range.",
+    "about": "Lean 4 projects on statistics, including libraries of causal inference results, bounds on causal effects and questions about spatial observations."
   },
   {
     "title": "Mathematics",
     "slug": "mathematics",
     "question": "How do mathematicians turn a paper into a proof?",
-    "intro": "A named theorem can depend on years of work defining the objects it mentions. Follow the links from a statement to its definitions and check whether it has a proof, a conditional result or an open task."
+    "intro": "A named theorem can depend on years of work defining the objects it mentions. Follow the links from a statement to its definitions and check whether it has a proof, a conditional result or an open task.",
+    "about": "Lean 4 formalizations of mathematics, including Mathlib, proofs of named theorems, collections of papers and conjectures, and textbooks and games for learning."
   },
   {
     "title": "Society",
     "slug": "society",
     "question": "What happens when people act strategically under a rule?",
-    "intro": "Start with a voter, a coalition or a team making a single change. Study who benefits and how the outcome is measured, especially when the rule can return more than one winner."
+    "intro": "Start with a voter, a coalition or a team making a single change. Study who benefits and how the outcome is measured, especially when the rule can return more than one winner.",
+    "about": "Lean 4 projects on society, including voting rules and social choice theory, manipulation of voting rules and checks on sports salary and roster rules."
   },
   {
     "title": "Humanities",
     "slug": "humanities",
     "question": "Can two readings of a text be compared formally?",
-    "intro": "Identify the choices made in translating a phrase or a dispute into a rule. A useful model makes competing readings explicit and reveals a case where they disagree."
+    "intro": "Identify the choices made in translating a phrase or a dispute into a rule. A useful model makes competing readings explicit and reveals a case where they disagree.",
+    "about": "Lean 4 projects on humanities, including models of Talmudic and marriage-contract rules, comparisons of linguistic theories and philosophical arguments."
   },
   {
     "title": "Philosophy",
     "slug": "philosophy",
     "question": "What follows if we remove a premise?",
-    "intro": "Try weakening a premise or constructing a case where the conclusion fails. These projects examine how much of a philosophical argument depends on a particular interpretation of its starting concepts."
+    "intro": "Try weakening a premise or constructing a case where the conclusion fails. These projects examine how much of a philosophical argument depends on a particular interpretation of its starting concepts.",
+    "about": "Lean 4 projects on philosophy, including models of philosophical arguments, a benchmark of interpretive tasks and teaching material on premises and conclusions."
   }
 ]

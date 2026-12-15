@@ -1,0 +1,1817 @@
+# Awesome Proofs: full directory
+
+> Browse 161 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+
+Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
+
+Source data: https://ukituki.github.io/awesome-proofs/projects.json
+
+Short index: https://ukituki.github.io/awesome-proofs/llms.txt
+
+All projects grouped by subject: https://ukituki.github.io/awesome-proofs/projects/
+
+## Law
+
+Lean 4 projects that formalize laws, constitutions and regulations from many countries, checking citations, amendments, eligibility rules and drafting errors.
+
+### [African Law in Lean](https://ukituki.github.io/awesome-proofs/p/african-law-in-lean/)
+
+- Summary: Represents dated provisions from multiple African jurisdictions in a common model.
+- Scope and limitations: Checks include whether national copies of a regional text agree with the shared version.
+- Type: Data audit
+- Repository: https://github.com/lexifina/lean-africa-law
+- Source inspected: https://github.com/lexifina/lean-africa-law/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [Australian Commonwealth Law](https://ukituki.github.io/awesome-proofs/p/australian-commonwealth-law/)
+
+- Summary: Audits the structure of Australian federal legislation using official compilations.
+- Scope and limitations: The project distinguishes principal acts, regulations and other legislative instruments.
+- Type: Data audit
+- Repository: https://github.com/l0cka/lean-aus-law
+- Source inspected: https://github.com/l0cka/lean-aus-law/blob/main/README.md
+- Lean version: v4.16.0
+- Reviewed: 2026-12-12
+
+### [Austrian Law in Lean](https://ukituki.github.io/awesome-proofs/p/austrian-law-in-lean/)
+
+- Summary: Checks Austrian statutes for conflicts, missing cases and exceptions that can never apply.
+- Scope and limitations: An open legal question can stay open in the model.
+- Type: Rule engine
+- Repository: https://github.com/haraldschilly/austrian-law-lean
+- Source inspected: https://github.com/haraldschilly/austrian-law-lean
+- Lean version: v4.37.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [BNS Lean Check](https://ukituki.github.io/awesome-proofs/p/bns-lean-check/)
+
+- Summary: Checks how India’s criminal code links definitions, sections and penalty clauses.
+- Scope and limitations: One test asks whether every provision in a given list actually states a penalty.
+- Type: Data audit
+- Repository: https://github.com/pragyaangaur/BNS-Lean-Check
+- Source inspected: https://github.com/pragyaangaur/BNS-Lean-Check/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [boe2lean](https://ukituki.github.io/awesome-proofs/p/boe2lean/)
+
+- Summary: Translates articles of Spain’s Workers’ Statute into Lean and tracks which rules can be expressed precisely.
+- Scope and limitations: The labour law pilot publishes its design, evaluation notes and source links.
+- Type: Rule engine
+- Repository: https://github.com/alektebel/boe2lean
+- Source inspected: https://github.com/alektebel/boe2lean/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Brazilian Federal Law](https://ukituki.github.io/awesome-proofs/p/brazilian-federal-law/)
+
+- Summary: Tracks citations that became stale when amendments changed numbering.
+- Scope and limitations: The authors highlight two constitutional references to paragraphs that were renumbered.
+- Type: Data audit
+- Repository: https://github.com/lexifina/lean-brazil-law
+- Source inspected: https://github.com/lexifina/lean-brazil-law
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/)
+
+- Summary: Parses English and French federal acts and regulations, keeping repealed sections visible.
+- Scope and limitations: Checks whether references resolve within the encoded structure. Translation equivalence is a separate question. A rules layer that writes provisions as logic is partial: the site reports it for 55 of 76 blocks whose rules have been written, and readers still have to check that the encoded rules reflect the law.
+- Type: Data audit
+- Repository: https://github.com/richardsondx/lean-canadian-law
+- Source inspected: https://github.com/richardsondx/lean-canadian-law
+- Lean version: v4.23.0
+- Licence: MIT
+- Project website: https://law.nshipyard.com/
+- Law audit: https://law.nshipyard.com/audit/
+- Launch announcement by the author: https://x.com/RichardsonDx/status/2132527524920123859
+- Reviewed: 2026-12-15
+
+### [chiLEAN](https://ukituki.github.io/awesome-proofs/p/chilean/)
+
+- Summary: Reconstructs changes to Chile’s Constitution by replaying the amendments since 1980.
+- Scope and limitations: Checking the resulting sequence of texts reveals how much wording each reform changed.
+- Type: Rule engine
+- Repository: https://github.com/maria-rcks/chiLEAN
+- Source inspected: https://github.com/maria-rcks/chiLEAN/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Czech Law in Lean](https://ukituki.github.io/awesome-proofs/p/czech-law-in-lean/)
+
+- Summary: Uses official Czech legislative data to look for inconsistencies in statutes.
+- Scope and limitations: The project builds formal representations from the Ministry of the Interior’s e-Sbírka source.
+- Type: Data audit
+- Repository: https://github.com/thewulf7/lean-cz-law
+- Source inspected: https://github.com/thewulf7/lean-cz-law/blob/main/README.md
+- Lean version: v4.35.0
+- Reviewed: 2026-12-12
+
+### [Dutch Law in Lean](https://ukituki.github.io/awesome-proofs/p/dutch-law-in-lean/)
+
+- Summary: Computes which tagged references fail for each instrument.
+- Scope and limitations: The result depends on the source tags, so an untagged citation could escape the check.
+- Type: Data audit
+- Repository: https://github.com/degrootruben/lean-dutch-law
+- Source inspected: https://github.com/degrootruben/lean-dutch-law
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [DVNS Law](https://ukituki.github.io/awesome-proofs/p/dvns-law/)
+
+- Summary: The authors report 1,647 findings across Italian national and regional legislation, including references to repealed provisions.
+- Scope and limitations: The authors publish sampling limitations and warn that regional coverage varies.
+- Type: Data audit
+- Repository: https://github.com/dg996/dvns-law
+- Source inspected: https://github.com/dg996/dvns-law
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [EU Law in German](https://ukituki.github.io/awesome-proofs/p/eu-law-in-german/)
+
+- Summary: Turns selected European Union provisions into definitions and proofs of their consequences.
+- Scope and limitations: Quotations are compared with the official German text, an additional check on transcription.
+- Type: Rule engine
+- Repository: https://github.com/pzauner/eu-law-lean
+- Source inspected: https://github.com/pzauner/eu-law-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [EU Law Lean](https://ukituki.github.io/awesome-proofs/p/eu-law-lean/)
+
+- Summary: Encodes selected compensation and time-limit rules.
+- Scope and limitations: Proves properties such as whether a longer delay can reduce compensation and compares versions at exact boundaries. Independent legal review is sparse.
+- Type: Rule engine
+- Repository: https://github.com/ValentinStrach/eu-law-lean
+- Source inspected: https://github.com/ValentinStrach/eu-law-lean
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Food Law Lean](https://ukituki.github.io/awesome-proofs/p/food-law-lean/)
+
+- Summary: Checks which US federal regulations and exemptions apply to a food processor.
+- Scope and limitations: The model covers definitions and scope in three parts of the federal regulations.
+- Type: Rule engine
+- Repository: https://github.com/bryanquocle/food-law-lean
+- Source inspected: https://github.com/bryanquocle/food-law-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [German Federal Law](https://ukituki.github.io/awesome-proofs/p/german-federal-law/)
+
+- Summary: Checks whether citations resolve inside a structural model of German legislation.
+- Scope and limitations: The model distinguishes sections, articles and annexes in consolidated federal texts.
+- Type: Data audit
+- Repository: https://github.com/0hEve/lean-german-law
+- Source inspected: https://github.com/0hEve/lean-german-law/blob/main/README.md
+- Lean version: v4.23.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Gödel Americas](https://ukituki.github.io/awesome-proofs/p/godel-americas/)
+
+- Summary: Compares constitutional amendment procedures through a model of political transitions.
+- Scope and limitations: Voting thresholds and term limits are explicit choices in each constitutional model.
+- Type: Formal theory
+- Repository: https://github.com/santiberis/godel-americas
+- Source inspected: https://github.com/santiberis/godel-americas/blob/master/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Hukum Indonesia](https://ukituki.github.io/awesome-proofs/p/hukum-indonesia/)
+
+- Summary: Compiles selected rules from Indonesian legislation into deterministic calculations.
+- Scope and limitations: Tests exercise boundary values and link the rules back to promulgated sources.
+- Type: Rule engine
+- Repository: https://github.com/thoriqakbar0/hukum-id-lean
+- Source inspected: https://github.com/thoriqakbar0/hukum-id-lean/blob/main/README.md
+- Lean version: v4.19.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [ICCPR in Lean](https://ukituki.github.io/awesome-proofs/p/iccpr-in-lean/)
+
+- Summary: Compares five authentic language versions of the International Covenant on Civil and Political Rights.
+- Scope and limitations: The model also records restrictions on rights and the Article 4 derogation register.
+- Type: Data audit
+- Repository: https://github.com/lszoszk/iccpr-lean
+- Source inspected: https://github.com/lszoszk/iccpr-lean/blob/main/README.md
+- Lean version: v4.23.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Japanese Law Kernel](https://ukituki.github.io/awesome-proofs/p/japanese-law-kernel/)
+
+- Summary: Checks relationships among Japanese statutes retrieved from the e-Gov API.
+- Scope and limitations: Generated legislative data and a handwritten checking library can be inspected separately.
+- Type: Data audit
+- Repository: https://github.com/JUCK-Kurohasu/law-jp-lean
+- Source inspected: https://github.com/JUCK-Kurohasu/law-jp-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Kenya’s Constitution](https://ukituki.github.io/awesome-proofs/p/kenyas-constitution/)
+
+- Summary: Expresses numerical requirements in Kenya’s 2010 Constitution as arithmetic statements.
+- Scope and limitations: The project links each encoded figure to a quotation in the pinned English text.
+- Type: Formal theory
+- Repository: https://github.com/DarthDanAmesh/CoK2010inLean4
+- Source inspected: https://github.com/DarthDanAmesh/CoK2010inLean4/blob/master/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [KrLaw](https://ukituki.github.io/awesome-proofs/p/krlaw/)
+
+- Summary: Audits South Korean legislation and records confidence separately from the evidence behind each finding.
+- Scope and limitations: Readers can distinguish a proved reference failure from a suspected drafting mistake and inspect withdrawn findings.
+- Type: Data audit
+- Repository: https://github.com/CodeBBakGoSu/krlaw
+- Source inspected: https://github.com/CodeBBakGoSu/krlaw
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Lean China Law](https://ukituki.github.io/awesome-proofs/p/lean-china-law/)
+
+- Summary: Combines broad checks on statutes with selected executable models.
+- Scope and limitations: Looks for sudden jumps in outcomes when inputs cross a boundary and tests proposed changes.
+- Type: Rule engine
+- Repository: https://github.com/lean-cn-law/lean-cn-law
+- Source inspected: https://github.com/lean-cn-law/lean-cn-law/blob/main/README_EN.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [LeanVidhan](https://ukituki.github.io/awesome-proofs/p/leanvidhan/)
+
+- Summary: Replays India’s constitutional history by treating 106 amendments as 710 individual edits.
+- Scope and limitations: Replaying the edits from the 1949 text lets readers trace changes and compare the reconstruction with the published text.
+- Type: Rule engine
+- Repository: https://github.com/Kuberwastaken/leanvidhan
+- Source inspected: https://github.com/Kuberwastaken/leanvidhan
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [LegalLean](https://ukituki.github.io/awesome-proofs/p/legallean/)
+
+- Summary: Represents obligations, evidence and exceptions in a shared vocabulary for legal reasoning.
+- Scope and limitations: A separate argument graph records how evidence supports or defeats a claim.
+- Type: Reference library
+- Repository: https://github.com/edu-ap/legal-lean
+- Source inspected: https://github.com/edu-ap/legal-lean/blob/main/README.md
+- Lean version: v4.29.1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Mexican Law in Lean](https://ukituki.github.io/awesome-proofs/p/mexican-law-in-lean/)
+
+- Summary: Maps 824 Mexican federal and state statutes and groups selected proofs into 20 modules.
+- Scope and limitations: Includes a public record of corrections that readers can audit.
+- Type: Data audit
+- Repository: https://github.com/CoyStan/lean-mexican-law
+- Source inspected: https://github.com/CoyStan/lean-mexican-law
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Montréal Bylaws](https://ukituki.github.io/awesome-proofs/p/montreal-bylaws/)
+
+- Summary: Examines how municipal bylaws assign fines and define eligibility.
+- Scope and limitations: The project uses Python for a catalogue audit and translates selected provisions on nine subjects into Lean.
+- Type: Rule engine
+- Repository: https://github.com/hristovassilev/lean-montreal-law
+- Source inspected: https://github.com/hristovassilev/lean-montreal-law/blob/main/README.md
+- Lean version: v4.33.1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [New York Apartment Law](https://ukituki.github.io/awesome-proofs/p/new-york-apartment-law/)
+
+- Summary: Searches for the least livable apartment allowed by a model of 15 New York housing rules.
+- Scope and limitations: The example relies on exceptions for older tenements and covers only the encoded rules.
+- Type: Rule engine
+- Repository: https://github.com/jkuncheria/nyc-apartment-law-lean
+- Source inspected: https://github.com/jkuncheria/nyc-apartment-law-lean/blob/main/README.md
+- Lean version: v4.37.0-rc2
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [New Zealand Employment Law](https://ukituki.github.io/awesome-proofs/p/new-zealand-employment-law/)
+
+- Summary: Checks links in New Zealand employment legislation using the official XML documents.
+- Scope and limitations: The scope is limited to the project’s selected employment law corpus.
+- Type: Data audit
+- Repository: https://github.com/djcopp/nz-law-lean
+- Source inspected: https://github.com/djcopp/nz-law-lean/blob/main/README.md
+- Lean version: v4.35.0
+- Reviewed: 2026-12-12
+
+### [Nomystria](https://ukituki.github.io/awesome-proofs/p/nomystria/)
+
+- Summary: Checks references across the Constitution and 1,176 statutes in a 5 November 2026 snapshot.
+- Scope and limitations: The project separately records Claude’s analysis and GPT’s review of references.
+- Type: Data audit
+- Repository: https://github.com/michalasobczak/nomystria-polskie-prawo-lean
+- Source inspected: https://github.com/michalasobczak/nomystria-polskie-prawo-lean
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [PL Law Verify](https://ukituki.github.io/awesome-proofs/p/pl-law-verify/)
+
+- Summary: Builds a hierarchy of Polish statutory provisions from parliamentary records and checks it for inconsistencies.
+- Scope and limitations: The authors distinguish proving consequences from checking the initial classification of each norm.
+- Type: Data audit
+- Repository: https://github.com/Mati46p/pl-law-verify
+- Source inspected: https://github.com/Mati46p/pl-law-verify/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [pllex](https://ukituki.github.io/awesome-proofs/p/pllex/)
+
+- Summary: Converts Polish statutory text into typed duties, permissions and prohibitions.
+- Scope and limitations: A renderer turns structured model output into Lean data for a separately written conflict check.
+- Type: Data audit
+- Repository: https://github.com/ok-co/pllex
+- Source inspected: https://github.com/ok-co/pllex/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Polish Constitution](https://ukituki.github.io/awesome-proofs/p/polish-constitution/)
+
+- Summary: Turns the text of Poland’s 1997 Constitution into data for checking its internal references.
+- Scope and limitations: The audit is confined to the encoded constitutional text.
+- Type: Data audit
+- Repository: https://github.com/tajo48/lean-pl-konstytucja
+- Source inspected: https://github.com/tajo48/lean-pl-konstytucja/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [Polish Law Lean](https://ukituki.github.io/awesome-proofs/p/polish-law-lean/)
+
+- Summary: Checks broken references and the statutory basis for Polish regulations.
+- Scope and limitations: Lean distinguishes citations already broken on enactment from those broken at the snapshot date. The author reports no lawyer review. Python detectors and Jev help prioritise cases for review.
+- Type: Data audit
+- Repository: https://github.com/mateuszkardas/polish-law-lean
+- Source inspected: https://github.com/mateuszkardas/polish-law-lean/blob/main/lean/PlLaw/D3/Findings.lean
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [PolishLawLean](https://ukituki.github.io/awesome-proofs/p/polishlawlean/)
+
+- Summary: Represents formal prerequisites for Polish civil procedure alongside published court decisions.
+- Scope and limitations: Hypothetical cases illustrate which conditions can be evaluated directly.
+- Type: Rule engine
+- Repository: https://github.com/marekkowalczyk/polish-law-lean
+- Source inspected: https://github.com/marekkowalczyk/polish-law-lean/blob/main/README.md
+- Lean version: v4.29.1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Portugalean](https://ukituki.github.io/awesome-proofs/p/portugalean/)
+
+- Summary: Assigns stable identifiers down to article subdivisions.
+- Scope and limitations: Checks missing and repealed targets in Lean, then compares findings with the published acts.
+- Type: Data audit
+- Repository: https://github.com/microchipgnu/portugalean
+- Source inspected: https://github.com/microchipgnu/portugalean
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [PrecedentLean](https://ukituki.github.io/awesome-proofs/p/precedentlean/)
+
+- Summary: Asks whether a ruling can be justified under every remaining reading of earlier decisions.
+- Scope and limitations: The model assigns factors to sides and requires the ruling to cite support for its conclusion.
+- Type: Formal theory
+- Repository: https://github.com/vinicius-pi/PrecedentLean-Capstone
+- Source inspected: https://github.com/vinicius-pi/PrecedentLean-Capstone/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Romanian Law in Lean](https://ukituki.github.io/awesome-proofs/p/romanian-law-in-lean/)
+
+- Summary: Distinguishes a repealed provision from a referenced act for which no consolidated text was available.
+- Scope and limitations: The latter is counted but left unchecked.
+- Type: Data audit
+- Repository: https://github.com/lexifina/lean-romania-law
+- Source inspected: https://github.com/lexifina/lean-romania-law
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [San Francisco Law](https://ukituki.github.io/awesome-proofs/p/san-francisco-law/)
+
+- Summary: Tests city election rules against examples that combine time limits and exceptions.
+- Scope and limitations: An exception allowing a longer ballot digest can still leave the submission late.
+- Type: Rule engine
+- Repository: https://github.com/CyrusNuevoDia/lean-san-francisco-law
+- Source inspected: https://github.com/CyrusNuevoDia/lean-san-francisco-law/blob/main/README.md
+- Lean version: v4.33.1
+- Reviewed: 2026-12-12
+
+### [SeldenLean](https://ukituki.github.io/awesome-proofs/p/seldenlean/)
+
+- Summary: Studies precedents that agree on a decision but disagree about which facts supported it.
+- Scope and limitations: A new ruling can be tested against several possible readings of the record.
+- Type: Formal theory
+- Repository: https://github.com/vinicius-pi/SeldenLean
+- Source inspected: https://github.com/vinicius-pi/SeldenLean/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Swedish Statute Book](https://ukituki.github.io/awesome-proofs/p/swedish-statute-book/)
+
+- Summary: Checks citations across the Swedish statute book against provisions still in force.
+- Scope and limitations: When a target has been repealed, legal interpretation is still needed to assess the effect.
+- Type: Data audit
+- Repository: https://github.com/GustavFredrikson/lean-swedish-law
+- Source inspected: https://github.com/GustavFredrikson/lean-swedish-law/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [Swiss Federal Law](https://ukituki.github.io/awesome-proofs/p/swiss-federal-law/)
+
+- Summary: Audits Swiss federal legislation and sends suspected errors through individual review.
+- Scope and limitations: The project reports coverage at the level of acts and publishes an explorer for its findings.
+- Type: Data audit
+- Repository: https://github.com/swissspidy/lean-ch-law
+- Source inspected: https://github.com/swissspidy/lean-ch-law/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Taiwan’s Constitution](https://ukituki.github.io/awesome-proofs/p/taiwans-constitution/)
+
+- Summary: Models successive versions of temporary provisions and additional articles.
+- Scope and limitations: A date query shows which provisions apply in the reconstructed timeline.
+- Type: Data audit
+- Repository: https://github.com/madeyexz/taiwan-law-lean
+- Source inspected: https://github.com/madeyexz/taiwan-law-lean
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Team Mirai · Japanese Law](https://ukituki.github.io/awesome-proofs/p/team-mirai-japanese-law/)
+
+- Summary: Checks cited provisions in a snapshot of nearly 9,000 Japanese legal instruments.
+- Scope and limitations: Models review possible wording problems separately from the Lean reference checks.
+- Type: Data audit
+- Repository: https://github.com/team-mirai/jp-law-lean
+- Source inspected: https://github.com/team-mirai/jp-law-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: AGPL
+- Reviewed: 2026-12-12
+
+### [Turkish Law in Lean](https://ukituki.github.io/awesome-proofs/p/turkish-law-in-lean/)
+
+- Summary: Pairs a graph of Turkish statutory references with executable legal calculations.
+- Scope and limitations: The project separates formal verification experiments from its broader citation audit.
+- Type: Rule engine
+- Repository: https://github.com/mfurkanakinci/lean-turkish-law
+- Source inspected: https://github.com/mfurkanakinci/lean-turkish-law/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [UK Social Security](https://ukituki.github.io/awesome-proofs/p/uk-social-security/)
+
+- Summary: Looks for rules that conflict in UK social security legislation.
+- Scope and limitations: A language model proposes rules from the prose, leaving the accuracy of extraction as a separate question.
+- Type: Data audit
+- Repository: https://github.com/alecgard/uk-law-as-lean
+- Source inspected: https://github.com/alecgard/uk-law-as-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [US Law in Lean](https://ukituki.github.io/awesome-proofs/p/us-law-in-lean/)
+
+- Summary: Checks citations across US federal and state law and tracks different kinds of drafting errors.
+- Scope and limitations: A citation can fail in the index even when a lawyer can infer what it meant.
+- Type: Data audit
+- Repository: https://github.com/lexifina/lean-us-law
+- Source inspected: https://github.com/lexifina/lean-us-law
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+
+## Tax & trade
+
+Lean 4 projects that model tax calculations, benefits and trade origin rules, linking computations to the provisions behind them.
+
+### [Brazilian Tax Reform](https://ukituki.github.io/awesome-proofs/p/brazilian-tax-reform/)
+
+- Summary: Parses legislation into stable nodes, uses an LLM to triage candidates and models selected calculations in integer cents.
+- Scope and limitations: Searches examples before proving general statements.
+- Type: Rule engine
+- Repository: https://github.com/kalbornoz-vibe/br-tax-lean
+- Source inspected: https://github.com/kalbornoz-vibe/br-tax-lean
+- Lean version: v4.16.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [California & Federal Tax](https://ukituki.github.io/awesome-proofs/p/california-federal-tax/)
+
+- Summary: Combines US federal and California tax calculations for the same household.
+- Scope and limitations: The main examples use the 2025 tax year and include synthetic cases for comparison with other calculators.
+- Type: Rule engine
+- Repository: https://github.com/Trinkle23897/lean-us-ca-tax
+- Source inspected: https://github.com/Trinkle23897/lean-us-ca-tax/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [El Salvador Tax Code](https://ukituki.github.io/awesome-proofs/p/el-salvador-tax-code/)
+
+- Summary: Represents six titles of a historical compilation of El Salvador’s tax code.
+- Scope and limitations: An article index retains repealed items so readers can trace the source structure.
+- Type: Reference library
+- Repository: https://github.com/jnmarti/lean-tax-sv
+- Source inspected: https://github.com/jnmarti/lean-tax-sv/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Impôts Lean](https://ukituki.github.io/awesome-proofs/p/impots-lean/)
+
+- Summary: Connects French tax calculations to the legal provisions and administrative guidance behind them.
+- Scope and limitations: The authors track changes by law and compare the models with the BOFiP guidance corpus.
+- Type: Rule engine
+- Repository: https://github.com/benfavre/impots-lean
+- Source inspected: https://github.com/benfavre/impots-lean/blob/main/README.md
+- Lean version: v4.33.1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Lean Tax Models](https://ukituki.github.io/awesome-proofs/p/lean-tax-models/)
+
+- Summary: Composes tax models for 202 countries and territories using shared definitions of payments and entities.
+- Scope and limitations: The same inputs can be carried across countries and tax years, subject to each model’s coverage.
+- Type: Rule engine
+- Repository: https://github.com/lexifina/lean-tax-models
+- Source inspected: https://github.com/lexifina/lean-tax-models/blob/main/README.md
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [Retirement Tax Proofs](https://ukituki.github.io/awesome-proofs/p/retirement-tax-proofs/)
+
+- Summary: Identifies where overlapping US tax rules can create sharp increases in a retiree’s marginal rate.
+- Scope and limitations: A theorem covers households within a stated range of the 2026 model.
+- Type: Formal theory
+- Repository: https://github.com/peyton-thalman/retirement-tax-proofs
+- Source inspected: https://github.com/peyton-thalman/retirement-tax-proofs/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [TradeLean](https://ukituki.github.io/awesome-proofs/p/tradelean/)
+
+- Summary: Relates a minimum regional value share to a maximum non-originating share under a common value basis.
+- Scope and limitations: The general formula leaves product-specific annexes outside the model.
+- Type: Rule engine
+- Repository: https://github.com/sonyabytes/trade-lean
+- Source inspected: https://github.com/sonyabytes/trade-lean/blob/main/TradeLean/Core/Origin.lean
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [UK Tax & Benefits](https://ukituki.github.io/awesome-proofs/p/uk-tax-benefits/)
+
+- Summary: Computes UK tax and benefits for a model household in integer pence.
+- Scope and limitations: The 2026–27 scenarios include Scottish rates, pension relief and charitable giving.
+- Type: Rule engine
+- Repository: https://github.com/devitltduk/uk-tax-lean
+- Source inspected: https://github.com/devitltduk/uk-tax-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [US Tax Lean](https://ukituki.github.io/awesome-proofs/p/us-tax-lean/)
+
+- Summary: Pairs a model of IRC §351 with a JSON evaluator, an inventory of statutory clauses and mutation tests.
+- Scope and limitations: The project tracks incomplete coverage explicitly.
+- Type: Rule engine
+- Repository: https://github.com/nlaanait/us-tax-lean
+- Source inspected: https://github.com/nlaanait/us-tax-lean
+- Lean version: v4.35.0
+- Licence: CC0-1.0
+- Reviewed: 2026-12-12
+
+### [USMCA in Lean](https://ukituki.github.io/awesome-proofs/p/usmca-in-lean/)
+
+- Summary: Models selected rules from the North American trade agreement, including automotive origin requirements.
+- Scope and limitations: A simulator illustrates the encoded tests across six treaty chapters.
+- Type: Rule engine
+- Repository: https://github.com/santiberis/lean-usmca
+- Source inspected: https://github.com/santiberis/lean-usmca/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## Physics
+
+Lean 4 projects on physics, including libraries for quantum information and error correction, reconstructions of theoretical papers and teaching material.
+
+### [Lean4PHYS](https://ukituki.github.io/awesome-proofs/p/lean4phys/)
+
+- Summary: Tests whether language models can solve university physics problems in Lean.
+- Scope and limitations: LeanPhysBench contains 200 theorem statements drawn from textbooks and competitions, alongside a library of physical units.
+- Type: Benchmark
+- Repository: https://github.com/ShirleyLIYuxin/Lean4PHYS
+- Source inspected: https://github.com/ShirleyLIYuxin/Lean4PHYS/blob/main/README.md
+- Reviewed: 2026-12-12
+
+### [Lightlike](https://ukituki.github.io/awesome-proofs/p/lightlike/)
+
+- Summary: Brings together mathematical results behind quantum gravity, including spin foams and the geometry of general relativity.
+- Scope and limitations: The catalogue distinguishes proved results, conditional proofs and open targets, and flags gaps in source attribution.
+- Type: Reference library
+- Repository: https://github.com/LightLikeProject/lightlike
+- Source inspected: https://github.com/LightLikeProject/lightlike/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [PhysicsAI](https://ukituki.github.io/awesome-proofs/p/physicsai/)
+
+- Summary: Pairs theoretical physics papers with Lean proofs and numerical checks.
+- Scope and limitations: One study examines which distributions of entropy production satisfy the detailed fluctuation theorem.
+- Type: Formal theory
+- Repository: https://github.com/gecrooks/PhysicsAI
+- Source inspected: https://github.com/gecrooks/PhysicsAI/blob/main/README.md
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [PhysicsLogic](https://ukituki.github.io/awesome-proofs/p/physicslogic/)
+
+- Summary: Reconstructs how papers in theoretical physics reach their conclusions from stated assumptions.
+- Scope and limitations: Its light-cone example makes the speed limit for signals an explicit premise that the proof can use.
+- Type: Formal theory
+- Repository: https://github.com/xiyin137/PhysicsLogic
+- Source inspected: https://github.com/xiyin137/PhysicsLogic/blob/main/README.md
+- Lean version: v4.29.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Physlib](https://ukituki.github.io/awesome-proofs/p/physlib/)
+
+- Summary: A community library collects reusable definitions, calculations and proofs organised around physics topics.
+- Scope and limitations: Its core, experimental collection and quantum information modules have different review processes.
+- Type: Reference library
+- Repository: https://github.com/leanprover-community/physlib
+- Source inspected: https://github.com/leanprover-community/physlib/blob/master/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Quantum Information Lectures](https://ukituki.github.io/awesome-proofs/p/quantum-information-lectures/)
+
+- Summary: Pairs quantum information lectures with Lean demonstrations and student projects.
+- Scope and limitations: The repository includes the course materials and an executable that builds the slides from source.
+- Type: Teaching
+- Repository: https://github.com/rodolfor-s/lean-quinfo-lectures
+- Source inspected: https://github.com/rodolfor-s/lean-quinfo-lectures/blob/main/README.md
+- Lean version: v4.33.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [QuantumLib](https://ukituki.github.io/awesome-proofs/p/quantumlib/)
+
+- Summary: Combines work on quantum error correction, quantum information and computing around a shared Lean library.
+- Scope and limitations: The original QuantumInfo collection moved to Physlib, which now provides a foundation for this project.
+- Type: Reference library
+- Repository: https://github.com/Timeroot/Lean-QuantumInfo
+- Source inspected: https://github.com/Timeroot/Lean-QuantumInfo/blob/main/README.md
+- Lean version: v4.33.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Chemistry
+
+Lean 4 projects on chemistry, covering libraries of chemical theory, quantum chemistry papers and checks on molecular labelling procedures.
+
+### [Chemical Theories in Lean](https://ukituki.github.io/awesome-proofs/p/chemical-theories-in-lean/)
+
+- Summary: Uses the mathematics of adsorption to show how chemical assumptions become formal proofs.
+- Scope and limitations: A preserved Lean 3 snapshot accompanies the paper and includes the Langmuir adsorption model.
+- Type: Teaching
+- Repository: https://github.com/ATOMSLab/LeanChemicalTheories
+- Source inspected: https://github.com/ATOMSLab/LeanChemicalTheories/blob/main/README.md
+- Reviewed: 2026-12-12
+
+### [FormalChem](https://ukituki.github.io/awesome-proofs/p/formalchem/)
+
+- Summary: Organises reusable proofs in chemistry around a common mathematical library called ChemPaperLib.
+- Scope and limitations: The registry distinguishes completed proofs from entries where only the statement has been audited.
+- Type: Reference library
+- Repository: https://github.com/FormalChem/FormalChem
+- Source inspected: https://github.com/FormalChem/FormalChem/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [FQChem](https://ukituki.github.io/awesome-proofs/p/fqchem/)
+
+- Summary: Links quantum chemistry papers to the Lean statements and proofs that reconstruct their results.
+- Scope and limitations: Examples range from the Rayleigh–Ritz minimum to a conditional result on potential uniqueness, with open conjectures listed separately.
+- Type: Reference library
+- Repository: https://github.com/the-matter-lab/fqchem
+- Source inspected: https://github.com/the-matter-lab/fqchem/blob/main/README.md
+- Lean version: v4.36.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Stereolib](https://ukituki.github.io/awesome-proofs/p/stereolib/)
+
+- Summary: Checks procedures for assigning labels to molecules based on their three-dimensional structure.
+- Scope and limitations: The authors prove correctness for a restricted class of molecules without rings and document outstanding cases for rings.
+- Type: Verified software
+- Repository: https://github.com/graviterra/stereolib
+- Source inspected: https://github.com/graviterra/stereolib/blob/main/README.md
+- Lean version: v4.28.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Life sciences
+
+Lean 4 projects on biology and ecology, including libraries of mathematical laws, graphs of source-cited biological claims and results on evolutionary trees.
+
+### [BioLean](https://ukituki.github.io/awesome-proofs/p/biolean/)
+
+- Summary: Connects biological claims to ontology terms and publication identifiers, then checks how the claims fit together.
+- Scope and limitations: A separate uncertainty score represents confidence in the evidence behind each argument.
+- Type: Data audit
+- Repository: https://github.com/dbolser/BioLean
+- Source inspected: https://github.com/dbolser/BioLean/blob/main/README.md
+- Lean version: v4.35.0
+- Reviewed: 2026-12-12
+
+### [DELPHI](https://ukituki.github.io/awesome-proofs/p/delphi/)
+
+- Summary: Connects source-cited biological claims in a graph that software agents can query.
+- Scope and limitations: The project uses Lean proofs for mathematical claims and separately records empirical tests against public data.
+- Type: Data audit
+- Repository: https://github.com/fractastical/delphi
+- Source inspected: https://github.com/fractastical/delphi/blob/main/README.md
+- Reviewed: 2026-12-12
+
+### [EcoLib](https://ukituki.github.io/awesome-proofs/p/ecolib/)
+
+- Summary: Collects mathematical results from conservation science in a reusable Lean library.
+- Scope and limitations: A companion benchmark removes the proofs so researchers can test whether AI systems can reconstruct them.
+- Type: Reference library
+- Repository: https://github.com/jdhart81/ecolib
+- Source inspected: https://github.com/jdhart81/ecolib/blob/main/README.md
+- Lean version: v4.28.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [LeanBio](https://ukituki.github.io/awesome-proofs/p/leanbio/)
+
+- Summary: Organises proposed mathematical laws of biology across ecology, physiology and other disciplines.
+- Scope and limitations: A versioned registry links each statement to its source module and tracks contested and retired laws.
+- Type: Reference library
+- Repository: https://github.com/fractastical/leanbio
+- Source inspected: https://github.com/fractastical/leanbio/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Phylogenetic Inference](https://ukituki.github.io/awesome-proofs/p/phylogenetic-inference/)
+
+- Summary: Asks how much data it takes to recover an evolutionary tree and when inference can fail.
+- Scope and limitations: The collection covers model misspecification, conflicting gene trees and the limits of inference from finite samples.
+- Type: Formal theory
+- Repository: https://github.com/formal-phylogenetics/lean4-phylo-statistics
+- Source inspected: https://github.com/formal-phylogenetics/lean4-phylo-statistics/blob/main/README.md
+- Lean version: v4.37.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Earth science
+
+Lean 4 projects on earth and climate science, defining quantities used in energy balance and carbon models and checking simple geophysics models.
+
+### [Climate Science in Lean](https://ukituki.github.io/awesome-proofs/p/climate-science-in-lean/)
+
+- Summary: Defines quantities used to model energy balance, carbon stocks and climate feedbacks.
+- Scope and limitations: The repository measures coverage against its own problem set, which includes definitions and representations of problem types.
+- Type: Reference library
+- Repository: https://github.com/richardsondx/lean-climate-science
+- Source inspected: https://github.com/richardsondx/lean-climate-science/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Geophysics in Lean](https://ukituki.github.io/awesome-proofs/p/geophysics-in-lean/)
+
+- Summary: Checks scaling relationships in simple models of magnetic fields, geothermal gradients and climate response.
+- Scope and limitations: The dipole model gives an eightfold drop in field strength when distance doubles, while several larger models remain statements only.
+- Type: Formal theory
+- Repository: https://github.com/richardsondx/lean-geophysics-climate
+- Source inspected: https://github.com/richardsondx/lean-geophysics-climate/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## Economics
+
+Lean 4 projects on economics, including libraries for auctions, games and equilibrium, results on incentives and truthful reporting, and textbook models.
+
+### [AppliedModelingLib](https://ukituki.github.io/awesome-proofs/p/appliedmodelinglib/)
+
+- Summary: Helps researchers translate economics papers into Lean and review the resulting proofs.
+- Scope and limitations: A review dashboard separates proof checking from the question of whether a translation captures the paper’s claims.
+- Type: Reference library
+- Repository: https://github.com/nikhgarg/AppliedModelingLib
+- Source inspected: https://github.com/nikhgarg/AppliedModelingLib/blob/main/README.md
+- Lean version: v4.30.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Crawford–Sobel](https://ukituki.github.io/awesome-proofs/p/crawfordsobel/)
+
+- Summary: Studies how a sender’s bias affects how much information reaches a receiver.
+- Scope and limitations: Asks how changing a prior shifts the largest conflict of interest compatible with a given number of distinct actions in a sender–receiver game.
+- Type: Formal theory
+- Repository: https://github.com/Arthur742Ramos/crawford-sobel-lean
+- Source inspected: https://github.com/Arthur742Ramos/crawford-sobel-lean
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [EconCSLib](https://ukituki.github.io/awesome-proofs/p/econcslib/)
+
+- Summary: Connects game theory, fair division, matching and auctions in a shared library for computational economics.
+- Scope and limitations: Its companion guide distinguishes results already formalised from concepts still awaiting proofs.
+- Type: Reference library
+- Repository: https://github.com/gametheoryinlean/EconCSLib
+- Source inspected: https://github.com/gametheoryinlean/EconCSLib/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Game Theory in Lean](https://ukituki.github.io/awesome-proofs/p/game-theory-in-lean/)
+
+- Summary: Models simultaneous and sequential games and includes algorithms for finding pure Nash equilibria.
+- Scope and limitations: Examples explain why mutual defection is an equilibrium in the prisoner’s dilemma and why matching pennies has no pure equilibrium.
+- Type: Reference library
+- Repository: https://github.com/elazarg/GameTheory
+- Source inspected: https://github.com/elazarg/GameTheory/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Hansen Books](https://ukituki.github.io/awesome-proofs/p/hansen-books/)
+
+- Summary: Links 3,673 records in drafts of Bruce Hansen’s textbooks.
+- Scope and limitations: Of 1,069 records with proofs, 20 are marked partial and 15 have added conditions. The graph exposes dependencies.
+- Type: Reference library
+- Repository: https://github.com/djachoc/hansen-books-lean
+- Source inspected: https://github.com/djachoc/hansen-books-lean
+- Lean version: v4.34.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [International Economics](https://ukituki.github.io/awesome-proofs/p/international-economics/)
+
+- Summary: Reconstructs models of cross-border trade, sovereign borrowing and exchange rates from Obstfeld and Rogoff.
+- Scope and limitations: The capital markets chapter explores how a government’s reputation can affect its incentives to repay debt.
+- Type: Reference library
+- Repository: https://github.com/LeanEconomics/InternationalEconomics
+- Source inspected: https://github.com/LeanEconomics/InternationalEconomics/blob/main/README.md
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Investment Guarantees](https://ukituki.github.io/awesome-proofs/p/investment-guarantees/)
+
+- Summary: Studies incentive-compatible payments when market participants can invest.
+- Scope and limitations: Formalises results from Algorithmic Mechanism Design With Investment, including when a payment rule can make truthful reporting optimal.
+- Type: Formal theory
+- Repository: https://github.com/Arthur742Ramos/investment-guarantees-lean
+- Source inspected: https://github.com/Arthur742Ramos/investment-guarantees-lean
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [LeanEconomics](https://ukituki.github.io/awesome-proofs/p/leaneconomics/)
+
+- Summary: Studies when a market with households facing uncertain earnings has a unique equilibrium interest rate.
+- Scope and limitations: Its Aiyagari model uses log utility and no borrowing, and the convergence proof concerns the mathematical algorithm rather than floating-point code.
+- Type: Formal theory
+- Repository: https://github.com/LeanEconomics/LeanEconomics
+- Source inspected: https://github.com/LeanEconomics/LeanEconomics/blob/main/README.md
+- Lean version: v4.34.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [MathEconLib](https://ukituki.github.io/awesome-proofs/p/matheconlib/)
+
+- Summary: Builds shared definitions for auctions, strategic games and market equilibrium.
+- Scope and limitations: One theorem gives conditions for an exchange market to clear even when a buyer has several equally good choices.
+- Type: Reference library
+- Repository: https://github.com/matheconlib/matheconlib
+- Source inspected: https://github.com/matheconlib/matheconlib/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Monetary Economics](https://ukituki.github.io/awesome-proofs/p/monetary-economics/)
+
+- Summary: Connects Lean proofs about inflation and monetary policy to the equations in macroeconomics textbooks.
+- Scope and limitations: Chapter guides record corrections to printed results and give the assumptions behind each model.
+- Type: Reference library
+- Repository: https://github.com/LeanEconomics/MonetaryEconomics
+- Source inspected: https://github.com/LeanEconomics/MonetaryEconomics/blob/main/README.md
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Open-Source Game Theory](https://ukituki.github.io/awesome-proofs/p/open-source-game-theory/)
+
+- Summary: Studies how cooperation changes when agents can inspect one another’s programs and search for proofs about them.
+- Scope and limitations: One variant gives agents only a noisy signal about their opponents, so full and partial transparency can be compared.
+- Type: Formal theory
+- Repository: https://github.com/ColombanD/open-source-game-theory
+- Source inspected: https://github.com/ColombanD/open-source-game-theory/blob/main/README.md
+- Reviewed: 2026-12-12
+
+### [Private Forecast](https://ukituki.github.io/awesome-proofs/p/private-forecast/)
+
+- Summary: Formalises the incentive cost of reproducing outcomes across independent markets.
+- Scope and limitations: Separates the statements a reader audits from the library used to prove them.
+- Type: Formal theory
+- Repository: https://github.com/Arthur742Ramos/private-forecast
+- Source inspected: https://github.com/Arthur742Ramos/private-forecast
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Roberts’ Theorem](https://ukituki.github.io/awesome-proofs/p/roberts-theorem/)
+
+- Summary: Shows when a mechanism that rewards truthful reporting must choose by weighted scores plus fixed offsets.
+- Scope and limitations: The theorem assumes unrestricted valuations, at least three alternatives and a rule capable of selecting every alternative.
+- Type: Formal theory
+- Repository: https://github.com/Arthur742Ramos/roberts-theorem-lean
+- Source inspected: https://github.com/Arthur742Ramos/roberts-theorem-lean/blob/main/README.md
+- Lean version: v4.35.0-rc2
+- Licence: BSD-3-Clause
+- Reviewed: 2026-12-12
+
+### [Verified Economics](https://ukituki.github.io/awesome-proofs/p/verified-economics/)
+
+- Summary: Pairs readable claims on trade, prices and money with formal statements and assumptions.
+- Scope and limitations: Useful for comparing which conclusions survive alternative premises.
+- Type: Formal theory
+- Repository: https://github.com/Salt-555/verified-economics
+- Source inspected: https://github.com/Salt-555/verified-economics
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Finance
+
+Lean 4 projects on finance, covering derivative pricing, portfolio choice, reinsurance, market microstructure and the exercise boundary of American put options.
+
+### [American Put Convexity](https://ukituki.github.io/awesome-proofs/p/american-put-convexity/)
+
+- Summary: Proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate.
+- Scope and limitations: The result is stated for the Black–Scholes model with constant parameters. The accompanying paper is a draft that has not yet been submitted or peer reviewed.
+- Type: Formal theory
+- Repository: https://github.com/robertmartin8/AmericanPutConvexity
+- Source inspected: https://github.com/robertmartin8/AmericanPutConvexity/blob/main/README.md
+- Lean version: v4.32.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-15
+
+### [Capital Structure](https://ukituki.github.io/awesome-proofs/p/capital-structure/)
+
+- Summary: Murray Frank revisits classic capital structure models and asks whether greater profitability implies more borrowing.
+- Scope and limitations: The paper points out where that inference needs additional assumptions.
+- Type: Formal theory
+- Repository: https://github.com/mzfrank/lean-capital-structure
+- Source inspected: https://github.com/mzfrank/lean-capital-structure
+- Lean version: v4.37.0-rc1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [DeFi Kernel](https://ukituki.github.io/awesome-proofs/p/defi-kernel/)
+
+- Summary: Models financial operations as composable steps with permissions and balance checks.
+- Scope and limitations: A deposit followed by a failed withdrawal illustrates why the model must specify what happens to the balance at every step.
+- Type: Reference library
+- Repository: https://github.com/CharlesHoskinson/defiformal
+- Source inspected: https://github.com/CharlesHoskinson/defiformal/blob/semantic-kernel-pivot/README.md
+- Lean version: v4.33.0-rc2
+- Reviewed: 2026-12-12
+
+### [Formal MathFin](https://ukituki.github.io/awesome-proofs/p/formal-mathfin/)
+
+- Summary: Covers mathematical results behind derivative pricing, portfolio choice and risk measurement.
+- Scope and limitations: One proof shows when a binomial model’s call price converges to the Black–Scholes price as the number of steps grows.
+- Type: Reference library
+- Repository: https://github.com/formal-applied-math/formal-mathfin
+- Source inspected: https://github.com/formal-applied-math/formal-mathfin/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Formal Quant](https://ukituki.github.io/awesome-proofs/p/formal-quant/)
+
+- Summary: Tracks how a financial policy passes evaluation and which exact program is then authorised to run.
+- Scope and limitations: The proofs cover finite sequences of events in a reference model, while a separate Rust service is tested independently.
+- Type: Formal theory
+- Repository: https://github.com/roigecode/formal-quant
+- Source inspected: https://github.com/roigecode/formal-quant/blob/main/README.md
+- Licence: See licence
+- Reviewed: 2026-12-12
+
+### [ReinsuranceLean](https://ukituki.github.io/awesome-proofs/p/reinsurancelean/)
+
+- Summary: Calculates how claims consume reinsurance coverage and how reinstatements restore it.
+- Scope and limitations: For any sequence of losses, the model proves that cumulative payments plus remaining capacity equal the total cover purchased.
+- Type: Rule engine
+- Repository: https://github.com/LAguilon/ReinsuranceLean
+- Source inspected: https://github.com/LAguilon/ReinsuranceLean/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [US Equity Market Microstructure](https://ukituki.github.io/awesome-proofs/p/us-equity-market-microstructure/)
+
+- Summary: Models how exchange rules allocate trades among competing orders in US equity markets.
+- Scope and limitations: A companion study asks which features of the allocation rules can be inferred from the observations a researcher has.
+- Type: Rule engine
+- Repository: https://github.com/MiquelNoguerAlonso/Formal-Verification
+- Source inspected: https://github.com/MiquelNoguerAlonso/Formal-Verification/blob/main/README.md
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## Algorithms
+
+Lean 4 projects on algorithms, including executable textbook algorithms, proofs about graph matching, distributed replicas and quorum agreement.
+
+### [AlgoLib](https://ukituki.github.io/awesome-proofs/p/algolib/)
+
+- Summary: Provides executable algorithms and reusable definitions that follow textbook formulations.
+- Scope and limitations: The library introduces computable representations of objects such as graphs alongside existing mathematical definitions.
+- Type: Reference library
+- Repository: https://github.com/cslib-community/AlgoLib
+- Source inspected: https://github.com/cslib-community/AlgoLib/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [CLRS Lean](https://ukituki.github.io/awesome-proofs/p/clrs-lean/)
+
+- Summary: Pairs selected chapters of Introduction to Algorithms with executable definitions and proofs.
+- Scope and limitations: Chapter guides connect correctness arguments with invariants and bounds on computational cost.
+- Type: Teaching
+- Repository: https://github.com/TankTechnology/CLRS-Lean
+- Source inspected: https://github.com/TankTechnology/CLRS-Lean/blob/main/README.md
+- Lean version: v4.32.0-rc1
+- Reviewed: 2026-12-12
+
+### [Edmonds’ Blossom](https://ukituki.github.io/awesome-proofs/p/edmonds-blossom/)
+
+- Summary: Explores how to find the largest possible set of disjoint edges in a graph.
+- Scope and limitations: The project marks open proof obligations, including whether shrinking a blossom preserves the required matching property.
+- Type: Formal theory
+- Repository: https://github.com/oe-parks/Blossom
+- Source inspected: https://github.com/oe-parks/Blossom/blob/main/README.md
+- Lean version: v4.29.1
+- Reviewed: 2026-12-12
+
+### [Functional Algorithms Design](https://ukituki.github.io/awesome-proofs/p/functional-algorithms-design/)
+
+- Summary: Reworks examples from Algorithm Design with Haskell as Lean programs and proofs.
+- Scope and limitations: The material spans greedy methods, divide and conquer, thinning, dynamic programming and exhaustive search.
+- Type: Teaching
+- Repository: https://github.com/cslib-community/fad
+- Source inspected: https://github.com/cslib-community/fad/blob/main/README.md
+- Lean version: v4.33.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Lean Quorum](https://ukituki.github.io/awesome-proofs/p/lean-quorum/)
+
+- Summary: Studies when two groups of voters must agree even if some participants misbehave.
+- Scope and limitations: An executable vote collector tracks an invariant across finite sequences of inputs.
+- Type: Formal theory
+- Repository: https://github.com/starkbbk/lean-quorum
+- Source inspected: https://github.com/starkbbk/lean-quorum/blob/main/README.md
+- Lean version: v4.33.0-rc1
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Lean Yjs](https://ukituki.github.io/awesome-proofs/p/lean-yjs/)
+
+- Summary: Proves when two replicas of a collaboratively edited sequence converge despite different edit orders.
+- Scope and limitations: Both replicas must receive the same operations in an order that respects causal dependencies.
+- Type: Formal theory
+- Repository: https://github.com/iasakura/lean-yjs
+- Source inspected: https://github.com/iasakura/lean-yjs/blob/main/README.md
+- Lean version: v4.26.0-rc2
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## Hardware
+
+Lean 4 projects on hardware, including circuits compiled to SystemVerilog, checks on RISC-V circuits in zero-knowledge VMs and GPU shader libraries.
+
+### [Bare-metal Lean](https://ukituki.github.io/awesome-proofs/p/bare-metal-lean/)
+
+- Summary: Runs Lean programs directly on RISC-V hardware using a custom runtime.
+- Scope and limitations: One proof shows that decoding a well-formed CAN bus frame after encoding it recovers the original frame.
+- Type: Verified software
+- Repository: https://github.com/unbalancedparentheses/lean4-baremetal
+- Source inspected: https://github.com/unbalancedparentheses/lean4-baremetal/blob/main/README.md
+- Lean version: v4.28.0
+- Reviewed: 2026-12-12
+
+### [Hesper](https://ukituki.github.io/awesome-proofs/p/hesper/)
+
+- Summary: Lets developers write GPU shaders and tensor operations in Lean for WebGPU and CUDA.
+- Scope and limitations: The alpha project includes work on automatic differentiation and describes its compiler and verification features as experimental.
+- Type: Reference library
+- Repository: https://github.com/Verilean/hesper
+- Source inspected: https://github.com/Verilean/hesper/blob/main/README.md
+- Lean version: v4.28.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [OpenVM](https://ukituki.github.io/awesome-proofs/p/openvm/)
+
+- Summary: Checks whether OpenVM’s arithmetic circuits implement the intended RISC-V instructions.
+- Scope and limitations: The project covers 45 RV32IM instructions with circuits extracted from OpenVM version 2.0.0.
+- Type: Verified software
+- Repository: https://github.com/openvm-org/openvm-fv
+- Source inspected: https://github.com/openvm-org/openvm-fv/blob/main/README.md
+- Lean version: v4.26.0
+- Reviewed: 2026-12-12
+
+### [SP1 Hypercube](https://ukituki.github.io/awesome-proofs/p/sp1-hypercube/)
+
+- Summary: Proves that rows satisfying a circuit’s constraints compute the expected RISC-V result.
+- Scope and limitations: The authors identify unfinished proofs in the reverse direction, where a valid result must satisfy the constraints.
+- Type: Formal theory
+- Repository: https://github.com/succinctlabs/sp1-lean
+- Source inspected: https://github.com/succinctlabs/sp1-lean/blob/main/README.md
+- Lean version: v4.28.0
+- Reviewed: 2026-12-12
+
+### [Sparkle HDL](https://ukituki.github.io/awesome-proofs/p/sparkle-hdl/)
+
+- Summary: Describes digital circuits as Lean functions that can be simulated and compiled to SystemVerilog.
+- Scope and limitations: For supported circuits, a proof connects the source function to the compiler’s intermediate representation.
+- Type: Verified software
+- Repository: https://github.com/Verilean/sparkle
+- Source inspected: https://github.com/Verilean/sparkle/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Software
+
+Lean 4 projects on software, including authorization policies, compilers, databases, distributed protocols, operating systems and proofs about machine code.
+
+### [Anneal](https://ukituki.github.io/awesome-proofs/p/anneal/)
+
+- Summary: Checks Rust programs against specifications, with verification obligations stated in Lean 4 and checked by its kernel.
+- Scope and limitations: The README describes Anneal as alpha software that is not yet a trustworthy oracle for program correctness. Its universal refinement proofs against a reference model cover the pointer-free scalar profile.
+- Type: Verified software
+- Repository: https://github.com/google/anneal
+- Source inspected: https://github.com/google/anneal/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-15
+
+### [Cedar](https://ukituki.github.io/awesome-proofs/p/cedar/)
+
+- Summary: Models how Cedar policies decide whether to allow an action.
+- Scope and limitations: Randomised tests compare the Lean specification with the production Rust implementation on generated requests.
+- Type: Rule engine
+- Repository: https://github.com/cedar-policy/cedar-spec
+- Source inspected: https://github.com/cedar-policy/cedar-spec/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [CSLib](https://ukituki.github.io/awesome-proofs/p/cslib/)
+
+- Summary: Develops shared foundations for computer science and software verification in Lean.
+- Scope and limitations: Its reusable definitions and interfaces let separate formalisation projects build on common concepts.
+- Type: Reference library
+- Repository: https://github.com/leanprover/cslib
+- Source inspected: https://github.com/leanprover/cslib/blob/main/README.md
+- Lean version: v4.37.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Harmonia](https://ukituki.github.io/awesome-proofs/p/harmonia/)
+
+- Summary: Provides building blocks for modelling distributed systems with delayed messages and restarts.
+- Scope and limitations: A three-node example shows why votes must survive restarts to prevent conflicting leadership certificates.
+- Type: Reference library
+- Repository: https://github.com/substratum-labs/harmonia
+- Source inspected: https://github.com/substratum-labs/harmonia/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Lean MLIR](https://ukituki.github.io/awesome-proofs/p/lean-mlir/)
+
+- Summary: Helps compiler developers prove that local rewrites preserve the meaning of programs.
+- Scope and limitations: It models intermediate code where each variable is assigned once and connects that theory to MLIR tooling.
+- Type: Reference library
+- Repository: https://github.com/opencompl/lean-mlir
+- Source inspected: https://github.com/opencompl/lean-mlir/blob/main/README.md
+- Lean version: nightly-2025-12-01
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Lean Token](https://ukituki.github.io/awesome-proofs/p/lean-token/)
+
+- Summary: Models 28 token instructions and compares fixed and random scenarios against the existing program.
+- Scope and limitations: The proofs apply to the model. The link to the original binary is tested.
+- Type: Verified software
+- Repository: https://github.com/Seinarukiro2/lean-token
+- Source inspected: https://github.com/Seinarukiro2/lean-token
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Metaprogramming in Lean](https://ukituki.github.io/awesome-proofs/p/metaprogramming-in-lean/)
+
+- Summary: Teaches how to write programs that inspect expressions and automate proofs in Lean.
+- Scope and limitations: Examples in the companion repository illustrate tactics and the internals of proof construction.
+- Type: Teaching
+- Repository: https://github.com/leanprover-community/lean4-metaprogramming-book
+- Source inspected: https://github.com/leanprover-community/lean4-metaprogramming-book/blob/master/README.md
+- Lean version: v4.37.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Perennial](https://ukituki.github.io/awesome-proofs/p/perennial/)
+
+- Summary: Verifies functions in Go programs translated into Lean by the Goose toolchain.
+- Scope and limitations: The framework describes crashes in its execution model but lacks a dedicated logic for proving recovery code correct.
+- Type: Reference library
+- Repository: https://github.com/mit-pdos/perennial
+- Source inspected: https://github.com/mit-pdos/perennial/blob/lean/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [QueryBridge](https://ukituki.github.io/awesome-proofs/p/querybridge/)
+
+- Summary: Translates supported jq expressions over JSON into SQL over corresponding relational data.
+- Scope and limitations: The proof starts with a jq expression, so the model’s interpretation of a natural-language request remains a separate question.
+- Type: Verified software
+- Repository: https://github.com/anachronisticmonk/QueryBridge
+- Source inspected: https://github.com/anachronisticmonk/QueryBridge/blob/main/README.md
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Raft Lean Squad](https://ukituki.github.io/awesome-proofs/p/raft-lean-squad/)
+
+- Summary: Models how a Raft cluster maintains agreement as it elects leaders and appends entries.
+- Scope and limitations: The project separately tests whether parts of the Rust implementation match the Lean model.
+- Type: Formal theory
+- Repository: https://github.com/dsyme/raft-lean-squad
+- Source inspected: https://github.com/dsyme/raft-lean-squad/blob/main/formal-verification/REPORT.md
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Roblox Creator Docs](https://ukituki.github.io/awesome-proofs/p/roblox-creator-docs/)
+
+- Summary: Proves the exact output of checks over a pinned documentation snapshot.
+- Scope and limitations: Classifies exceptions and rejected hypotheses separately from documentation defects.
+- Type: Data audit
+- Repository: https://github.com/Vikmanou/lean-roblox-creator-docs
+- Source inspected: https://github.com/Vikmanou/lean-roblox-creator-docs
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Signal Code Verification](https://ukituki.github.io/awesome-proofs/p/signal-code-verification/)
+
+- Summary: Proves security properties of compiled AArch64 machine code from Signal’s libsignal library.
+- Scope and limitations: The repository gives two independent proofs, one in a symbolic model and one in a computational model, and documents cryptographic idealisations and an exception for one compiled loop that may not terminate.
+- Type: Verified software
+- Repository: https://github.com/google-deepmind/code-verification
+- Source inspected: https://github.com/google-deepmind/code-verification/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-13
+
+### [Solidity Lean](https://ukituki.github.io/awesome-proofs/p/solidity-lean/)
+
+- Summary: Defines an executable semantics of single-contract Solidity programs in Lean.
+- Scope and limitations: Agreement with pinned solc and the real EVM is tested by differential replay of a case corpus, not proved. External calls, inline assembly and gas introspection are outside the current scope.
+- Type: Formal theory
+- Repository: https://github.com/paradigmxyz/solidity-lean
+- Source inspected: https://github.com/paradigmxyz/solidity-lean/blob/main/README.md
+- Lean version: v4.28.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-15
+
+### [Specpack HTTP](https://ukituki.github.io/awesome-proofs/p/specpack-http/)
+
+- Summary: Encodes HTTP status handling and retry limits as configurable rules.
+- Scope and limitations: Distinguishes configurable client defaults from protocol semantics and keeps nonstandard proxy codes separate.
+- Type: Rule engine
+- Repository: https://github.com/tribrach-dev/specpack-http
+- Source inspected: https://github.com/tribrach-dev/specpack-http
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [SQL Equiv](https://ukituki.github.io/awesome-proofs/p/sql-equiv/)
+
+- Summary: Provides a typed SQL evaluator and tools to prove that queries yield identical results across databases.
+- Scope and limitations: Its typed model rejects some comparisons between numbers and text that SQLite accepts.
+- Type: Formal theory
+- Repository: https://github.com/evelynmitchell/sql_equiv
+- Source inspected: https://github.com/evelynmitchell/sql_equiv/blob/master/README.md
+- Lean version: v4.36.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Veil](https://ukituki.github.io/awesome-proofs/p/veil/)
+
+- Summary: Lets users specify state transition systems, such as distributed protocols, and check safety and liveness properties by model checking or interactive proof.
+- Scope and limitations: Veil is a framework embedded in Lean. Results depend on the model and invariants a user writes, and some checks rely on automated solvers alongside Lean proofs.
+- Type: Verified software
+- Repository: https://github.com/verse-lab/veil
+- Source inspected: https://github.com/verse-lab/veil/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-15
+
+### [xv6iris](https://ukituki.github.io/awesome-proofs/p/xv6iris/)
+
+- Summary: Reasons about compiled instructions in the xv6 operating system and its user programs.
+- Scope and limitations: The model includes registers, memory, disk devices and a power cut followed by a reboot.
+- Type: Verified software
+- Repository: https://github.com/mit-pdos/xv6iris
+- Source inspected: https://github.com/mit-pdos/xv6iris/blob/lean/README.md
+- Lean version: v4.32.2
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## AI
+
+Lean 4 projects on artificial intelligence and machine learning, including libraries of learning theory, bounds on neural network error and convergence.
+
+### [Formal Quantization](https://ukituki.github.io/awesome-proofs/p/formal-quantization/)
+
+- Summary: Bounds how far a neural network’s outputs can move after rounding its weights to lower precision.
+- Scope and limitations: The proofs model exact rational arithmetic, while the experiments use finite precision.
+- Type: Formal theory
+- Repository: https://github.com/jxia3/formal-quantization
+- Source inspected: https://github.com/jxia3/formal-quantization/blob/main/README.md
+- Lean version: v4.35.0
+- Reviewed: 2026-12-12
+
+### [FormalSLT](https://ukituki.github.io/awesome-proofs/p/formalslt/)
+
+- Summary: Studies how much confidence to place in measured model error after model selection or repeated evaluation.
+- Scope and limitations: Results cover PAC-Bayes bounds and confidence sequences, each with its own sampling assumptions.
+- Type: Formal theory
+- Repository: https://github.com/Robby955/FormalSLT
+- Source inspected: https://github.com/Robby955/FormalSLT/blob/main/README.md
+- Lean version: v4.32.2
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [JudgeFolio](https://ukituki.github.io/awesome-proofs/p/judgefolio/)
+
+- Summary: Uses portfolio theory to weight LLM judges whose errors may be correlated.
+- Scope and limitations: The Lean modules check the weighting theory. Performance on actual tasks is an empirical claim.
+- Type: Formal theory
+- Repository: https://github.com/Chao1208/judgefolio
+- Source inspected: https://github.com/Chao1208/judgefolio/blob/main/lean/README.md
+- Lean version: v4.37.0-rc2
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Lean Machine Learning](https://ukituki.github.io/awesome-proofs/p/lean-machine-learning/)
+
+- Summary: Collects reviewed definitions and foundational theorems for machine learning research.
+- Scope and limitations: The maintainers distinguish this curated core from the faster-growing AI-generated companion library, LMLExplore.
+- Type: Reference library
+- Repository: https://github.com/LeanMachineLearning/LML
+- Source inspected: https://github.com/LeanMachineLearning/LML/blob/main/README.md
+- Lean version: v4.37.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [ProvenChance](https://ukituki.github.io/awesome-proofs/p/provenchance/)
+
+- Summary: Connects executable samplers to distributions and numerical error bounds.
+- Scope and limitations: Includes Gumbel sampling and correction steps in speculative decoding.
+- Type: Verified software
+- Repository: https://github.com/facebookresearch/ProvenChance
+- Source inspected: https://github.com/facebookresearch/ProvenChance
+- Lean version: v4.36.0
+- Licence: CC BY-NC 4.0
+- Reviewed: 2026-12-12
+
+### [Steepest Descent](https://ukituki.github.io/awesome-proofs/p/steepest-descent/)
+
+- Summary: Derives convergence bounds for steepest descent and relates them to training hyperparameters.
+- Scope and limitations: The author investigates choices of norm and batch size and invites review of the formal assumptions.
+- Type: Formal theory
+- Repository: https://github.com/leloykun/steepest-descent-lean
+- Source inspected: https://github.com/leloykun/steepest-descent-lean/blob/main/README.md
+- Lean version: v4.28.0
+- Reviewed: 2026-12-12
+
+### [TorchLean](https://ukituki.github.io/awesome-proofs/p/torchlean/)
+
+- Summary: Uses a shared Lean definition to run, differentiate and reason about neural networks.
+- Scope and limitations: Examples cover gradient formulas, rounding errors and conditions under which a classifier’s prediction stays unchanged.
+- Type: Reference library
+- Repository: https://github.com/lean-dojo/TorchLean
+- Source inspected: https://github.com/lean-dojo/TorchLean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+
+## Statistics
+
+Lean 4 projects on statistics, including libraries of causal inference results, bounds on causal effects and questions about spatial observations.
+
+### [CausalOptim](https://ukituki.github.io/awesome-proofs/p/causaloptim/)
+
+- Summary: Formalises a method for bounding causal effects when observed data cannot determine a single answer.
+- Scope and limitations: Its theorem map follows the research paper behind the causaloptim R package and identifies the relevant Lean files.
+- Type: Formal theory
+- Repository: https://github.com/sachsmc/causaloptim-lean
+- Source inspected: https://github.com/sachsmc/causaloptim-lean/blob/main/README.md
+- Lean version: v4.31.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [CausalSmith](https://ukituki.github.io/awesome-proofs/p/causalsmith/)
+
+- Summary: Uses a Lean library of causal inference results to check additional theorems proposed by an AI research system.
+- Scope and limitations: The library covers how to estimate effects from observations, including the backdoor and frontdoor criteria.
+- Type: Reference library
+- Repository: https://github.com/Jiyuan-Tan/CausalSmith
+- Source inspected: https://github.com/Jiyuan-Tan/CausalSmith/blob/main/README.md
+- Lean version: v4.33.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Open Causal Science](https://ukituki.github.io/awesome-proofs/p/open-causal-science/)
+
+- Summary: Links causal inference papers to reusable proofs with explicit assumptions and source versions.
+- Scope and limitations: Its guides separate general results from checked examples and open questions about topics such as missing data and selection bias.
+- Type: Reference library
+- Repository: https://github.com/snu-causality-lab/open-causal-science
+- Source inspected: https://github.com/snu-causality-lab/open-causal-science/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Spatial Statistics in Lean](https://ukituki.github.io/awesome-proofs/p/spatial-statistics-in-lean/)
+
+- Summary: Studies what a finite set of observations can reveal about a quantity that varies across space.
+- Scope and limitations: The library formalises spatial correlation measures and the assumptions behind kriging, a method for predicting values at unobserved locations.
+- Type: Formal theory
+- Repository: https://github.com/yuiseki/LeanSpatialStatistics
+- Source inspected: https://github.com/yuiseki/LeanSpatialStatistics/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Mathematics
+
+Lean 4 formalizations of mathematics, including Mathlib, proofs of named theorems, collections of papers and conjectures, and textbooks and games for learning.
+
+### [Analysis I in Lean](https://ukituki.github.io/awesome-proofs/p/analysis-i-in-lean/)
+
+- Summary: Formalises Terence Tao’s Analysis I textbook in Lean, following the book’s arrangement of definitions and proofs.
+- Scope and limitations: Passages the book leaves as exercises are recorded as sorry, and a few definitions are adjusted toward Mathlib conventions, such as sequences indexed from zero.
+- Type: Teaching
+- Repository: https://github.com/teorth/analysis
+- Source inspected: https://github.com/teorth/analysis/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-13
+
+### [Equational Theories](https://ukituki.github.io/awesome-proofs/p/equational-theories/)
+
+- Summary: Maps which simple algebraic identities imply one another.
+- Scope and limitations: A counterexample can rule out an implication, while a deduction can establish it for every structure in scope.
+- Type: Formal theory
+- Repository: https://github.com/teorth/equational_theories
+- Source inspected: https://github.com/teorth/equational_theories/blob/main/README.md
+- Lean version: v4.29.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Fermat’s Last Theorem](https://ukituki.github.io/awesome-proofs/p/fermats-last-theorem/)
+
+- Summary: Develops the mathematical machinery for a formal proof of Fermat’s Last Theorem.
+- Scope and limitations: This multi-author project is ongoing, and the repository tracks the parts still needed.
+- Type: Formal theory
+- Repository: https://github.com/ImperialCollegeLondon/FLT
+- Source inspected: https://github.com/ImperialCollegeLondon/FLT/blob/main/README.md
+- Lean version: v4.36.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Formal Conjectures](https://ukituki.github.io/awesome-proofs/p/formal-conjectures/)
+
+- Summary: Translates mathematical conjectures into precise Lean statements for research and evaluation.
+- Scope and limitations: Many entries pose a question without supplying a proof, making statement accuracy especially important.
+- Type: Benchmark
+- Repository: https://github.com/google-deepmind/formal-conjectures
+- Source inspected: https://github.com/google-deepmind/formal-conjectures/blob/main/README.md
+- Lean version: v4.33.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Formal Papers](https://ukituki.github.io/awesome-proofs/p/formal-papers/)
+
+- Summary: Collects AI-generated Lean translations of mathematics and computer science papers.
+- Scope and limitations: The collection records dependencies and results assumed from the literature, which can differ between papers.
+- Type: Reference library
+- Repository: https://github.com/google-deepmind/formal-papers
+- Source inspected: https://github.com/google-deepmind/formal-papers/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Liquid Tensor Experiment](https://ukituki.github.io/awesome-proofs/p/liquid-tensor-experiment/)
+
+- Summary: Reconstructs a key result from Peter Scholze’s work on liquid vector spaces.
+- Scope and limitations: The original Lean 3 development remains a record of collaborative formalisation.
+- Type: Formal theory
+- Repository: https://github.com/leanprover-community/lean-liquid
+- Source inspected: https://github.com/leanprover-community/lean-liquid/blob/master/README.md
+- Reviewed: 2026-12-12
+
+### [Mathematics in Lean](https://ukituki.github.io/awesome-proofs/p/mathematics-in-lean/)
+
+- Summary: Pairs a mathematics textbook with interactive exercises in the Lean editor.
+- Scope and limitations: Readers work with Mathlib definitions as they learn to construct proofs.
+- Type: Teaching
+- Repository: https://github.com/leanprover-community/mathematics_in_lean
+- Source inspected: https://github.com/leanprover-community/mathematics_in_lean/blob/master/README.md
+- Lean version: v4.34.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Mathlib](https://ukituki.github.io/awesome-proofs/p/mathlib/)
+
+- Summary: Provides the shared mathematical definitions and theorems used by many Lean 4 projects.
+- Scope and limitations: Its scope ranges from basic data structures to advanced algebra and analysis.
+- Type: Reference library
+- Repository: https://github.com/leanprover-community/mathlib4
+- Source inspected: https://github.com/leanprover-community/mathlib4/blob/master/README.md
+- Lean version: v4.37.0-rc2
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Natural Number Game](https://ukituki.github.io/awesome-proofs/p/natural-number-game/)
+
+- Summary: Teaches Lean tactics through a browser game in which players prove facts about natural numbers.
+- Scope and limitations: The levels are exercises for learners, so unfinished proofs are part of the design rather than gaps in a result.
+- Type: Teaching
+- Repository: https://github.com/leanprover-community/NNG4
+- Source inspected: https://github.com/leanprover-community/NNG4/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-15
+
+### [Perfectoid Spaces](https://ukituki.github.io/awesome-proofs/p/perfectoid-spaces/)
+
+- Summary: Translates the definition of a perfectoid space into Lean’s type system.
+- Scope and limitations: The historical project focuses on the definitions and the underlying mathematical infrastructure.
+- Type: Formal theory
+- Repository: https://github.com/leanprover-community/lean-perfectoid-spaces
+- Source inspected: https://github.com/leanprover-community/lean-perfectoid-spaces/blob/master/README.md
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Polynomial Freiman–Ruzsa](https://ukituki.github.io/awesome-proofs/p/polynomial-freimanruzsa/)
+
+- Summary: Formalises a proof of Marton’s conjecture about the structure of sets with small sumsets.
+- Scope and limitations: The development uses inequalities about Shannon entropy to tackle a combinatorics problem.
+- Type: Formal theory
+- Repository: https://github.com/teorth/pfr
+- Source inspected: https://github.com/teorth/pfr/blob/master/README.md
+- Lean version: v4.37.0-rc1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Prime Number Theorem](https://ukituki.github.io/awesome-proofs/p/prime-number-theorem/)
+
+- Summary: Develops proofs about how frequently primes occur and the size of the approximation error.
+- Scope and limitations: The roadmap also includes related results for primes in arithmetic progressions.
+- Type: Formal theory
+- Repository: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd
+- Source inspected: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+
+## Society
+
+Lean 4 projects on society, including voting rules and social choice theory, manipulation of voting rules and checks on sports salary and roster rules.
+
+### [Banks Set Manipulation](https://ukituki.github.io/awesome-proofs/p/banks-set-manipulation/)
+
+- Summary: Gives an existence proof that a coalition with strict rankings can manipulate the Banks voting rule in the stated sense.
+- Scope and limitations: A single voter cannot do the same.
+- Type: Formal theory
+- Repository: https://github.com/0xAttrition/banks-group-manipulation
+- Source inspected: https://github.com/0xAttrition/banks-group-manipulation
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Cap Lab](https://ukituki.github.io/awesome-proofs/p/cap-lab/)
+
+- Summary: Checks NBA trades against salary matching, roster limits and draft pick rules.
+- Scope and limitations: Compares 300 trade decisions against a JavaScript engine and includes independently designed cases.
+- Type: Rule engine
+- Repository: https://github.com/lblommesteyn/cap-lab-lean
+- Source inspected: https://github.com/lblommesteyn/cap-lab-lean/blob/main/CapLab/Theorems.lean
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Maskin’s Implementation Theorem](https://ukituki.github.io/awesome-proofs/p/maskins-implementation-theorem/)
+
+- Summary: Asks when the equilibrium outcomes of a game match the outcomes a collective decision rule prescribes.
+- Scope and limitations: The construction for three or more agents uses a monotonicity condition and a restriction on individual veto power.
+- Type: Formal theory
+- Repository: https://github.com/Arthur742Ramos/maskin-nash-implementation-lean
+- Source inspected: https://github.com/Arthur742Ramos/maskin-nash-implementation-lean/blob/main/README.md
+- Lean version: v4.35.0-rc2
+- Licence: BSD-3-Clause
+- Reviewed: 2026-12-12
+
+### [Social Choice Theory in Lean](https://ukituki.github.io/awesome-proofs/p/social-choice-theory-in-lean/)
+
+- Summary: Formalises how individual preferences can be combined into collective choices.
+- Scope and limitations: The library presents a result from Amartya Sen on the existence of choice functions alongside Arrow’s impossibility theorem.
+- Type: Formal theory
+- Repository: https://github.com/asouther4/lean-social-choice
+- Source inspected: https://github.com/asouther4/lean-social-choice/blob/master/README.md
+- Reviewed: 2026-12-12
+
+### [SocialChoiceLean](https://ukituki.github.io/awesome-proofs/p/socialchoicelean/)
+
+- Summary: Examines which fairness and incentive requirements a voting rule can satisfy together.
+- Scope and limitations: With three voters and three candidates, a rule that always picks one winner cannot both respect a head-to-head majority winner and prevent strategic voting.
+- Type: Reference library
+- Repository: https://github.com/DominikPeters/SocialChoiceLean
+- Source inspected: https://github.com/DominikPeters/SocialChoiceLean/blob/master/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [Verified Social Choice](https://ukituki.github.io/awesome-proofs/p/verified-social-choice/)
+
+- Summary: Translates a question about incompatible voting requirements into a Boolean satisfiability problem.
+- Scope and limitations: The verification targets the translation used for one proposition in a voting theory paper, so readers can trace how the solver’s input was constructed.
+- Type: Formal theory
+- Repository: https://github.com/chasenorman/verified-encodings-social-choice
+- Source inspected: https://github.com/chasenorman/verified-encodings-social-choice/blob/main/README.md
+- Reviewed: 2026-12-12
+
+
+## Humanities
+
+Lean 4 projects on humanities, including models of Talmudic and marriage-contract rules, comparisons of linguistic theories and philosophical arguments.
+
+### [Lean Ketubah](https://ukituki.github.io/awesome-proofs/p/lean-ketubah/)
+
+- Summary: Models a Jewish marriage contract, including payment bounds, witnesses and dates.
+- Scope and limitations: Edge cases cover leap years and invalid witnesses. The optional module adds engagement conditions.
+- Type: Rule engine
+- Repository: https://github.com/matanyall/lean-ketubah
+- Source inspected: https://github.com/matanyall/lean-ketubah
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Linglib](https://ukituki.github.io/awesome-proofs/p/linglib/)
+
+- Summary: Puts competing linguistic theories on a shared set of definitions so researchers can compare their predictions.
+- Scope and limitations: Its topics range from sound patterns to word structure and meaning, with the authors inviting review of AI-assisted translations.
+- Type: Reference library
+- Repository: https://github.com/linglib-community/linglib
+- Source inspected: https://github.com/linglib-community/linglib/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12
+
+### [Nietzsche in Lean](https://ukituki.github.io/awesome-proofs/p/nietzsche-in-lean/)
+
+- Summary: Pairs models of Nietzsche’s philosophical arguments with bibliographic records for 26 selected works.
+- Scope and limitations: The project separates checks on chronology and titles from deductions about concepts such as eternal recurrence and perspectivism.
+- Type: Formal theory
+- Repository: https://github.com/jonbaldie/nietzsche
+- Source inspected: https://github.com/jonbaldie/nietzsche/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Verified Talmud](https://ukituki.github.io/awesome-proofs/p/verified-talmud/)
+
+- Summary: Models rival interpretations of the same Talmudic rules for property damage.
+- Scope and limitations: Three incidents in one day and three on separate days expose exactly where two rules for classifying an ox diverge. The prototype lacks scholarly review.
+- Type: Rule engine
+- Repository: https://github.com/firstpair/verifiedtalmud
+- Source inspected: https://github.com/firstpair/verifiedtalmud/blob/main/VerifiedTalmud/Muad.lean
+- Lean version: v4.35.0
+- Reviewed: 2026-12-12
+
+
+## Philosophy
+
+Lean 4 projects on philosophy, including models of philosophical arguments, a benchmark of interpretive tasks and teaching material on premises and conclusions.
+
+### [EthicsIR](https://ukituki.github.io/awesome-proofs/p/ethicsir/)
+
+- Summary: Assumes that prior involvement changes the burden of justifying intervention.
+- Scope and limitations: Constructs countermodels where the stated axiom does not force a ranking.
+- Type: Formal theory
+- Repository: https://github.com/1105623876/EthicsIR
+- Source inspected: https://github.com/1105623876/EthicsIR
+- Lean version: v4.19.0
+- Reviewed: 2026-12-12
+
+### [PhilLib](https://ukituki.github.io/awesome-proofs/p/phillib/)
+
+- Summary: Uses a small model inspired by Kant to ask whether a conceivable action can defeat its own purpose.
+- Scope and limitations: The experiment examines what extra assumptions connect the two tests and leaves a full reconstruction of Kant’s argument open.
+- Type: Formal theory
+- Repository: https://github.com/erikplato/phillib
+- Source inspected: https://github.com/erikplato/phillib/blob/main/README.md
+- Lean version: v4.36.0
+- Reviewed: 2026-12-12
+
+### [Philosophy in Lean](https://ukituki.github.io/awesome-proofs/p/philosophy-in-lean/)
+
+- Summary: Lets readers remove premises from philosophical arguments to see which conclusions still follow.
+- Scope and limitations: Examples include Fitch’s paradox of knowability and van Inwagen’s argument about free will.
+- Type: Teaching
+- Repository: https://github.com/PrototypeVersions/PhilosophyInLean
+- Source inspected: https://github.com/PrototypeVersions/PhilosophyInLean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Reviewed: 2026-12-12
+
+### [The First Principle](https://ukituki.github.io/awesome-proofs/p/the-first-principle/)
+
+- Summary: Formalises selected results about inference, probability and updating beliefs.
+- Scope and limitations: A companion notebook explores how two different mechanisms can predict identical observations.
+- Type: Formal theory
+- Repository: https://github.com/emad-ii/tfp
+- Source inspected: https://github.com/emad-ii/tfp
+- Reviewed: 2026-12-12
+
+### [YangmingLean](https://ukituki.github.io/awesome-proofs/p/yangminglean/)
+
+- Summary: Turns interpretations of Wang Yangming’s philosophy into 100 tasks about what follows from stated assumptions.
+- Scope and limitations: An explorer compares 4,096 combinations of assumptions for consistency, without deciding which reading of the texts is correct.
+- Type: Benchmark
+- Repository: https://github.com/xi-zhao/yangming-lean
+- Source inspected: https://github.com/xi-zhao/yangming-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-12

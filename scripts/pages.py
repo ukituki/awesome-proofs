@@ -7,6 +7,7 @@ import re
 from urllib.parse import quote
 
 from cards import INDEX, HOME, check_cards
+from datetime import date
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://ukituki.github.io/awesome-proofs/'
@@ -77,7 +78,7 @@ def build(rows, collections, check):
             out.parent.mkdir(parents=True,exist_ok=True)
             out.write_text(value,encoding='utf8')
 
-    def page(path, key, title, q, desc, content, schema=None, trail=(), short=None):
+    def page(path, key, title, q, desc, content, schema=None, trail=(), short=None, page_title=None):
         routes.append(path)
         root='../'*path.count('/') or './'
         url=SITE+path
@@ -91,10 +92,10 @@ def build(rows, collections, check):
         structured=json.dumps({'@context':'https://schema.org','@graph':meta},
                               ensure_ascii=False).replace('<',r'\u003c')
         tabs=''
-        for label,target in [('Explore',''),('Subjects','subjects/'),('Collections','collections/'),('About','about/')]:
-            active=target==path or (target=='subjects/' and path.startswith('subject/')) or (target=='collections/' and path.startswith(target))
+        for label,target in [('Explore',''),('All projects','projects/'),('Subjects','subjects/'),('Collections','collections/'),('About','about/')]:
+            active=target==path or (target=='subjects/' and path.startswith('subject/')) or (target in ('projects/','collections/') and path.startswith(target))
             attr=' class="on" aria-current="page"' if active else ''
-            tabs+=f'<a id="{label.lower()}" href="{root+target}"{attr}>{label}</a>'
+            tabs+=f'<a id="{label.lower().replace(' ','-')}" href="{root+target}"{attr}>{label}</a>'
         tabs+=anchor(GIT,'GitHub','github')
         actions=('<button id="saved"><i data-icon="bookmark"></i> Saved <span id="savedNum"></span></button>'
                  '<button class="solid" id="export"><i data-icon="download"></i> Export<span class="wide"> data</span></button>'
@@ -109,7 +110,7 @@ def build(rows, collections, check):
         emit(path+'index.html',f"""<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{h(title)} | Awesome Proofs</title>
+<title>{h(page_title or title)} | Awesome Proofs</title>
 <meta name="description" content="{h(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
@@ -123,6 +124,7 @@ def build(rows, collections, check):
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="{SITE+card}">
 <meta name="twitter:title" content="{h(q)}"><meta name="twitter:description" content="{h(short or desc)}">
+<link rel="alternate" type="application/atom+xml" title="Awesome Proofs: recently added or reviewed projects" href="{root}feed.xml">
 <link rel="icon" href="{root}logo.svg"><link rel="stylesheet" href="{root}style.css?v={stylesheet}">
 <script type="application/ld+json">{structured}</script>
 {extra}
@@ -133,8 +135,10 @@ def build(rows, collections, check):
 {content}
 <footer><div class="wrap"><strong>Awesome Proofs</strong>
 <a href="{GIT}/issues/new?template=suggest-project.yml">Suggest a project</a>
+<a href="{root}projects/">All Lean 4 projects</a>
+<a href="{root}subjects/">Browse Lean projects by subject</a>
 <a href="{root}about/">Methodology &amp; sources</a><a href="{GIT}/blob/main/CITATION.cff">Cite this directory</a>
-<a href="{root}llms.txt">llms.txt</a><a href="{root}sitemap.xml">Sitemap</a></div></footer>
+<a href="{root}llms.txt">llms.txt</a><a href="{root}llms-full.txt">llms-full.txt</a><a href="{root}feed.xml">Feed</a><a href="{root}sitemap.xml">Sitemap</a></div></footer>
 </body></html>
 """)
 
@@ -147,10 +151,11 @@ def build(rows, collections, check):
             f'<h3>{h(r["name"])}</h3><p>{h(r["summary"])}</p><strong>{h(r["question"])} →</strong></a>'
             for r in items)+'</div>'
 
-    description=f'Browse {len(rows)} public Lean projects across {len(subjects)} subjects. Explore formal models of law, science, finance and software with scope notes and sources.'
+    description=f'Browse {len(rows)} public Lean 4 projects and formalizations across {len(subjects)} subjects. Explore formal models of law, science, finance and software with scope notes and sources.'
     home=(ROOT/'scripts/home.html').read_text().replace('<!--featured-->',tiles(rows[:9],''))
-    home=home.replace('<!--topics-->', ' · '.join(anchor('subject/'+s['slug']+'/',s['title']) for s in subjects))
-    page('', 'home','Lean in the wild',HOME,description,home,{
+    home=home.replace('<!--topics-->', ' · '.join(anchor('subject/'+s['slug']+'/',s['title']+' in Lean 4') for s in subjects))
+    home=home.replace('<!--all-->', anchor('projects/',f'See all {len(rows)} Lean 4 projects, grouped by subject →','link'))
+    page('', 'home','Lean 4 projects in the wild',HOME,description,home,page_title='Lean 4 projects and formalizations',schema={
         '@type':'Dataset','name':'Awesome Proofs','description':description,'license':CC0,
         'creator':{'@type':'Organization','name':'Awesome Proofs contributors','url':GIT+'/graphs/contributors'},
         'url':SITE,'sameAs':GIT,'citation':GIT+'/blob/main/CITATION.cff',
@@ -159,13 +164,34 @@ def build(rows, collections, check):
           'Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.',
           '', '## Directory','',f'- [Project data in JSON]({SITE}projects.json)',f'- [Review method]({SITE}about/)',
           f'- [GitHub repository]({GIT})',f'- [Citation]({GIT}/blob/main/CITATION.cff)']
+    subject_titles={
+        'Law':'Lean 4 formalizations of law','Tax & trade':'Lean 4 projects on tax and trade',
+        'Physics':'Lean 4 formalizations of physics','Chemistry':'Lean 4 formalizations of chemistry',
+        'Life sciences':'Lean 4 projects on the life sciences','Earth science':'Lean 4 projects on earth science',
+        'Economics':'Lean 4 formalizations of economics','Finance':'Lean 4 formalizations of finance',
+        'Algorithms':'Lean 4 formalizations of algorithms','Hardware':'Lean 4 projects on hardware',
+        'Software':'Lean 4 projects on software verification','AI':'Lean 4 projects on AI and machine learning',
+        'Statistics':'Lean 4 projects on statistics','Mathematics':'Lean 4 formalizations of mathematics',
+        'Society':'Lean 4 projects on society and social choice','Humanities':'Lean 4 projects on the humanities',
+        'Philosophy':'Lean 4 formalizations of philosophy'}
+    if set(subject_titles) != set(topics):
+        raise ValueError('Check subject titles')
+
+    def clip(text, limit=160):
+        """Shorten to at most limit characters, cutting at a word boundary."""
+        text=' '.join(text.split())
+        if len(text) <= limit:
+            return text
+        cut=text[:limit-1].rsplit(' ',1)[0].rstrip(' ,;:.–—-(')
+        return cut+'…'
+
     for group, directory, prefix, key, line in [
             (collections,'collections','collections','c','Follow a question across several fields with these short reading lists.'),
-            (subjects,'subjects','subject','s','Browse Lean projects by their primary subject, from tax law to statistical inference.')]:
+            (subjects,'subjects','subject','s','Browse Lean 4 projects by their primary subject, from tax law to statistical inference.')]:
         title=directory.title()
         llms.extend(['','## '+title,''])
         links=[]
-        content=f'<h1>{title}</h1><p class="lead">{line}</p><!--share--><div class="tiles">'
+        content=f'<h1>{title if key=="c" else "Lean 4 projects by subject"}</h1><p class="lead">{line}</p><!--share--><div class="tiles">'
         for s in group:
             name=s['title']
             route=prefix+'/'+s['slug']+'/'
@@ -176,13 +202,75 @@ def build(rows, collections, check):
             llms.append(f'- [{name}]({SITE+route}) — {s["question"]}')
             content+=f"""<a class="tile" href="../{route}"><small>{len(members)} projects</small>
 <h3>{h(name)}</h3><p>{h(s['question'])}</p></a>"""
-            body=f"""<h1>{h(name)}</h1><h2 class="question">{h(s['question'])}</h2><p class="lead">{h(intro)}</p>
-<!--share--><h2>{len(members)} projects</h2>{tiles(members,'../../')}"""
-            page(route,key+'-'+s['slug'],name+' in Lean' if key=='s' else name,s['question'],
-                 f'{len(members)} Lean projects. '+intro,body,
-                 itemlist(name,[(r['name'],project_path(r)) for r in members]),[(title,directory+'/')],s.get('description') or members[0]['summary'])
-        page(directory+'/',directory,title,INDEX[directory][1],line,content+'</div>',itemlist(title,links))
+            if key=='s':
+                about=s['about']
+                body=f"""<h1>{h(subject_titles[name])}</h1><h2 class="question">{h(s['question'])}</h2><p class="lead">{h(about)}</p>
+<p>{h(intro)}</p>
+<!--share--><h2>{len(members)} Lean 4 projects in {h(name)}</h2>{tiles(members,'../../')}
+<p>{anchor('../../projects/#subject-'+s['slug'],'See every subject in the full list of Lean 4 projects →','link')}</p>"""
+                page(route,key+'-'+s['slug'],subject_titles[name],s['question'],about,body,
+                     itemlist(name,[(r['name'],project_path(r)) for r in members]),[(title,directory+'/')],s.get('description') or members[0]['summary'])
+            else:
+                used=[]
+                for m in members:
+                    if m['domain'] not in used:
+                        used.append(m['domain'])
+                subject_links=' · '.join(anchor('../../subject/'+topics[d]['slug']+'/',topics[d]['title']+' in Lean 4') for d in used)
+                body=f"""<h1>{h(name)}</h1><h2 class="question">{h(s['question'])}</h2><p class="lead">{h(intro)}</p>
+<!--share--><h2>{len(members)} projects</h2>{tiles(members,'../../')}
+<div class="further"><h2>Subjects in this collection</h2><p>{subject_links}</p></div>"""
+                page(route,key+'-'+s['slug'],name,s['question'],
+                     f'{len(members)} Lean projects. '+intro,body,
+                     itemlist(name,[(r['name'],project_path(r)) for r in members]),[(title,directory+'/')],s.get('description') or members[0]['summary'])
+        page(directory+'/',directory,title if key=='c' else 'Lean 4 projects by subject',INDEX[directory][1],line,content+'</div>',itemlist(title,links))
 
+    # Static list of every project, grouped by subject, so crawlers and readers can reach all entries without JavaScript.
+    listing=''
+    jumps=[]
+    for s in subjects:
+        members=sorted([r for r in rows if r['domain']==s['title']],key=lambda r:r['name'].lower())
+        jumps.append(anchor('#subject-'+s['slug'],f'{s["title"]} ({len(members)})'))
+        items=''.join(f'<li>{anchor("../"+project_path(r),r["name"])} — {h(r["summary"])}</li>' for r in members)
+        listing+=(f'<h2 id="subject-{s["slug"]}">{anchor("../subject/"+s["slug"]+"/",subject_titles[s["title"]])} '
+                  f'<small>({len(members)})</small></h2><p>{h(s["about"])}</p><ul class="listing">{items}</ul>')
+    projects_body=(f'<h1>All {len(rows)} Lean 4 projects, grouped by subject</h1>'
+                   f'<p class="lead">Every project listed in Awesome Proofs, grouped by its primary subject. '
+                   f'Each name links to a page with a summary, scope notes and the source repository.</p>'
+                   f'<p class="jumps">{" · ".join(jumps)}</p><!--share-->{listing}')
+    page('projects/','projects','All Lean 4 projects by subject',INDEX['projects'][1],
+         f'A list of all {len(rows)} Lean 4 projects and formalizations in Awesome Proofs, grouped by subject, with a one-line summary of each.',
+         projects_body,itemlist('All Lean 4 projects',[(r['name'],project_path(r)) for r in rows]))
+
+    # Related projects: the five closest matches by affinity, then reverse links so that
+    # suggestions are more often mutual. Each list keeps between 4 and 6 entries where possible.
+    def affinity_for(r, other):
+        relevant=[c for c in collections if r['name'] in c['projects']]
+        return (6*(other['domain']==r['domain']) + 4*len(set(other['tags']) & set(r['tags'])) +
+                3*sum(other['name'] in c['projects'] for c in relevant) +
+                2*(other['kind']==r['kind']) + (other['group']==r['group']))
+
+    by_repo={r['repo']:r for r in rows}
+    picks={}
+    for r in rows:
+        ranked=sorted([o for o in rows if o is not r],key=lambda o:(-affinity_for(r,o),o['name'].lower()))
+        picks[r['repo']]=[o['repo'] for o in ranked[:5]]
+    for r in rows:
+        for target in list(picks[r['repo']]):
+            back=picks[target]
+            if r['repo'] in back or len(back) >= 6:
+                continue
+            back.append(r['repo'])
+    # Projects that nothing else points to get a reverse link from their closest relative with room.
+    pointed={x for lst in picks.values() for x in lst}
+    for r in rows:
+        if r['repo'] in pointed:
+            continue
+        ranked=sorted([o for o in rows if o is not r],key=lambda o:(-affinity_for(r,o),o['name'].lower()))
+        for o in ranked:
+            if len(picks[o['repo']]) < 6:
+                picks[o['repo']].append(r['repo'])
+                break
+    related_map={repo:[by_repo[x] for x in lst] for repo,lst in picks.items()}
 
     for r in rows:
         topic=topics[r['domain']]
@@ -190,11 +278,7 @@ def build(rows, collections, check):
         name=r['name']
         sg='subject/'+topic['slug']+'/'
         relevant=[c for c in collections if name in c['projects']]
-        def affinity(other):
-            return (6*(other['domain']==r['domain']) + 4*len(set(other['tags']) & set(r['tags'])) +
-                    3*sum(other['name'] in c['projects'] for c in relevant) +
-                    2*(other['kind']==r['kind']) + (other['group']==r['group']))
-        related=sorted([p for p in rows if p!=r],key=affinity,reverse=True)[:3]
+        related=related_map[r['repo']]
         facts=[('GitHub',anchor('https://github.com/'+r['repo'],r['repo'])),('Reviewed',r['reviewed'])]
         for field,label in [('toolchain','Lean version'),('license','Project licence')]:
             facts.append((label,anchor(r[field+'_url'],r[field].removeprefix('leanprover/lean4:')) if r[field] else 'Unclassified'))
@@ -216,10 +300,11 @@ def build(rows, collections, check):
 <details><summary>Get the README badge</summary><img src="../../listed.svg" alt="Listed in Awesome Proofs" width="188" height="24">
 <textarea readonly aria-label="Badge Markdown">{h(badge)}</textarea><button class="border" data-copy="{h(badge)}" hidden>Copy Markdown</button></details>
 </aside></div>
-<div class="further"><h2>Keep reading</h2>{reading}{anchor('../../'+sg,'All projects in '+topic['title']+' →','listlink')}</div>
+<div class="further"><h2>Related reading</h2>{reading}{anchor('../../'+sg,'All Lean 4 projects in '+topic['title']+' →','listlink')}{anchor('../../projects/#subject-'+topic['slug'],'Full list of Lean 4 projects by subject →','listlink')}</div>
+<h2>Related Lean 4 projects</h2>
 {tiles(related,'../../')}
 <p class="fine">This entry draws on project documentation and selected sources. We have not independently rebuilt the proofs. <a class="link" href="../../about/">How we review projects</a></p>"""
-        page(path,'p-'+r['slug'],name+' · Lean for '+r['domain'],r['question'],r['summary']+' '+r['scope'],body,
+        page(path,'p-'+r['slug'],name+' · Lean for '+r['domain'],r['question'],clip(r['summary']+' '+r['scope']),body,
              {'@type':'SoftwareSourceCode','name':name,'description':r['summary'],'programmingLanguage':'Lean',
               'url':SITE+path,'codeRepository':'https://github.com/'+r['repo'],
               **({'sameAs':[l['url'] for l in r['links'] if l['kind'] in ('site','docs')]} if any(l['kind'] in ('site','docs') for l in r.get('links') or []) else {}),
@@ -237,6 +322,48 @@ def build(rows, collections, check):
             for l in r.get('links') or []:
                 llms.append(f'- [{r["name"]}]({SITE+project_path(r)}): [{l["label"]}]({l["url"]})')
     emit('llms.txt','\n'.join(llms)+'\n')
+    full=['# Awesome Proofs: full directory','', '> '+description,'',
+          'Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.',
+          '',f'Source data: {SITE}projects.json','',f'Short index: {SITE}llms.txt','',
+          f'All projects grouped by subject: {SITE}projects/']
+    for s in subjects:
+        members=sorted([r for r in rows if r['domain']==s['title']],key=lambda r:r['name'].lower())
+        full.extend(['',f'## {s["title"]}','',s['about'],''])
+        for r in members:
+            full.append(f'### [{r["name"]}]({SITE+project_path(r)})')
+            full.append('')
+            full.append(f'- Summary: {r["summary"]}')
+            full.append(f'- Scope and limitations: {r["scope"]}')
+            full.append(f'- Type: {r["kind"]}')
+            full.append(f'- Repository: https://github.com/{r["repo"]}')
+            full.append(f'- Source inspected: {r["source"]}')
+            if r.get('toolchain'):
+                full.append(f'- Lean version: {r["toolchain"].removeprefix("leanprover/lean4:")}')
+            if r.get('license'):
+                full.append(f'- Licence: {r["license"]}')
+            for l in r.get('links') or []:
+                full.append(f'- {l["label"]}: {l["url"]}')
+            full.append(f'- Reviewed: {r["reviewed"]}')
+            full.append('')
+    emit('llms-full.txt','\n'.join(full).rstrip()+'\n')
+    # Atom feed. Dates come only from reviewed dates, so rebuilds are deterministic.
+    def stamp(day):
+        date.fromisoformat(day)
+        return day+'T00:00:00Z'
+    recent=sorted(rows,key=lambda r:r['name'].lower())
+    recent=sorted(recent,key=lambda r:r['reviewed'],reverse=True)[:30]
+    entries=''
+    for r in recent:
+        url=SITE+project_path(r)
+        entries+=(f'  <entry>\n    <title>{h(r["name"])}</title>\n    <link href="{h(url)}"/>\n'
+                  f'    <id>{h(url)}</id>\n    <updated>{stamp(r["reviewed"])}</updated>\n'
+                  f'    <category term="{h(r["domain"])}"/>\n'
+                  f'    <summary>{h(r["summary"])}</summary>\n  </entry>\n')
+    emit('feed.xml','<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
+         '  <title>Awesome Proofs: recently added or reviewed Lean 4 projects</title>\n'
+         f'  <link href="{SITE}feed.xml" rel="self"/>\n  <link href="{SITE}"/>\n'
+         f'  <id>{SITE}feed.xml</id>\n  <updated>{stamp(max(r["reviewed"] for r in rows))}</updated>\n'
+         '  <author><name>Awesome Proofs contributors</name></author>\n'+entries+'</feed>\n')
     # lastmod comes from the projects' reviewed dates, never the build time, so rebuilds do not churn.
     newest=max(r['reviewed'] for r in rows)
     lastmod={}

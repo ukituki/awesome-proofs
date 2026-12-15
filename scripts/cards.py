@@ -9,6 +9,7 @@ HOME = "What can you prove with Lean?"
 INDEX = {"home": ("Field guide", HOME, "Lean projects across disciplines"),
          "subjects": ("Subject index", "Where are people using Lean?", "Browse by subject"),
          "collections": ("Reading lists", "Which Lean projects should you read together?", "Browse collections"),
+         "projects": ("All projects", "Which Lean 4 projects are listed here?", "All projects by subject"),
          "about": ("About the directory", "What does a checked proof tell us?", "How we review projects"),
          "repository": ("Open catalogue", HOME, "Explore the directory on GitHub")}
 
