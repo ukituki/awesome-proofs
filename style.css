@@ -73,3 +73,5 @@ nav{gap:clamp(16px,3vw,48px)}.tabs{gap:clamp(14px,2vw,28px)}
 
 @media(max-width:940px){.tabs{display:flex}}
 @media(max-width:640px){.actions button{font-size:.82rem}}
+.elsewhere{margin:8px 0 18px;padding-left:18px}
+.elsewhere li{margin:4px 0}

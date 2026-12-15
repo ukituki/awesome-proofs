@@ -2824,7 +2824,7 @@
     "domain": "Law",
     "kind": "Data audit",
     "summary": "Parses English and French federal acts and regulations, keeping repealed sections visible.",
-    "scope": "Checks whether references resolve within the encoded structure. Translation equivalence is a separate question.",
+    "scope": "Checks whether references resolve within the encoded structure. Translation equivalence is a separate question. A rules layer that writes provisions as logic is partial: the site reports it for 55 of 76 blocks whose rules have been written, and readers still have to check that the encoded rules reflect the law.",
     "source": "https://github.com/richardsondx/lean-canadian-law",
     "tags": [
       "Canada",
@@ -2834,10 +2834,27 @@
     "license_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/LICENSE",
     "toolchain": "leanprover/lean4:v4.23.0",
     "toolchain_url": "https://github.com/richardsondx/lean-canadian-law/blob/main/lean-toolchain",
-    "reviewed": "2026-12-12",
+    "reviewed": "2026-12-15",
     "slug": "canadian-law-in-lean",
     "question": "Can both language versions of Canadian law resolve a citation?",
-    "prompt": "Look up the same reference in both language versions. Does successful resolution tell you whether the surrounding obligations have the same meaning?"
+    "prompt": "Look up the same reference in both language versions. Does successful resolution tell you whether the surrounding obligations have the same meaning?",
+    "links": [
+      {
+        "label": "Project website",
+        "url": "https://law.nshipyard.com/",
+        "kind": "site"
+      },
+      {
+        "label": "Law audit",
+        "url": "https://law.nshipyard.com/audit/",
+        "kind": "site"
+      },
+      {
+        "label": "Launch announcement by the author",
+        "url": "https://x.com/RichardsonDx/status/2132527524920123859",
+        "kind": "post"
+      }
+    ]
   },
   {
     "repo": "richardsondx/lean-geophysics-climate",

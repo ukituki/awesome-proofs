@@ -20,6 +20,7 @@ GROUPS = {
 }
 KINDS = {"Formal theory", "Data audit", "Rule engine", "Verified software",
          "Reference library", "Teaching", "Benchmark"}
+LINK_KINDS = {"site", "post", "paper", "video", "docs"}
 REQUIRED = "repo name group domain kind summary scope source reviewed question slug prompt".split()
 
 
@@ -49,6 +50,19 @@ def validate(rows, collections):
         for key in ("license", "toolchain"):
             require(key in row and key + "_url" in row and
                     bool(row[key]) == bool(row[key + "_url"]), f"Incomplete {key} in {repo}")
+        links = row.get("links", [])
+        require(isinstance(links, list), f"links must be a list in {repo}")
+        seen_links = set()
+        for link in links:
+            require(isinstance(link, dict) and set(link) == {"label", "url", "kind"},
+                    f"Each link needs exactly label, url and kind in {repo}")
+            require(isinstance(link["label"], str) and link["label"].strip()
+                    and '\n' not in link["label"], f"Invalid link label in {repo}")
+            require(link["kind"] in LINK_KINDS, f"Unknown link kind {link['kind']} in {repo}")
+            url = urlsplit(link["url"] if isinstance(link["url"], str) else "")
+            require(url.scheme == "https" and url.netloc, f"Link must be an https URL in {repo}")
+            require(link["url"] not in seen_links, f"Duplicate link {link['url']} in {repo}")
+            seen_links.add(link["url"])
         for key in ("source", "license_url", "toolchain_url"):
             if row[key] is None:
                 continue
