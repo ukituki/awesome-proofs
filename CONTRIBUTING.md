@@ -47,6 +47,7 @@ The check validates unique repositories and names, subject assignments, source l
 | license, license_url | Licence label and primary file URL. Use null for both when unknown |
 | toolchain, toolchain_url | Pinned Lean toolchain and configuration URL. Use null for both when unknown |
 | reviewed | Date the documentation was checked in YYYY-MM-DD format |
+| links | Optional. A list of objects with label, url and kind, shown in an "Elsewhere" section on the project page. url must be https, kind is one of site, post, paper, video or docs, and URLs must not repeat. Use it only when a link adds value, such as an official project site, an announcement by the author, or a paper. Links never replace inspectable Lean source: repo and source still point to the repository |
 
 ## Preview and deployment
 

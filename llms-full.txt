@@ -81,13 +81,16 @@ Lean 4 projects that formalize laws, constitutions and regulations from many cou
 ### [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/)
 
 - Summary: Parses English and French federal acts and regulations, keeping repealed sections visible.
-- Scope and limitations: Checks whether references resolve within the encoded structure. Translation equivalence is a separate question.
+- Scope and limitations: Checks whether references resolve within the encoded structure. Translation equivalence is a separate question. A rules layer that writes provisions as logic is partial: the site reports it for 55 of 76 blocks whose rules have been written, and readers still have to check that the encoded rules reflect the law.
 - Type: Data audit
 - Repository: https://github.com/richardsondx/lean-canadian-law
 - Source inspected: https://github.com/richardsondx/lean-canadian-law
 - Lean version: v4.23.0
 - Licence: MIT
-- Reviewed: 2026-12-12
+- Project website: https://law.nshipyard.com/
+- Law audit: https://law.nshipyard.com/audit/
+- Launch announcement by the author: https://x.com/RichardsonDx/status/2132527524920123859
+- Reviewed: 2026-12-15
 
 ### [chiLEAN](https://ukituki.github.io/awesome-proofs/p/chilean/)
 

@@ -41,3 +41,9 @@ Coverage varies. Entries summarise project documentation and selected sources. W
 - [Society](https://ukituki.github.io/awesome-proofs/subject/society/) — What happens when people act strategically under a rule?
 - [Humanities](https://ukituki.github.io/awesome-proofs/subject/humanities/) — Can two readings of a text be compared formally?
 - [Philosophy](https://ukituki.github.io/awesome-proofs/subject/philosophy/) — What follows if we remove a premise?
+
+## Elsewhere
+
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Project website](https://law.nshipyard.com/)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Law audit](https://law.nshipyard.com/audit/)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Launch announcement by the author](https://x.com/RichardsonDx/status/2132527524920123859)

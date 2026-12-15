@@ -23,6 +23,14 @@
     <summary>Checks Rust programs against specifications, with verification obligations stated in Lean 4 and checked by its kernel.</summary>
   </entry>
   <entry>
+    <title>Canadian Law in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/</id>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <category term="Law"/>
+    <summary>Parses English and French federal acts and regulations, keeping repealed sections visible.</summary>
+  </entry>
+  <entry>
     <title>Natural Number Game</title>
     <link href="https://ukituki.github.io/awesome-proofs/p/natural-number-game/"/>
     <id>https://ukituki.github.io/awesome-proofs/p/natural-number-game/</id>
@@ -165,14 +173,6 @@
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="Tax &amp; trade"/>
     <summary>Combines US federal and California tax calculations for the same household.</summary>
-  </entry>
-  <entry>
-    <title>Canadian Law in Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Parses English and French federal acts and regulations, keeping repealed sections visible.</summary>
   </entry>
   <entry>
     <title>Cap Lab</title>
