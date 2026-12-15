@@ -10,6 +10,12 @@ Coverage varies. Entries summarise project documentation and selected sources. W
 - [Review method](https://ukituki.github.io/awesome-proofs/about/)
 - [GitHub repository](https://github.com/ukituki/awesome-proofs)
 - [Citation](https://github.com/ukituki/awesome-proofs/blob/main/CITATION.cff)
+- [Notes](https://ukituki.github.io/awesome-proofs/notes/)
+- [Feed](https://ukituki.github.io/awesome-proofs/feed.xml)
+
+## Notes
+
+- [What is in Awesome Proofs at launch](https://ukituki.github.io/awesome-proofs/notes/launch/) (2026-12-15) — An overview of the directory at launch, with seven projects to start with.
 
 ## Collections
 

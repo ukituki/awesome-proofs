@@ -43,6 +43,64 @@ def share(q, url, image):
 <a class="link" href="{image}" download>Save card ↓</a></div>"""
 
 
+def read_notes():
+    """Notes are Markdown files in notes/ with front matter: title, slug, date, question, description, summary."""
+    notes=[]
+    folder=ROOT/'notes'
+    for file in sorted(folder.glob('*.md')) if folder.is_dir() else []:
+        text=file.read_text(encoding='utf8')
+        if not text.startswith('---\n') or '\n---\n' not in text[4:]:
+            raise ValueError(f'{file.name}: missing front matter')
+        head, body=text[4:].split('\n---\n',1)
+        meta={}
+        for line in head.splitlines():
+            key,_,value=line.partition(':')
+            meta[key.strip()]=value.strip()
+        for key in ('title','slug','date','question','description','summary'):
+            if not meta.get(key):
+                raise ValueError(f'{file.name}: missing {key}')
+        date.fromisoformat(meta['date'])
+        if not re.fullmatch('[a-z0-9]+(-[a-z0-9]+)*',meta['slug']) or not meta['question'].endswith('?'):
+            raise ValueError(f'{file.name}: bad slug or question')
+        if len(meta['description'])>160:
+            raise ValueError(f'{file.name}: description over 160 characters')
+        meta['body']=body.strip()
+        meta['file']=file.name
+        notes.append(meta)
+    if len({n['slug'] for n in notes}) != len(notes):
+        raise ValueError('Duplicate note slug')
+    return sorted(notes,key=lambda n:(n['date'],n['slug']),reverse=True)
+
+
+def inline_md(text, root):
+    out=[]
+    pos=0
+    for m in re.finditer(r'\[([^\]]+)\]\(([^)\s]+)\)',text):
+        out.append(h(text[pos:m.start()]))
+        url=m.group(2)
+        if not re.match(r'(https://|/|#)',url):
+            url=root+url
+        if not (url.startswith('https://') or url.startswith(root) or url.startswith('#')):
+            raise ValueError(f'Unsupported link {url}')
+        out.append(f'<a class="link" href="{h(url)}">{h(m.group(1))}</a>')
+        pos=m.end()
+    out.append(h(text[pos:]))
+    return ''.join(out)
+
+
+def render_md(body, root):
+    html=[]
+    for block in re.split(r'\n\s*\n',body.strip()):
+        lines=block.splitlines()
+        if block.startswith('## '):
+            html.append(f'<h2>{inline_md(block[3:].strip(),root)}</h2>')
+        elif all(l.startswith('- ') for l in lines):
+            html.append('<ul class="listing">'+''.join(f'<li>{inline_md(l[2:].strip(),root)}</li>' for l in lines)+'</ul>')
+        else:
+            html.append(f'<p>{inline_md(" ".join(l.strip() for l in lines),root)}</p>')
+    return '\n'.join(html)
+
+
 def build(rows, collections, check):
     subjects=json.loads((ROOT/'subjects.json').read_text())
     topics={s['title']:s for s in subjects}
@@ -92,8 +150,8 @@ def build(rows, collections, check):
         structured=json.dumps({'@context':'https://schema.org','@graph':meta},
                               ensure_ascii=False).replace('<',r'\u003c')
         tabs=''
-        for label,target in [('Explore',''),('All projects','projects/'),('Subjects','subjects/'),('Collections','collections/'),('About','about/')]:
-            active=target==path or (target=='subjects/' and path.startswith('subject/')) or (target in ('projects/','collections/') and path.startswith(target))
+        for label,target in [('Explore',''),('All projects','projects/'),('Subjects','subjects/'),('Collections','collections/'),('Notes','notes/'),('About','about/')]:
+            active=target==path or (target=='subjects/' and path.startswith('subject/')) or (target in ('projects/','collections/','notes/') and path.startswith(target))
             attr=' class="on" aria-current="page"' if active else ''
             tabs+=f'<a id="{label.lower().replace(' ','-')}" href="{root+target}"{attr}>{label}</a>'
         tabs+=anchor(GIT,'GitHub','github')
@@ -101,6 +159,7 @@ def build(rows, collections, check):
                  '<button class="solid" id="export"><i data-icon="download"></i> Export<span class="wide"> data</span></button>'
                  if not path else anchor(root+'?saved=1','Saved')+anchor(root+'projects.json','JSON ↓','btn'))
         extra='' if path else f'<meta name="google-site-verification" content="{VERIFY}" />\n<script defer src="app.js?v={explorer}"></script>'
+        og_type='article' if path.startswith('notes/') and path!='notes/' else 'website'
         sharebar=share(q,url,root+card)
         if path:
             crumbs=' &nbsp; / &nbsp; '.join(anchor(root+link,name) for name,link in [('Explore',''),*trail])
@@ -114,7 +173,7 @@ def build(rows, collections, check):
 <meta name="description" content="{h(desc)}">
 <link rel="canonical" href="{url}">
 <meta property="og:url" content="{url}">
-<meta property="og:type" content="website">
+<meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Awesome Proofs">
 <meta property="og:title" content="{h(q)}">
 <meta property="og:description" content="{h(short or desc)}">
@@ -137,6 +196,7 @@ def build(rows, collections, check):
 <a href="{GIT}/issues/new?template=suggest-project.yml">Suggest a project</a>
 <a href="{root}projects/">All Lean 4 projects</a>
 <a href="{root}subjects/">Browse Lean projects by subject</a>
+<a href="{root}notes/">Notes</a>
 <a href="{root}about/">Methodology &amp; sources</a><a href="{GIT}/blob/main/CITATION.cff">Cite this directory</a>
 <a href="{root}llms.txt">llms.txt</a><a href="{root}llms-full.txt">llms-full.txt</a><a href="{root}feed.xml">Feed</a><a href="{root}sitemap.xml">Sitemap</a></div></footer>
 </body></html>
@@ -155,6 +215,12 @@ def build(rows, collections, check):
     home=(ROOT/'scripts/home.html').read_text().replace('<!--featured-->',tiles(rows[:9],''))
     home=home.replace('<!--topics-->', ' · '.join(anchor('subject/'+s['slug']+'/',s['title']+' in Lean 4') for s in subjects))
     home=home.replace('<!--all-->', anchor('projects/',f'See all {len(rows)} Lean 4 projects, grouped by subject →','link'))
+    notes=read_notes()
+    if notes:
+        latest=notes[0]
+        home=home.replace('<!--latest-->', '<p class="latest">Latest note: '+anchor('notes/'+latest['slug']+'/',latest['title'],'link')+'</p>')
+    else:
+        home=home.replace('<!--latest-->','')
     page('', 'home','Lean 4 projects in the wild',HOME,description,home,page_title='Lean 4 projects and formalizations',schema={
         '@type':'Dataset','name':'Awesome Proofs','description':description,'license':CC0,
         'creator':{'@type':'Organization','name':'Awesome Proofs contributors','url':GIT+'/graphs/contributors'},
@@ -163,7 +229,11 @@ def build(rows, collections, check):
     llms=['# Awesome Proofs','', '> '+description,'',
           'Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.',
           '', '## Directory','',f'- [Project data in JSON]({SITE}projects.json)',f'- [Review method]({SITE}about/)',
-          f'- [GitHub repository]({GIT})',f'- [Citation]({GIT}/blob/main/CITATION.cff)']
+          f'- [GitHub repository]({GIT})',f'- [Citation]({GIT}/blob/main/CITATION.cff)',
+          f'- [Notes]({SITE}notes/)',f'- [Feed]({SITE}feed.xml)']
+    if notes:
+        llms.extend(['','## Notes',''])
+        llms.extend(f'- [{n["title"]}]({SITE+('notes/'+n['slug']+'/')}) ({n["date"]}) — {n["summary"]}' for n in notes)
     subject_titles={
         'Law':'Lean 4 formalizations of law','Tax & trade':'Lean 4 projects on tax and trade',
         'Physics':'Lean 4 formalizations of physics','Chemistry':'Lean 4 formalizations of chemistry',
@@ -312,6 +382,42 @@ def build(rows, collections, check):
               **({'license':r['license_url']} if r['license_url'] else {})},
              [('Subjects','subjects/'),(topic['title'],sg)],r['summary'])
 
+    def note_path(n):
+        return 'notes/'+n['slug']+'/'
+
+    def note_date(n):
+        d=date.fromisoformat(n['date'])
+        return f'{d.day} {d.strftime("%B %Y")}'
+
+    for i,n in enumerate(notes):
+        path=note_path(n)
+        newer=notes[i-1] if i>0 else None
+        older=notes[i+1] if i+1<len(notes) else None
+        nav=''.join(x for x in [
+            anchor('../../'+note_path(newer),'← Newer note: '+newer['title'],'listlink') if newer else '',
+            anchor('../../notes/','All notes','listlink'),
+            anchor('../../'+note_path(older),'Older note: '+older['title']+' →','listlink') if older else ''])
+        body=(f'<div class="eyebrow">Note &nbsp; / &nbsp; <time datetime="{n["date"]}">{note_date(n)}</time></div>'
+              f'<h1>{h(n["title"])}</h1>'
+              + render_md(n['body'],'../../') +
+              '<!--share-->'
+              f'<div class="further">{nav}</div>')
+        page(path,'n-'+n['slug'],n['title'],n['question'],n['description'],body,
+             {'@type':'BlogPosting','headline':n['title'],'description':n['description'],
+              'datePublished':n['date'],'dateModified':n['date'],
+              'author':{'@type':'Organization','name':'Awesome Proofs contributors','url':GIT+'/graphs/contributors'},
+              'publisher':{'@type':'Organization','name':'Awesome Proofs','url':SITE},
+              'mainEntityOfPage':SITE+path,'url':SITE+path,'image':SITE+'cards/n-'+n['slug']+'.png'},
+             [('Notes','notes/')],n['summary'])
+    index_items=''.join(
+        f'<li><time datetime="{n["date"]}">{note_date(n)}</time> · {anchor(n["slug"]+"/",n["title"])}<br>{h(n["summary"])}</li>'
+        for n in notes)
+    page('notes/','notes','Notes',INDEX['notes'][1],
+         'Notes from Awesome Proofs about new entries, updates and how to read the directory.',
+         f'<h1>Notes</h1><p class="lead">Short notes about what is in the directory and what has changed.</p><!--share-->'
+         f'<ul class="listing">{index_items}</ul>',
+         itemlist('Notes',[(n['title'],note_path(n)) for n in notes]))
+
     about=(ROOT/'scripts/about.html').read_text()
     page('about/','about','About the catalogue',INDEX['about'][1],
          'How Awesome Proofs selects Lean projects, describes evidence and records the limits of each claim.',about)
@@ -326,6 +432,12 @@ def build(rows, collections, check):
           'Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.',
           '',f'Source data: {SITE}projects.json','',f'Short index: {SITE}llms.txt','',
           f'All projects grouped by subject: {SITE}projects/']
+    if notes:
+        full.extend(['',f'## Notes','',f'Index: {SITE}notes/'])
+        for n in notes:
+            plain=re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)',
+                         lambda m: f'{m.group(1)} ({m.group(2) if m.group(2).startswith("https://") else SITE+m.group(2)})', n['body'])
+            full.extend(['',f'### {n["title"]}','',f'{SITE+('notes/'+n['slug']+'/')} · {n["date"]}','',plain])
     for s in subjects:
         members=sorted([r for r in rows if r['domain']==s['title']],key=lambda r:r['name'].lower())
         full.extend(['',f'## {s["title"]}','',s['about'],''])
@@ -353,6 +465,14 @@ def build(rows, collections, check):
     recent=sorted(rows,key=lambda r:r['name'].lower())
     recent=sorted(recent,key=lambda r:r['reviewed'],reverse=True)[:30]
     entries=''
+    for n in notes:
+        url=SITE+note_path(n)
+        content=render_md(n['body'],SITE)
+        entries+=(f'  <entry>\n    <title>{h(n["title"])}</title>\n    <link href="{h(url)}"/>\n'
+                  f'    <id>tag:ukituki.github.io,2026:awesome-proofs:note:{h(n["slug"])}</id>\n'
+                  f'    <updated>{stamp(n["date"])}</updated>\n    <published>{stamp(n["date"])}</published>\n'
+                  f'    <category term="Notes"/>\n    <summary>{h(n["summary"])}</summary>\n'
+                  f'    <content type="html">{h(content.replace("&#x27;","’"))}</content>\n  </entry>\n')
     for r in recent:
         url=SITE+project_path(r)
         entries+=(f'  <entry>\n    <title>{h(r["name"])}</title>\n    <link href="{h(url)}"/>\n'
@@ -360,9 +480,9 @@ def build(rows, collections, check):
                   f'    <category term="{h(r["domain"])}"/>\n'
                   f'    <summary>{h(r["summary"])}</summary>\n  </entry>\n')
     emit('feed.xml','<?xml version="1.0" encoding="utf-8"?>\n<feed xmlns="http://www.w3.org/2005/Atom">\n'
-         '  <title>Awesome Proofs: recently added or reviewed Lean 4 projects</title>\n'
+         '  <title>Awesome Proofs: notes and recently reviewed Lean 4 projects</title>\n'
          f'  <link href="{SITE}feed.xml" rel="self"/>\n  <link href="{SITE}"/>\n'
-         f'  <id>{SITE}feed.xml</id>\n  <updated>{stamp(max(r["reviewed"] for r in rows))}</updated>\n'
+         f'  <id>{SITE}feed.xml</id>\n  <updated>{stamp(max([r["reviewed"] for r in rows]+[n["date"] for n in notes]))}</updated>\n'
          '  <author><name>Awesome Proofs contributors</name></author>\n'+entries+'</feed>\n')
     # lastmod comes from the projects' reviewed dates, never the build time, so rebuilds do not churn.
     newest=max(r['reviewed'] for r in rows)
@@ -375,6 +495,10 @@ def build(rows, collections, check):
     for t in subjects:
         members=[r for r in rows if r['domain']==t['title']]
         lastmod['subject/'+t['slug']+'/']=max((m['reviewed'] for m in members),default=newest)
+    for n in notes:
+        lastmod[note_path(n)]=n['date']
+    if notes:
+        lastmod['notes/']=max(n['date'] for n in notes)
     emit('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
          ''.join(f'  <url><loc>{SITE+path}</loc><lastmod>{lastmod.get(path,newest)}</lastmod></url>\n' for path in sorted(routes))+'</urlset>\n')
     emit('404.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8">

@@ -10,12 +10,48 @@ INDEX = {"home": ("Field guide", HOME, "Lean projects across disciplines"),
          "subjects": ("Subject index", "Where are people using Lean?", "Browse by subject"),
          "collections": ("Reading lists", "Which Lean projects should you read together?", "Browse collections"),
          "projects": ("All projects", "Which Lean 4 projects are listed here?", "All projects by subject"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
+         "notes": ("Notes", "What is new in the directory?", "Notes from Awesome Proofs"),
          "about": ("About the directory", "What does a checked proof tell us?", "How we review projects"),
          "repository": ("Open catalogue", HOME, "Explore the directory on GitHub")}
 
 
 def specs():
     yield from INDEX.items()
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
+    for note in sorted((ROOT/'notes').glob('*.md')) if (ROOT/'notes').is_dir() else []:
+        meta = note.read_text(encoding='utf8').split('---')[1]
+        fields = dict(line.split(':',1) for line in meta.strip().splitlines())
+        fields = {k.strip(): v.strip() for k,v in fields.items()}
+        yield 'n-'+fields['slug'], ('Note', fields['question'], fields['title'])
     for file, prefix, label in [('projects','p',None), ('collections','c','Collection'), ('subjects','s','Subject')]:
         for row in json.loads((ROOT / (file+'.json')).read_text()):
             yield prefix+'-'+row['slug'], (label or row['domain'], row['question'], row.get('name') or row['title'])
