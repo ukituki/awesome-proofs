@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = 'https://ukituki.github.io/awesome-proofs/'
 GIT = 'https://github.com/ukituki/awesome-proofs'
 CC0 = 'https://creativecommons.org/publicdomain/zero/1.0/'
+GTM_ID = 'GTM-TKH3JPW4'
+GTM_HEAD = ('<script async src="https://www.googletagmanager.com/gtm.js?id='+GTM_ID+'"></script>\n'
+            '<script>\n  window.dataLayer = window.dataLayer || [];\n  function gtag(){dataLayer.push(arguments);}\n  gtag(\'js\', new Date());\n</script>')
 VERIFY = '19XHB6dbskD8GMw1R0V4g1_YoptBE72N5U0UYv-4ndo'
 NOTES = {
     'Rule engine': 'Trace a single input through the rules. Check which version of the rule applies, how exceptions take precedence and what happens if a fact is missing.',
@@ -168,6 +171,7 @@ def build(rows, collections, check):
             content=content.replace('<!--share-->',sharebar)
         emit(path+'index.html',f"""<!doctype html>
 <html lang="en"><head>
+{GTM_HEAD}
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{h(page_title or title)} | Awesome Proofs</title>
 <meta name="description" content="{h(desc)}">
@@ -501,7 +505,9 @@ def build(rows, collections, check):
         lastmod['notes/']=max(n['date'] for n in notes)
     emit('sitemap.xml','<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+
          ''.join(f'  <url><loc>{SITE+path}</loc><lastmod>{lastmod.get(path,newest)}</lastmod></url>\n' for path in sorted(routes))+'</urlset>\n')
-    emit('404.html',f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    emit('404.html',f"""<!doctype html><html lang="en"><head>
+{GTM_HEAD}
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
 <title>Page missing | Awesome Proofs</title><link rel="stylesheet" href="{SITE}style.css"></head>
 <body><main class="wrap reading"><h1>Page missing</h1><p>Try the project name or repository in the directory.</p>
