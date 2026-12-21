@@ -4,7 +4,7 @@
   <link href="https://ukituki.github.io/awesome-proofs/feed.xml" rel="self"/>
   <link href="https://ukituki.github.io/awesome-proofs/"/>
   <id>https://ukituki.github.io/awesome-proofs/feed.xml</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <author><name>Awesome Proofs contributors</name></author>
   <entry>
     <title>What is in Awesome Proofs at launch</title>
@@ -21,6 +21,46 @@
 &lt;ul class=&quot;listing&quot;&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/new-york-apartment-law/&quot;&gt;New York Apartment Law&lt;/a&gt; searches for the least livable apartment allowed by a model of 15 New York housing rules.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/leanvidhan/&quot;&gt;LeanVidhan&lt;/a&gt; replays India’s constitutional history by treating 106 amendments as 710 individual edits.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/signal-code-verification/&quot;&gt;Signal Code Verification&lt;/a&gt; proves security properties of compiled AArch64 machine code from Signal’s libsignal library.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/american-put-convexity/&quot;&gt;American Put Convexity&lt;/a&gt; proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/retirement-tax-proofs/&quot;&gt;Retirement Tax Proofs&lt;/a&gt; identifies where overlapping US tax rules can create sharp increases in a retiree’s marginal rate.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/cap-lab/&quot;&gt;Cap Lab&lt;/a&gt; checks NBA trades against salary matching, roster limits and draft pick rules.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/verified-talmud/&quot;&gt;Verified Talmud&lt;/a&gt; models rival interpretations of the same Talmudic rules for property damage.&lt;/li&gt;&lt;/ul&gt;
 &lt;h2&gt;Follow along&lt;/h2&gt;
 &lt;p&gt;If a public Lean project is missing, you can &lt;a class=&quot;link&quot; href=&quot;https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.yml&quot;&gt;suggest it with the form&lt;/a&gt;. New notes and recently reviewed entries appear in the &lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/feed.xml&quot;&gt;feed&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>Lachesis</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/lachesis/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/lachesis/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Hardware"/>
+    <summary>Models NVIDIA&#x27;s PTX instruction set to prove that compiled GPU kernels, FlashAttention-4 among them, are free of races, undefined behaviour and hangs.</summary>
+  </entry>
+  <entry>
+    <title>MathFinLib</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/mathfinlib/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/mathfinlib/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Finance"/>
+    <summary>A library of mathematical finance built on Mathlib, covering stochastic calculus, no-arbitrage theory, derivative pricing, fixed income, portfolio choice, risk measures and actuarial mathematics.</summary>
+  </entry>
+  <entry>
+    <title>Nyxis</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/nyxis/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/nyxis/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>A backend framework where the developer writes only a Cedar schema and policies, and Lean proves that no sequence of HTTP requests lets a user exceed their permissions.</summary>
+  </entry>
+  <entry>
+    <title>OpenSSL TLS 1.3 in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/lean-openssl/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/lean-openssl/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Specifies the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, with an RSA-PSS security proof.</summary>
+  </entry>
+  <entry>
+    <title>SampCert</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/sampcert/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/sampcert/</id>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <category term="Statistics"/>
+    <summary>A verified implementation of randomized algorithms for differential privacy, including the discrete Gaussian sampler and key results in zero-concentrated differential privacy.</summary>
   </entry>
   <entry>
     <title>American Put Convexity</title>
@@ -221,45 +261,5 @@
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="Statistics"/>
     <summary>Uses a Lean library of causal inference results to check additional theorems proposed by an AI research system.</summary>
-  </entry>
-  <entry>
-    <title>Cedar</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/cedar/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/cedar/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Software"/>
-    <summary>Models how Cedar policies decide whether to allow an action.</summary>
-  </entry>
-  <entry>
-    <title>Chemical Theories in Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/chemical-theories-in-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/chemical-theories-in-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Chemistry"/>
-    <summary>Uses the mathematics of adsorption to show how chemical assumptions become formal proofs.</summary>
-  </entry>
-  <entry>
-    <title>chiLEAN</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/chilean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/chilean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Reconstructs changes to Chile’s Constitution by replaying the amendments since 1980.</summary>
-  </entry>
-  <entry>
-    <title>Climate Science in Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/climate-science-in-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/climate-science-in-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Earth science"/>
-    <summary>Defines quantities used to model energy balance, carbon stocks and climate feedbacks.</summary>
-  </entry>
-  <entry>
-    <title>CLRS Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/clrs-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/clrs-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Algorithms"/>
-    <summary>Pairs selected chapters of Introduction to Algorithms with executable definitions and proofs.</summary>
   </entry>
 </feed>

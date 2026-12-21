@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ukituki.github.io/awesome-proofs/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/about/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/collections/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/about/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/collections/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/collections/competing-interpretations/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/collections/from-model-to-software/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/collections/law-in-poland/</loc><lastmod>2026-12-12</lastmod></url>
@@ -81,10 +81,12 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/p/judgefolio/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/kenyas-constitution/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/krlaw/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/p/lachesis/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-china-law/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-ketubah/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-machine-learning/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-mlir/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-openssl/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-quorum/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-tax-models/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/lean-token/</loc><lastmod>2026-12-12</lastmod></url>
@@ -100,6 +102,7 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/p/maskins-implementation-theorem/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/matheconlib/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/mathematics-in-lean/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/p/mathfinlib/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/mathlib/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/metaprogramming-in-lean/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/mexican-law-in-lean/</loc><lastmod>2026-12-12</lastmod></url>
@@ -110,6 +113,7 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/p/new-zealand-employment-law/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/nietzsche-in-lean/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/nomystria/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/p/nyxis/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/open-causal-science/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/open-source-game-theory/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/openvm/</loc><lastmod>2026-12-12</lastmod></url>
@@ -141,6 +145,7 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/p/roberts-theorem/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/roblox-creator-docs/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/romanian-law-in-lean/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/p/sampcert/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/san-francisco-law/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/seldenlean/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/signal-code-verification/</loc><lastmod>2026-12-13</lastmod></url>
@@ -174,14 +179,14 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/p/verified-talmud/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/xv6iris/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/p/yangminglean/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/projects/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/projects/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/ai/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/algorithms/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/chemistry/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/earth-science/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/economics/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/subject/finance/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/subject/hardware/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/subject/finance/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/subject/hardware/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/humanities/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/law/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/life-sciences/</loc><lastmod>2026-12-12</lastmod></url>
@@ -189,8 +194,8 @@
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/philosophy/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/physics/</loc><lastmod>2026-12-12</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/society/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/subject/software/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/subject/statistics/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/subject/software/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/subject/statistics/</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://ukituki.github.io/awesome-proofs/subject/tax-trade/</loc><lastmod>2026-12-12</lastmod></url>
-  <url><loc>https://ukituki.github.io/awesome-proofs/subjects/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://ukituki.github.io/awesome-proofs/subjects/</loc><lastmod>2026-12-21</lastmod></url>
 </urlset>

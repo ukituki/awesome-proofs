@@ -2853,6 +2853,26 @@
         "label": "Launch announcement by the author",
         "url": "https://x.com/RichardsonDx/status/2132527524920123859",
         "kind": "post"
+      },
+      {
+        "label": "Expansion to 7 provinces and 6 cities",
+        "url": "https://x.com/RichardsonDx/status/2134020282432037351",
+        "kind": "post"
+      },
+      {
+        "label": "Semantica Diff playground",
+        "url": "https://x.com/RichardsonDx/status/2133602115507691611",
+        "kind": "post"
+      },
+      {
+        "label": "Bills",
+        "url": "https://x.com/RichardsonDx/status/2133288713090441508",
+        "kind": "post"
+      },
+      {
+        "label": "Layer 4 opens to contributors",
+        "url": "https://x.com/RichardsonDx/status/2133273618104594829",
+        "kind": "post"
       }
     ]
   },
@@ -3647,5 +3667,165 @@
     "slug": "natural-number-game",
     "question": "How can a game teach you to write proofs?",
     "prompt": "Play an early level and note which tactic it introduces. Try the same goal with a tactic from a later world and compare the steps."
+  },
+  {
+    "repo": "builtin-pb/Lachesis",
+    "name": "Lachesis",
+    "group": "Computing",
+    "domain": "Hardware",
+    "kind": "Verified software",
+    "summary": "Models NVIDIA's PTX instruction set to prove that compiled GPU kernels, FlashAttention-4 among them, are free of races, undefined behaviour and hangs.",
+    "scope": "Proofs cover the PTX the compilers emit for one build of each of five production kernels. Error bounds assume inputs of moderate magnitude, the no-hang result assumes fair scheduling, and three kernels needed small edits such as added fences.",
+    "source": "https://github.com/builtin-pb/Lachesis/blob/main/README.md",
+    "tags": [
+      "GPU",
+      "PTX",
+      "concurrency"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/builtin-pb/Lachesis/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/builtin-pb/Lachesis/blob/main/Lachesis/lean-toolchain",
+    "reviewed": "2026-12-21",
+    "slug": "lachesis",
+    "question": "Can a proof cover every timing of a GPU kernel?",
+    "prompt": "Pick one of the five kernels and read the conditions in its theorem. Which assumptions about inputs or scheduling would a test suite never state?",
+    "links": [
+      {
+        "label": "Blog post",
+        "url": "https://p-b-p-b.github.io/blog/2026/lachesis-part-1/",
+        "kind": "site"
+      },
+      {
+        "label": "Announcement by the authors",
+        "url": "https://x.com/Builtin_Pb/status/2133002259948769389",
+        "kind": "post"
+      }
+    ]
+  },
+  {
+    "repo": "NyxFoundation/nyxis",
+    "name": "Nyxis",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "A backend framework where the developer writes only a Cedar schema and policies, and Lean proves that no sequence of HTTP requests lets a user exceed their permissions.",
+    "scope": "Handlers run on Supabase Auth and PostgreSQL. The project is under active development (v0.2.0), and the assumptions trusted outside the proof are listed in ASSUMPTIONS.md.",
+    "source": "https://github.com/NyxFoundation/nyxis/blob/main/README.md",
+    "tags": [
+      "Authorization",
+      "Cedar",
+      "PostgreSQL"
+    ],
+    "license": "MIT",
+    "license_url": "https://github.com/NyxFoundation/nyxis/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.34.1",
+    "toolchain_url": "https://github.com/NyxFoundation/nyxis/blob/main/lean-toolchain",
+    "reviewed": "2026-12-21",
+    "slug": "nyxis",
+    "question": "Can authorization stay safe when an AI writes the handlers?",
+    "prompt": "Read the stated guarantee, then ASSUMPTIONS.md. Which parts of a deployed backend does the proof rely on rather than check?",
+    "links": [
+      {
+        "label": "Assumptions and scope",
+        "url": "https://github.com/NyxFoundation/nyxis/blob/main/ASSUMPTIONS.md",
+        "kind": "site"
+      }
+    ]
+  },
+  {
+    "repo": "formal-applied-math/mathfinlib",
+    "name": "MathFinLib",
+    "group": "Economics & finance",
+    "domain": "Finance",
+    "kind": "Reference library",
+    "summary": "A library of mathematical finance built on Mathlib, covering stochastic calculus, no-arbitrage theory, derivative pricing, fixed income, portfolio choice, risk measures and actuarial mathematics.",
+    "scope": "Its corpus records 1,173 results: 1,136 proved in full, 19 restating a lemma from Mathlib or BrownianMotion, and 18 reduced cores that prove less than the result they are named after. The library contains no sorry.",
+    "source": "https://github.com/formal-applied-math/mathfinlib/blob/main/README.md",
+    "tags": [
+      "option pricing",
+      "stochastic calculus",
+      "Black–Scholes"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/formal-applied-math/mathfinlib/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.36.0",
+    "toolchain_url": "https://github.com/formal-applied-math/mathfinlib/blob/main/lean-toolchain",
+    "reviewed": "2026-12-21",
+    "slug": "mathfinlib",
+    "question": "What does a textbook pricing proof leave implicit?",
+    "prompt": "Compare the Cox–Ross–Rubinstein to Black–Scholes convergence theorem with a textbook version. Which hypothesis does Lean force you to state?",
+    "links": [
+      {
+        "label": "Documentation",
+        "url": "https://formal-applied-math.github.io/mathfinlib/",
+        "kind": "docs"
+      },
+      {
+        "label": "Paper (arXiv:2606.01356)",
+        "url": "https://arxiv.org/abs/2606.01356",
+        "kind": "paper"
+      }
+    ]
+  },
+  {
+    "repo": "leanprover/SampCert",
+    "name": "SampCert",
+    "group": "AI & statistics",
+    "domain": "Statistics",
+    "kind": "Verified software",
+    "summary": "A verified implementation of randomized algorithms for differential privacy, including the discrete Gaussian sampler and key results in zero-concentrated differential privacy.",
+    "scope": "The README says SampCert is deployed in the AWS Clean Rooms Differential Privacy service. Proofs use Mathlib results such as the Poisson summation formula.",
+    "source": "https://github.com/leanprover/SampCert/blob/main/README.md",
+    "tags": [
+      "differential privacy",
+      "sampling",
+      "AWS"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/leanprover/SampCert/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.37.1",
+    "toolchain_url": "https://github.com/leanprover/SampCert/blob/main/lean-toolchain",
+    "reviewed": "2026-12-21",
+    "slug": "sampcert",
+    "question": "Can a privacy guarantee be checked down to the sampler?",
+    "prompt": "Follow the discrete Gaussian sampler from its definition to its privacy theorem. Where does the proof move from sampling code to a statement about distributions?",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://leanprover.github.io/SampCert/",
+        "kind": "site"
+      }
+    ]
+  },
+  {
+    "repo": "AxiomMath/lean-openssl",
+    "name": "OpenSSL TLS 1.3 in Lean",
+    "group": "Computing",
+    "domain": "Software",
+    "kind": "Verified software",
+    "summary": "Specifies the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, with an RSA-PSS security proof.",
+    "scope": "An HTTPS example runs on the verified reference implementation; its sockets and host I/O are unverified.",
+    "source": "https://github.com/AxiomMath/lean-openssl/blob/main/README.md",
+    "tags": [
+      "TLS",
+      "OpenSSL",
+      "cryptography"
+    ],
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/AxiomMath/lean-openssl/blob/main/LICENSE",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "toolchain_url": "https://github.com/AxiomMath/lean-openssl/blob/main/lean-toolchain",
+    "reviewed": "2026-12-21",
+    "slug": "lean-openssl",
+    "question": "What does a TLS handshake have to get right?",
+    "prompt": "Read the RSA-PSS unforgeability theorem, then the HTTPS example. Which parts of a real connection sit outside what is verified?",
+    "links": [
+      {
+        "label": "Project site",
+        "url": "https://openssl.axiommath.ai/",
+        "kind": "site"
+      }
+    ]
   }
 ]

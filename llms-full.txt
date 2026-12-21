@@ -1,6 +1,6 @@
 # Awesome Proofs: full directory
 
-> Browse 161 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+> Browse 166 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
 
 Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
 
@@ -118,6 +118,10 @@ Lean 4 projects that formalize laws, constitutions and regulations from many cou
 - Project website: https://law.nshipyard.com/
 - Law audit: https://law.nshipyard.com/audit/
 - Launch announcement by the author: https://x.com/RichardsonDx/status/2132527524920123859
+- Expansion to 7 provinces and 6 cities: https://x.com/RichardsonDx/status/2134020282432037351
+- Semantica Diff playground: https://x.com/RichardsonDx/status/2133602115507691611
+- Bills: https://x.com/RichardsonDx/status/2133288713090441508
+- Layer 4 opens to contributors: https://x.com/RichardsonDx/status/2133273618104594829
 - Reviewed: 2026-12-15
 
 ### [chiLEAN](https://ukituki.github.io/awesome-proofs/p/chilean/)
@@ -1076,6 +1080,19 @@ Lean 4 projects on finance, covering derivative pricing, portfolio choice, reins
 - Licence: See licence
 - Reviewed: 2026-12-12
 
+### [MathFinLib](https://ukituki.github.io/awesome-proofs/p/mathfinlib/)
+
+- Summary: A library of mathematical finance built on Mathlib, covering stochastic calculus, no-arbitrage theory, derivative pricing, fixed income, portfolio choice, risk measures and actuarial mathematics.
+- Scope and limitations: Its corpus records 1,173 results: 1,136 proved in full, 19 restating a lemma from Mathlib or BrownianMotion, and 18 reduced cores that prove less than the result they are named after. The library contains no sorry.
+- Type: Reference library
+- Repository: https://github.com/formal-applied-math/mathfinlib
+- Source inspected: https://github.com/formal-applied-math/mathfinlib/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Documentation: https://formal-applied-math.github.io/mathfinlib/
+- Paper (arXiv:2606.01356): https://arxiv.org/abs/2606.01356
+- Reviewed: 2026-12-21
+
 ### [ReinsuranceLean](https://ukituki.github.io/awesome-proofs/p/reinsurancelean/)
 
 - Summary: Calculates how claims consume reinsurance coverage and how reinstatements restore it.
@@ -1192,6 +1209,19 @@ Lean 4 projects on hardware, including circuits compiled to SystemVerilog, check
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
 
+### [Lachesis](https://ukituki.github.io/awesome-proofs/p/lachesis/)
+
+- Summary: Models NVIDIA's PTX instruction set to prove that compiled GPU kernels, FlashAttention-4 among them, are free of races, undefined behaviour and hangs.
+- Scope and limitations: Proofs cover the PTX the compilers emit for one build of each of five production kernels. Error bounds assume inputs of moderate magnitude, the no-hang result assumes fair scheduling, and three kernels needed small edits such as added fences.
+- Type: Verified software
+- Repository: https://github.com/builtin-pb/Lachesis
+- Source inspected: https://github.com/builtin-pb/Lachesis/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Blog post: https://p-b-p-b.github.io/blog/2026/lachesis-part-1/
+- Announcement by the authors: https://x.com/Builtin_Pb/status/2133002259948769389
+- Reviewed: 2026-12-21
+
 ### [OpenVM](https://ukituki.github.io/awesome-proofs/p/openvm/)
 
 - Summary: Checks whether OpenVM’s arithmetic circuits implement the intended RISC-V instructions.
@@ -1304,6 +1334,30 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Lean version: v4.37.0-rc2
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [Nyxis](https://ukituki.github.io/awesome-proofs/p/nyxis/)
+
+- Summary: A backend framework where the developer writes only a Cedar schema and policies, and Lean proves that no sequence of HTTP requests lets a user exceed their permissions.
+- Scope and limitations: Handlers run on Supabase Auth and PostgreSQL. The project is under active development (v0.2.0), and the assumptions trusted outside the proof are listed in ASSUMPTIONS.md.
+- Type: Verified software
+- Repository: https://github.com/NyxFoundation/nyxis
+- Source inspected: https://github.com/NyxFoundation/nyxis/blob/main/README.md
+- Lean version: v4.34.1
+- Licence: MIT
+- Assumptions and scope: https://github.com/NyxFoundation/nyxis/blob/main/ASSUMPTIONS.md
+- Reviewed: 2026-12-21
+
+### [OpenSSL TLS 1.3 in Lean](https://ukituki.github.io/awesome-proofs/p/lean-openssl/)
+
+- Summary: Specifies the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, with an RSA-PSS security proof.
+- Scope and limitations: An HTTPS example runs on the verified reference implementation; its sockets and host I/O are unverified.
+- Type: Verified software
+- Repository: https://github.com/AxiomMath/lean-openssl
+- Source inspected: https://github.com/AxiomMath/lean-openssl/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Project site: https://openssl.axiommath.ai/
+- Reviewed: 2026-12-21
 
 ### [Perennial](https://ukituki.github.io/awesome-proofs/p/perennial/)
 
@@ -1529,6 +1583,18 @@ Lean 4 projects on statistics, including libraries of causal inference results, 
 - Source inspected: https://github.com/snu-causality-lab/open-causal-science/blob/main/README.md
 - Lean version: v4.36.0
 - Reviewed: 2026-12-12
+
+### [SampCert](https://ukituki.github.io/awesome-proofs/p/sampcert/)
+
+- Summary: A verified implementation of randomized algorithms for differential privacy, including the discrete Gaussian sampler and key results in zero-concentrated differential privacy.
+- Scope and limitations: The README says SampCert is deployed in the AWS Clean Rooms Differential Privacy service. Proofs use Mathlib results such as the Poisson summation formula.
+- Type: Verified software
+- Repository: https://github.com/leanprover/SampCert
+- Source inspected: https://github.com/leanprover/SampCert/blob/main/README.md
+- Lean version: v4.37.1
+- Licence: Apache-2.0
+- Project site: https://leanprover.github.io/SampCert/
+- Reviewed: 2026-12-21
 
 ### [Spatial Statistics in Lean](https://ukituki.github.io/awesome-proofs/p/spatial-statistics-in-lean/)
 
