@@ -15,6 +15,7 @@ Coverage varies. Entries summarise project documentation and selected sources. W
 
 ## Notes
 
+- [Related non-Lean resources: Legalese Commons](https://ukituki.github.io/awesome-proofs/notes/legalese-commons/) (2026-12-21) — A pointer to Legalese Commons, an L4 rules-as-code collection that complements the Lean 4 Law section.
 - [What is in Awesome Proofs at launch](https://ukituki.github.io/awesome-proofs/notes/launch/) (2026-12-15) — An overview of the directory at launch, with seven projects to start with.
 
 ## Collections
