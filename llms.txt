@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-> Browse 161 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+> Browse 166 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
 
 Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
 
@@ -54,3 +54,14 @@ Coverage varies. Entries summarise project documentation and selected sources. W
 - [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Project website](https://law.nshipyard.com/)
 - [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Law audit](https://law.nshipyard.com/audit/)
 - [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Launch announcement by the author](https://x.com/RichardsonDx/status/2132527524920123859)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Expansion to 7 provinces and 6 cities](https://x.com/RichardsonDx/status/2134020282432037351)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Semantica Diff playground](https://x.com/RichardsonDx/status/2133602115507691611)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Bills](https://x.com/RichardsonDx/status/2133288713090441508)
+- [Canadian Law in Lean](https://ukituki.github.io/awesome-proofs/p/canadian-law-in-lean/): [Layer 4 opens to contributors](https://x.com/RichardsonDx/status/2133273618104594829)
+- [Lachesis](https://ukituki.github.io/awesome-proofs/p/lachesis/): [Blog post](https://p-b-p-b.github.io/blog/2026/lachesis-part-1/)
+- [Lachesis](https://ukituki.github.io/awesome-proofs/p/lachesis/): [Announcement by the authors](https://x.com/Builtin_Pb/status/2133002259948769389)
+- [Nyxis](https://ukituki.github.io/awesome-proofs/p/nyxis/): [Assumptions and scope](https://github.com/NyxFoundation/nyxis/blob/main/ASSUMPTIONS.md)
+- [MathFinLib](https://ukituki.github.io/awesome-proofs/p/mathfinlib/): [Documentation](https://formal-applied-math.github.io/mathfinlib/)
+- [MathFinLib](https://ukituki.github.io/awesome-proofs/p/mathfinlib/): [Paper (arXiv:2606.01356)](https://arxiv.org/abs/2606.01356)
+- [SampCert](https://ukituki.github.io/awesome-proofs/p/sampcert/): [Project site](https://leanprover.github.io/SampCert/)
+- [OpenSSL TLS 1.3 in Lean](https://ukituki.github.io/awesome-proofs/p/lean-openssl/): [Project site](https://openssl.axiommath.ai/)

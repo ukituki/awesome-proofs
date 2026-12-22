@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-**[161 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
+**[166 projects](https://ukituki.github.io/awesome-proofs/)** using the [Lean proof assistant](https://lean-lang.org/) across 17 subjects, from constitutional amendments to quantum physics.
 
 [Explore the site](https://ukituki.github.io/awesome-proofs/) · [Browse collections](https://ukituki.github.io/awesome-proofs/collections/) · [Download JSON](projects.json) · [Contribute](CONTRIBUTING.md)
 
@@ -34,9 +34,9 @@ Open a scope link to share the project on WhatsApp, save its preview or copy a R
 
 - **Law & policy** · [Law](#law) (46) · [Tax & trade](#tax--trade) (10)
 - **Natural sciences** · [Physics](#physics) (7) · [Chemistry](#chemistry) (4) · [Life sciences](#life-sciences) (5) · [Earth science](#earth-science) (2)
-- **Economics & finance** · [Economics](#economics) (14) · [Finance](#finance) (7)
-- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (5) · [Software](#software) (17)
-- **AI & statistics** · [AI](#ai) (7) · [Statistics](#statistics) (4)
+- **Economics & finance** · [Economics](#economics) (14) · [Finance](#finance) (8)
+- **Computing** · [Algorithms](#algorithms) (6) · [Hardware](#hardware) (6) · [Software](#software) (19)
+- **AI & statistics** · [AI](#ai) (7) · [Statistics](#statistics) (5)
 - **Mathematics** · [Mathematics](#mathematics) (12)
 - **Society & culture** · [Society](#society) (6) · [Humanities](#humanities) (4) · [Philosophy](#philosophy) (5)
 
@@ -158,6 +158,7 @@ Entries describe what authors model and what they report checking. Some projects
 - [DeFi Kernel](https://github.com/CharlesHoskinson/defiformal) — Models financial operations as composable steps with permissions and balance checks. [Scope](https://ukituki.github.io/awesome-proofs/p/defi-kernel/)
 - [Formal MathFin](https://github.com/formal-applied-math/formal-mathfin) — Covers mathematical results behind derivative pricing, portfolio choice and risk measurement. [Scope](https://ukituki.github.io/awesome-proofs/p/formal-mathfin/)
 - [Formal Quant](https://github.com/roigecode/formal-quant) — Tracks how a financial policy passes evaluation and which exact program is then authorised to run. [Scope](https://ukituki.github.io/awesome-proofs/p/formal-quant/)
+- [MathFinLib](https://github.com/formal-applied-math/mathfinlib) — A library of mathematical finance built on Mathlib, covering stochastic calculus, no-arbitrage theory, derivative pricing, fixed income, portfolio choice, risk measures and actuarial mathematics. [Scope](https://ukituki.github.io/awesome-proofs/p/mathfinlib/)
 - [ReinsuranceLean](https://github.com/LAguilon/ReinsuranceLean) — Calculates how claims consume reinsurance coverage and how reinstatements restore it. [Scope](https://ukituki.github.io/awesome-proofs/p/reinsurancelean/)
 - [US Equity Market Microstructure](https://github.com/MiquelNoguerAlonso/Formal-Verification) — Models how exchange rules allocate trades among competing orders in US equity markets. [Scope](https://ukituki.github.io/awesome-proofs/p/us-equity-market-microstructure/)
 
@@ -174,6 +175,7 @@ Entries describe what authors model and what they report checking. Some projects
 
 - [Bare-metal Lean](https://github.com/unbalancedparentheses/lean4-baremetal) — Runs Lean programs directly on RISC-V hardware using a custom runtime. [Scope](https://ukituki.github.io/awesome-proofs/p/bare-metal-lean/)
 - [Hesper](https://github.com/Verilean/hesper) — Lets developers write GPU shaders and tensor operations in Lean for WebGPU and CUDA. [Scope](https://ukituki.github.io/awesome-proofs/p/hesper/)
+- [Lachesis](https://github.com/builtin-pb/Lachesis) — Models NVIDIA's PTX instruction set to prove that compiled GPU kernels, FlashAttention-4 among them, are free of races, undefined behaviour and hangs. [Scope](https://ukituki.github.io/awesome-proofs/p/lachesis/)
 - [OpenVM](https://github.com/openvm-org/openvm-fv) — Checks whether OpenVM’s arithmetic circuits implement the intended RISC-V instructions. [Scope](https://ukituki.github.io/awesome-proofs/p/openvm/)
 - [SP1 Hypercube](https://github.com/succinctlabs/sp1-lean) — Proves that rows satisfying a circuit’s constraints compute the expected RISC-V result. [Scope](https://ukituki.github.io/awesome-proofs/p/sp1-hypercube/)
 - [Sparkle HDL](https://github.com/Verilean/sparkle) — Describes digital circuits as Lean functions that can be simulated and compiled to SystemVerilog. [Scope](https://ukituki.github.io/awesome-proofs/p/sparkle-hdl/)
@@ -187,6 +189,8 @@ Entries describe what authors model and what they report checking. Some projects
 - [Lean MLIR](https://github.com/opencompl/lean-mlir) — Helps compiler developers prove that local rewrites preserve the meaning of programs. [Scope](https://ukituki.github.io/awesome-proofs/p/lean-mlir/)
 - [Lean Token](https://github.com/Seinarukiro2/lean-token) — Models 28 token instructions and compares fixed and random scenarios against the existing program. [Scope](https://ukituki.github.io/awesome-proofs/p/lean-token/)
 - [Metaprogramming in Lean](https://github.com/leanprover-community/lean4-metaprogramming-book) — Teaches how to write programs that inspect expressions and automate proofs in Lean. [Scope](https://ukituki.github.io/awesome-proofs/p/metaprogramming-in-lean/)
+- [Nyxis](https://github.com/NyxFoundation/nyxis) — A backend framework where the developer writes only a Cedar schema and policies, and Lean proves that no sequence of HTTP requests lets a user exceed their permissions. [Scope](https://ukituki.github.io/awesome-proofs/p/nyxis/)
+- [OpenSSL TLS 1.3 in Lean](https://github.com/AxiomMath/lean-openssl) — Specifies the TLS 1.3 client in OpenSSL 4.1.0 and the cryptography it uses, with an RSA-PSS security proof. [Scope](https://ukituki.github.io/awesome-proofs/p/lean-openssl/)
 - [Perennial](https://github.com/mit-pdos/perennial) — Verifies functions in Go programs translated into Lean by the Goose toolchain. [Scope](https://ukituki.github.io/awesome-proofs/p/perennial/)
 - [QueryBridge](https://github.com/anachronisticmonk/QueryBridge) — Translates supported jq expressions over JSON into SQL over corresponding relational data. [Scope](https://ukituki.github.io/awesome-proofs/p/querybridge/)
 - [Raft Lean Squad](https://github.com/dsyme/raft-lean-squad) — Models how a Raft cluster maintains agreement as it elects leaders and appends entries. [Scope](https://ukituki.github.io/awesome-proofs/p/raft-lean-squad/)
@@ -213,6 +217,7 @@ Entries describe what authors model and what they report checking. Some projects
 - [CausalOptim](https://github.com/sachsmc/causaloptim-lean) — Formalises a method for bounding causal effects when observed data cannot determine a single answer. [Scope](https://ukituki.github.io/awesome-proofs/p/causaloptim/)
 - [CausalSmith](https://github.com/Jiyuan-Tan/CausalSmith) — Uses a Lean library of causal inference results to check additional theorems proposed by an AI research system. [Scope](https://ukituki.github.io/awesome-proofs/p/causalsmith/)
 - [Open Causal Science](https://github.com/snu-causality-lab/open-causal-science) — Links causal inference papers to reusable proofs with explicit assumptions and source versions. [Scope](https://ukituki.github.io/awesome-proofs/p/open-causal-science/)
+- [SampCert](https://github.com/leanprover/SampCert) — A verified implementation of randomized algorithms for differential privacy, including the discrete Gaussian sampler and key results in zero-concentrated differential privacy. [Scope](https://ukituki.github.io/awesome-proofs/p/sampcert/)
 - [Spatial Statistics in Lean](https://github.com/yuiseki/LeanSpatialStatistics) — Studies what a finite set of observations can reveal about a quantity that varies across space. [Scope](https://ukituki.github.io/awesome-proofs/p/spatial-statistics-in-lean/)
 
 ## Mathematics
