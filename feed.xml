@@ -4,7 +4,7 @@
   <link href="https://ukituki.github.io/awesome-proofs/feed.xml" rel="self"/>
   <link href="https://ukituki.github.io/awesome-proofs/"/>
   <id>https://ukituki.github.io/awesome-proofs/feed.xml</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-28T00:00:00Z</updated>
   <author><name>Awesome Proofs contributors</name></author>
   <entry>
     <title>Related non-Lean resources: Legalese Commons</title>
@@ -34,6 +34,118 @@
 &lt;ul class=&quot;listing&quot;&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/new-york-apartment-law/&quot;&gt;New York Apartment Law&lt;/a&gt; searches for the least livable apartment allowed by a model of 15 New York housing rules.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/leanvidhan/&quot;&gt;LeanVidhan&lt;/a&gt; replays India’s constitutional history by treating 106 amendments as 710 individual edits.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/signal-code-verification/&quot;&gt;Signal Code Verification&lt;/a&gt; proves security properties of compiled AArch64 machine code from Signal’s libsignal library.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/american-put-convexity/&quot;&gt;American Put Convexity&lt;/a&gt; proves that the logarithm of the exercise boundary of an American put option is convex when the dividend yield does not exceed the positive interest rate.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/retirement-tax-proofs/&quot;&gt;Retirement Tax Proofs&lt;/a&gt; identifies where overlapping US tax rules can create sharp increases in a retiree’s marginal rate.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/cap-lab/&quot;&gt;Cap Lab&lt;/a&gt; checks NBA trades against salary matching, roster limits and draft pick rules.&lt;/li&gt;&lt;li&gt;&lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/p/verified-talmud/&quot;&gt;Verified Talmud&lt;/a&gt; models rival interpretations of the same Talmudic rules for property damage.&lt;/li&gt;&lt;/ul&gt;
 &lt;h2&gt;Follow along&lt;/h2&gt;
 &lt;p&gt;If a public Lean project is missing, you can &lt;a class=&quot;link&quot; href=&quot;https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.yml&quot;&gt;suggest it with the form&lt;/a&gt;. New notes and recently reviewed entries appear in the &lt;a class=&quot;link&quot; href=&quot;https://ukituki.github.io/awesome-proofs/feed.xml&quot;&gt;feed&lt;/a&gt;.&lt;/p&gt;</content>
+  </entry>
+  <entry>
+    <title>code-proof</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/code-proof/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/code-proof/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>An agent skill that uses Lean 4 to find bugs in real code and to prove their absence in C.</summary>
+  </entry>
+  <entry>
+    <title>Dolev–Yao Cascade Protocols in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/dolev-yao-lean/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/dolev-yao-lean/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Proves in Lean 4 the theorems on two-party cascade protocols (Theorems 1, 2 and 6) from Dolev and Yao&#x27;s 1983 paper on the security of public key protocols.</summary>
+  </entry>
+  <entry>
+    <title>FlashProve</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/flashprove/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/flashprove/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="AI"/>
+    <summary>A research prototype of zero-knowledge proofs that let a provider show how closely a language model&#x27;s replies follow weights fixed in advance.</summary>
+  </entry>
+  <entry>
+    <title>lean-clarity</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/lean-clarity/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/lean-clarity/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Runs unchanged Clarity smart contracts in a Lean 4 model of Clarity versions 1 to 7 and lets users prove properties that hold for all inputs.</summary>
+  </entry>
+  <entry>
+    <title>Leanified Hoare Logic</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.</summary>
+  </entry>
+  <entry>
+    <title>LeanMicroeconomics</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/lean-microeconomics/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/lean-microeconomics/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Economics"/>
+    <summary>Formalizes microeconomic theory textbooks in Lean 4, including Kreps, Mas-Colell, Whinston and Green, Tirole, Osborne and Rubinstein, and Krishna.</summary>
+  </entry>
+  <entry>
+    <title>LeanRegret</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/lean-regret/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/lean-regret/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="AI"/>
+    <summary>A Lean 4 library of machine-checked regret and convergence bounds for optimization, online learning and control, with formal statements, proofs and exercise solutions for three textbooks.</summary>
+  </entry>
+  <entry>
+    <title>Lévy Looptrees and Lévy Maps</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/levy-looptrees-maps/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/levy-looptrees-maps/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Mathematics"/>
+    <summary>Formalizes in Lean 4 the 25 numbered results of Random Lévy looptrees and Lévy maps by Kortchemski and Marzouk, some in a corrected or adapted form.</summary>
+  </entry>
+  <entry>
+    <title>Melitz Model in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/melitz-lean/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/melitz-lean/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Economics"/>
+    <summary>Formalizes the static, free-entry Melitz (2003) model of trade with heterogeneous firms, proving that the closed and open economies each have a unique equilibrium and deriving the gains from trade.</summary>
+  </entry>
+  <entry>
+    <title>Quantum Topology in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/quantum-topology/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/quantum-topology/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Mathematics"/>
+    <summary>A Lean 4 library of quantum topology and nearby mathematics, including knots and braids, 3- and 4-manifolds, quantum groups, tensor categories and topological field theories.</summary>
+  </entry>
+  <entry>
+    <title>Shannon&#x27;s Secrecy Systems in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/secrecy-systems-lean/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/secrecy-systems-lean/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Formalizes the theorems of Shannon&#x27;s 1949 paper Communication Theory of Secrecy Systems in Lean 4, with a counterexample to Theorem 2 as printed.</summary>
+  </entry>
+  <entry>
+    <title>Solana Transaction v2 Wire Format in Lean</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/txv2-lean/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/txv2-lean/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Software"/>
+    <summary>Models the wire format of Solana transactions v1 and v2 in Lean 4, proving a decode-after-encode round trip and size bounds for transactions with ML-DSA-44 signers.</summary>
+  </entry>
+  <entry>
+    <title>Statlib</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/statlib/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/statlib/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Statistics"/>
+    <summary>A community Lean library for mathematical statistics, built with the Institute for Computer-Aided Reasoning in Mathematics (ICARM) at CMU.</summary>
+  </entry>
+  <entry>
+    <title>Thomas–Fermi–Choquard Uniqueness</title>
+    <link href="https://ukituki.github.io/awesome-proofs/p/thomas-fermi-choquard-uniqueness/"/>
+    <id>https://ukituki.github.io/awesome-proofs/p/thomas-fermi-choquard-uniqueness/</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <category term="Physics"/>
+    <summary>Formalizes in Lean 4 that two nonnegative global ground states of the Thomas–Fermi–Choquard equation at the same admissible parameters agree almost everywhere after a translation.</summary>
   </entry>
   <entry>
     <title>Lachesis</title>
@@ -162,117 +274,5 @@
     <updated>2026-12-12T00:00:00Z</updated>
     <category term="Economics"/>
     <summary>Helps researchers translate economics papers into Lean and review the resulting proofs.</summary>
-  </entry>
-  <entry>
-    <title>Australian Commonwealth Law</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/australian-commonwealth-law/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/australian-commonwealth-law/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Audits the structure of Australian federal legislation using official compilations.</summary>
-  </entry>
-  <entry>
-    <title>Austrian Law in Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/austrian-law-in-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/austrian-law-in-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Checks Austrian statutes for conflicts, missing cases and exceptions that can never apply.</summary>
-  </entry>
-  <entry>
-    <title>Banks Set Manipulation</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/banks-set-manipulation/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/banks-set-manipulation/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Society"/>
-    <summary>Gives an existence proof that a coalition with strict rankings can manipulate the Banks voting rule in the stated sense.</summary>
-  </entry>
-  <entry>
-    <title>Bare-metal Lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/bare-metal-lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/bare-metal-lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Hardware"/>
-    <summary>Runs Lean programs directly on RISC-V hardware using a custom runtime.</summary>
-  </entry>
-  <entry>
-    <title>BioLean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/biolean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/biolean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Life sciences"/>
-    <summary>Connects biological claims to ontology terms and publication identifiers, then checks how the claims fit together.</summary>
-  </entry>
-  <entry>
-    <title>BNS Lean Check</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/bns-lean-check/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/bns-lean-check/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Checks how India’s criminal code links definitions, sections and penalty clauses.</summary>
-  </entry>
-  <entry>
-    <title>boe2lean</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/boe2lean/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/boe2lean/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Translates articles of Spain’s Workers’ Statute into Lean and tracks which rules can be expressed precisely.</summary>
-  </entry>
-  <entry>
-    <title>Brazilian Federal Law</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/brazilian-federal-law/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/brazilian-federal-law/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Law"/>
-    <summary>Tracks citations that became stale when amendments changed numbering.</summary>
-  </entry>
-  <entry>
-    <title>Brazilian Tax Reform</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/brazilian-tax-reform/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/brazilian-tax-reform/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Tax &amp; trade"/>
-    <summary>Parses legislation into stable nodes, uses an LLM to triage candidates and models selected calculations in integer cents.</summary>
-  </entry>
-  <entry>
-    <title>California &amp; Federal Tax</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/california-federal-tax/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/california-federal-tax/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Tax &amp; trade"/>
-    <summary>Combines US federal and California tax calculations for the same household.</summary>
-  </entry>
-  <entry>
-    <title>Cap Lab</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/cap-lab/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/cap-lab/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Society"/>
-    <summary>Checks NBA trades against salary matching, roster limits and draft pick rules.</summary>
-  </entry>
-  <entry>
-    <title>Capital Structure</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/capital-structure/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/capital-structure/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Finance"/>
-    <summary>Murray Frank revisits classic capital structure models and asks whether greater profitability implies more borrowing.</summary>
-  </entry>
-  <entry>
-    <title>CausalOptim</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/causaloptim/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/causaloptim/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Statistics"/>
-    <summary>Formalises a method for bounding causal effects when observed data cannot determine a single answer.</summary>
-  </entry>
-  <entry>
-    <title>CausalSmith</title>
-    <link href="https://ukituki.github.io/awesome-proofs/p/causalsmith/"/>
-    <id>https://ukituki.github.io/awesome-proofs/p/causalsmith/</id>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <category term="Statistics"/>
-    <summary>Uses a Lean library of causal inference results to check additional theorems proposed by an AI research system.</summary>
   </entry>
 </feed>

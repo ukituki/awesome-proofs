@@ -1,6 +1,6 @@
 # Awesome Proofs: full directory
 
-> Browse 166 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+> Browse 180 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
 
 Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
 
@@ -173,10 +173,10 @@ Lean 4 projects that formalize laws, constitutions and regulations from many cou
 - Summary: The authors report 1,647 findings across Italian national and regional legislation, including references to repealed provisions.
 - Scope and limitations: The authors publish sampling limitations and warn that regional coverage varies.
 - Type: Data audit
-- Repository: https://github.com/dg996/dvns-law
-- Source inspected: https://github.com/dg996/dvns-law
+- Repository: https://github.com/domgag96/dvns-law
+- Source inspected: https://github.com/domgag96/dvns-law
 - Lean version: v4.36.0
-- Licence: MIT
+- Licence: AGPL
 - Reviewed: 2026-12-12
 
 ### [EU Law in German](https://ukituki.github.io/awesome-proofs/p/eu-law-in-german/)
@@ -748,6 +748,18 @@ Lean 4 projects on physics, including libraries for quantum information and erro
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
 
+### [Thomas–Fermi–Choquard Uniqueness](https://ukituki.github.io/awesome-proofs/p/thomas-fermi-choquard-uniqueness/)
+
+- Summary: Formalizes in Lean 4 that two nonnegative global ground states of the Thomas–Fermi–Choquard equation at the same admissible parameters agree almost everywhere after a translation.
+- Scope and limitations: The Lean theorem proves at most one translation class; existence comes separately from a cited result, so together they give exactly one class. The conclusion is limited to ground states: it does not cover all stationary solutions and makes no claim about dynamical stability. The README notes that human peer review and priority are separate questions.
+- Type: Formal theory
+- Repository: https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness
+- Source inspected: https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: Apache-2.0
+- Preprint (PDF in the repository): https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/main/paper/Universal-Uniqueness-TFC-Ground-States.pdf
+- Reviewed: 2026-12-28
+
 
 ## Chemistry
 
@@ -971,6 +983,17 @@ Lean 4 projects on economics, including libraries for auctions, games and equili
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
 
+### [LeanMicroeconomics](https://ukituki.github.io/awesome-proofs/p/lean-microeconomics/)
+
+- Summary: Formalizes microeconomic theory textbooks in Lean 4, including Kreps, Mas-Colell, Whinston and Green, Tirole, Osborne and Rubinstein, and Krishna.
+- Scope and limitations: Each chapter is an independent Lean project pinned to Lean 4.34.0. For Kreps, the README says chapters 1–6, 8–10, 12 and 15 are complete within the scope recorded in their source maps, while chapters 7, 11, 13, 14 and 16 are audited partial checkpoints with open results and exercises listed.
+- Type: Reference library
+- Repository: https://github.com/LeanEconomics/LeanMicroeconomics
+- Source inspected: https://github.com/LeanEconomics/LeanMicroeconomics/blob/main/README.md
+- Lean version: v4.34.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
+
 ### [MathEconLib](https://ukituki.github.io/awesome-proofs/p/matheconlib/)
 
 - Summary: Builds shared definitions for auctions, strategic games and market equilibrium.
@@ -981,6 +1004,17 @@ Lean 4 projects on economics, including libraries for auctions, games and equili
 - Lean version: v4.36.0
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [Melitz Model in Lean](https://ukituki.github.io/awesome-proofs/p/melitz-lean/)
+
+- Summary: Formalizes the static, free-entry Melitz (2003) model of trade with heterogeneous firms, proving that the closed and open economies each have a unique equilibrium and deriving the gains from trade.
+- Scope and limitations: The README says all 34 theorems are proved without sorry, and that this is not a formalization of the whole paper. Asymmetric countries, dynamics and consumer theory are not covered: CES demand is taken as given, and gains from trade are stated for the real wage rather than utility.
+- Type: Formal theory
+- Repository: https://github.com/BjarneKnauf/melitz-lean
+- Source inspected: https://github.com/BjarneKnauf/melitz-lean/blob/main/README.md
+- Lean version: v4.37.1
+- Licence: MIT
+- Reviewed: 2026-12-28
 
 ### [Monetary Economics](https://ukituki.github.io/awesome-proofs/p/monetary-economics/)
 
@@ -1292,6 +1326,17 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
 
+### [code-proof](https://ukituki.github.io/awesome-proofs/p/code-proof/)
+
+- Summary: An agent skill that uses Lean 4 to find bugs in real code and to prove their absence in C.
+- Scope and limitations: It works in three lanes. Breeze encodes a few functions in a small Lean model, and flight translates code into Lean semantics that are tested against each language's compiler or interpreter; in both, a proof holds only as far as the encoding or the tested semantics matches the real code. Cert proves absence of undefined behaviour for extracted C in CompCert's C semantics, but does not cover signed overflow, termination, stack overflow or compiler binaries. The 15 shipped language semantics are bootstrapped examples, not complete specifications.
+- Type: Verified software
+- Repository: https://github.com/facebookresearch/code-proof
+- Source inspected: https://github.com/facebookresearch/code-proof/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
+
 ### [CSLib](https://ukituki.github.io/awesome-proofs/p/cslib/)
 
 - Summary: Develops shared foundations for computer science and software verification in Lean.
@@ -1302,6 +1347,17 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Lean version: v4.37.0-rc2
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [Dolev–Yao Cascade Protocols in Lean](https://ukituki.github.io/awesome-proofs/p/dolev-yao-lean/)
+
+- Summary: Proves in Lean 4 the theorems on two-party cascade protocols (Theorems 1, 2 and 6) from Dolev and Yao's 1983 paper on the security of public key protocols.
+- Scope and limitations: The README says the three theorems are correct as stated, but that Theorem 1 needs the protocol words to be in reduced form, which the paper assumes only for convenience. It also records steps in Lemmas 1, 9 and 11 that the paper does not fully justify.
+- Type: Formal theory
+- Repository: https://github.com/lean-crypto-proofs/dolev-yao-lean
+- Source inspected: https://github.com/lean-crypto-proofs/dolev-yao-lean/blob/main/README.md
+- Lean version: v4.37.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
 
 ### [Harmonia](https://ukituki.github.io/awesome-proofs/p/harmonia/)
 
@@ -1335,6 +1391,29 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Lean version: v4.36.0
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [lean-clarity](https://ukituki.github.io/awesome-proofs/p/lean-clarity/)
+
+- Summary: Runs unchanged Clarity smart contracts in a Lean 4 model of Clarity versions 1 to 7 and lets users prove properties that hold for all inputs.
+- Scope and limitations: Status 0.4: the README says that the model matches the official VM is tested, not proved, by replaying thousands of recorded calls. The commands clarity explore and clarity prove are experimental and tested, not proven, though Lean can check what clarity prove proves.
+- Type: Verified software
+- Repository: https://github.com/jakob-btc/lean-clarity
+- Source inspected: https://github.com/jakob-btc/lean-clarity/blob/main/README.md
+- Lean version: v4.37.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
+
+### [Leanified Hoare Logic](https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/)
+
+- Summary: Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.
+- Scope and limitations: Every value is an integer, and faults such as division by zero or an out-of-bounds access are outcomes of the semantics. A separate concurrency library, LHLConc, adds parallel composition and a rely-guarantee logic proved sound against an interleaving semantics; it sits outside the default build.
+- Type: Formal theory
+- Repository: https://github.com/facebookresearch/leanified-hoare-logic
+- Source inspected: https://github.com/facebookresearch/leanified-hoare-logic/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Technical report (arXiv:2612.19763): https://arxiv.org/abs/2612.19763
+- Reviewed: 2026-12-28
 
 ### [Metaprogramming in Lean](https://ukituki.github.io/awesome-proofs/p/metaprogramming-in-lean/)
 
@@ -1413,6 +1492,17 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Licence: MIT
 - Reviewed: 2026-12-12
 
+### [Shannon's Secrecy Systems in Lean](https://ukituki.github.io/awesome-proofs/p/secrecy-systems-lean/)
+
+- Summary: Formalizes the theorems of Shannon's 1949 paper Communication Theory of Secrecy Systems in Lean 4, with a counterexample to Theorem 2 as printed.
+- Scope and limitations: The README reports that Theorem 2 is false as stated and proves it with an added condition, and that Theorem 7 needs a condition the paper does not state. It notes that essentially the same counterexample to Theorem 2 was reported first in cslib-frontier.
+- Type: Formal theory
+- Repository: https://github.com/lean-crypto-proofs/secrecy-systems-lean
+- Source inspected: https://github.com/lean-crypto-proofs/secrecy-systems-lean/blob/main/README.md
+- Lean version: v4.37.0
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
+
 ### [Signal Code Verification](https://ukituki.github.io/awesome-proofs/p/signal-code-verification/)
 
 - Summary: Proves security properties of compiled AArch64 machine code from Signal’s libsignal library.
@@ -1423,6 +1513,18 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 - Lean version: v4.35.0
 - Licence: Apache-2.0
 - Reviewed: 2026-12-13
+
+### [Solana Transaction v2 Wire Format in Lean](https://ukituki.github.io/awesome-proofs/p/txv2-lean/)
+
+- Summary: Models the wire format of Solana transactions v1 and v2 in Lean 4, proving a decode-after-encode round trip and size bounds for transactions with ML-DSA-44 signers.
+- Scope and limitations: The scope is the wire format, structural sanitization and byte accounting. Signature verification, signer address derivation and the blake3 and sha256 hashes are not modelled. Comparisons with existing implementations are differential tests on 39 transaction vectors, not proofs.
+- Type: Formal theory
+- Repository: https://github.com/0xNyk/txv2-lean
+- Source inspected: https://github.com/0xNyk/txv2-lean/blob/main/README.md
+- Lean version: v4.36.0
+- Licence: MIT
+- Mainnet measurements (solpq.xyz): https://solpq.xyz
+- Reviewed: 2026-12-28
 
 ### [Solidity Lean](https://ukituki.github.io/awesome-proofs/p/solidity-lean/)
 
@@ -1484,6 +1586,17 @@ Lean 4 projects on software, including authorization policies, compilers, databa
 
 Lean 4 projects on artificial intelligence and machine learning, including libraries of learning theory, bounds on neural network error and convergence.
 
+### [FlashProve](https://ukituki.github.io/awesome-proofs/p/flashprove/)
+
+- Summary: A research prototype of zero-knowledge proofs that let a provider show how closely a language model's replies follow weights fixed in advance.
+- Scope and limitations: The README says it is released as research, is not maintained and takes no contributions. The Lean 4 verifier is proved sound in the random oracle model, under stated conditions on keys. What a passing score says about the served model is only measured, not proved, and the README lists cases where altered servers still pass. Hiding is proved only in part, and the GPU prover is tested rather than proved.
+- Type: Verified software
+- Repository: https://github.com/anthropics/FlashProve
+- Source inspected: https://github.com/anthropics/FlashProve/blob/main/README.md
+- Lean version: v4.33.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
+
 ### [Formal Quantization](https://ukituki.github.io/awesome-proofs/p/formal-quantization/)
 
 - Summary: Bounds how far a neural network’s outputs can move after rounding its weights to lower precision.
@@ -1526,6 +1639,18 @@ Lean 4 projects on artificial intelligence and machine learning, including libra
 - Lean version: v4.37.0-rc1
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [LeanRegret](https://ukituki.github.io/awesome-proofs/p/lean-regret/)
+
+- Summary: A Lean 4 library of machine-checked regret and convergence bounds for optimization, online learning and control, with formal statements, proofs and exercise solutions for three textbooks.
+- Scope and limitations: The three books are Introduction to Online Convex Optimization, Optimization for Machine Learning and Introduction to Online Control. For the five experiments in the online convex optimization exercises, the README says the PDF reports the numerical results and Lean verifies the listed mathematical steps.
+- Type: Reference library
+- Repository: https://github.com/eladhazan/LeanRegret
+- Source inspected: https://github.com/eladhazan/LeanRegret/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Search the proofs: https://www.ehazan.com/LeanRegret/
+- Reviewed: 2026-12-28
 
 ### [ProvenChance](https://ukituki.github.io/awesome-proofs/p/provenchance/)
 
@@ -1619,6 +1744,20 @@ Lean 4 projects on statistics, including libraries of causal inference results, 
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
 
+### [Statlib](https://ukituki.github.io/awesome-proofs/p/statlib/)
+
+- Summary: A community Lean library for mathematical statistics, built with the Institute for Computer-Aided Reasoning in Mathematics (ICARM) at CMU.
+- Scope and limitations: The library currently covers areas such as divergences, contiguity, testing, inference, causal potential responses and e-values. Its workflow asks contributors to discuss the design of definitions and theorem statements before substantial new code.
+- Type: Reference library
+- Repository: https://github.com/stat-lib/statlib
+- Source inspected: https://github.com/stat-lib/statlib/blob/main/README.md
+- Lean version: v4.38.0-rc2
+- Licence: Apache-2.0
+- Project website: https://stat-lib.github.io/
+- Tutorial: https://stat-lib.github.io/tutorial/
+- API documentation: https://stat-lib.github.io/docs/
+- Reviewed: 2026-12-28
+
 
 ## Mathematics
 
@@ -1688,6 +1827,18 @@ Lean 4 formalizations of mathematics, including Mathlib, proofs of named theorem
 - Source inspected: https://github.com/leanprover-community/lean-liquid/blob/master/README.md
 - Reviewed: 2026-12-12
 
+### [Lévy Looptrees and Lévy Maps](https://ukituki.github.io/awesome-proofs/p/levy-looptrees-maps/)
+
+- Summary: Formalizes in Lean 4 the 25 numbered results of Random Lévy looptrees and Lévy maps by Kortchemski and Marzouk, some in a corrected or adapted form.
+- Scope and limitations: The README says uniqueness of the limit in the stable case of Theorems 2.3 and 6.3 relies on an explicit hypothesis, the stable two-point identity, which the paper takes from cited works. It also lists differences from the printed text, such as the constant in the Brownian case and several corrected statements. The remarks are not formalized.
+- Type: Formal theory
+- Repository: https://github.com/igor-kortchemski/levy-looptrees-maps
+- Source inspected: https://github.com/igor-kortchemski/levy-looptrees-maps/blob/main/README.md
+- Lean version: v4.35.0
+- Licence: Apache-2.0
+- Paper (arXiv:2402.04098): https://arxiv.org/abs/2402.04098v3
+- Reviewed: 2026-12-28
+
 ### [Mathematics in Lean](https://ukituki.github.io/awesome-proofs/p/mathematics-in-lean/)
 
 - Summary: Pairs a mathematics textbook with interactive exercises in the Lean editor.
@@ -1752,6 +1903,17 @@ Lean 4 formalizations of mathematics, including Mathlib, proofs of named theorem
 - Lean version: v4.36.0
 - Licence: Apache-2.0
 - Reviewed: 2026-12-12
+
+### [Quantum Topology in Lean](https://ukituki.github.io/awesome-proofs/p/quantum-topology/)
+
+- Summary: A Lean 4 library of quantum topology and nearby mathematics, including knots and braids, 3- and 4-manifolds, quantum groups, tensor categories and topological field theories.
+- Scope and limitations: The authors report 1,819 proved results, grouped under 421 landmarks they call pinnacles, of which they say 380 are fully proved, including the geometric Langlands equivalence in characteristic zero in a formulation of their own. They also say that most audits were done by AI, that no mathematician has refereed the proofs, and that this copy has not been built in one run. The README says it is not an officially supported Anthropic product.
+- Type: Reference library
+- Repository: https://github.com/formal-math-library/quantum-topology
+- Source inspected: https://github.com/formal-math-library/quantum-topology/blob/main/README.md
+- Lean version: v4.33.1
+- Licence: Apache-2.0
+- Reviewed: 2026-12-28
 
 
 ## Society
