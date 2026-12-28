@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TKH3JPW4"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leanified Hoare Logic · Lean for Software | Awesome Proofs</title>
+<meta name="description" content="Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with…">
+<link rel="canonical" href="https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/">
+<meta property="og:url" content="https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Awesome Proofs">
+<meta property="og:title" content="What does it mean for a program to meet its specification?">
+<meta property="og:description" content="Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.">
+<meta property="og:image" content="https://ukituki.github.io/awesome-proofs/cards/p-leanified-hoare-logic.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png"><meta property="og:image:alt" content="Leanified Hoare Logic · Lean for Software — What does it mean for a program to meet its specification?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://ukituki.github.io/awesome-proofs/cards/p-leanified-hoare-logic.png">
+<meta name="twitter:title" content="What does it mean for a program to meet its specification?"><meta name="twitter:description" content="Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.">
+<link rel="alternate" type="application/atom+xml" title="Awesome Proofs: recently added or reviewed projects" href="../../feed.xml">
+<link rel="icon" href="../../logo.svg"><link rel="stylesheet" href="../../style.css?v=6255c5b9bf42">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareSourceCode", "name": "Leanified Hoare Logic", "description": "Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.", "programmingLanguage": "Lean", "url": "https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/", "codeRepository": "https://github.com/facebookresearch/leanified-hoare-logic", "subjectOf": [{"@type": "ScholarlyArticle", "name": "Technical report (arXiv:2612.19763)", "url": "https://arxiv.org/abs/2612.19763"}], "license": "https://github.com/facebookresearch/leanified-hoare-logic/blob/main/LICENSE"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Awesome Proofs", "item": "https://ukituki.github.io/awesome-proofs/"}, {"@type": "ListItem", "position": 2, "name": "Subjects", "item": "https://ukituki.github.io/awesome-proofs/subjects/"}, {"@type": "ListItem", "position": 3, "name": "Software", "item": "https://ukituki.github.io/awesome-proofs/subject/software/"}, {"@type": "ListItem", "position": 4, "name": "Leanified Hoare Logic · Lean for Software", "item": "https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/"}]}]}</script>
+
+<script defer src="../../share.js?v=e973e32e08ce"></script>
+</head><body>
+<header><nav class="wrap"><a class="brand" href="../../"><img src="../../logo.svg" alt="" width="39" height="39">Awesome Proofs</a>
+<div class="tabs"><a id="explore" href="../../">Explore</a><a id="all-projects" href="../../projects/">All projects</a><a id="subjects" href="../../subjects/">Subjects</a><a id="collections" href="../../collections/">Collections</a><a id="notes" href="../../notes/">Notes</a><a id="about" href="../../about/">About</a><a class="github" href="https://github.com/ukituki/awesome-proofs">GitHub</a></div><div class="actions"><a class="" href="../../?saved=1">Saved</a><a class="btn" href="../../projects.json">JSON ↓</a></div></nav></header>
+<main class="wrap reading"><div class="crumbs"><a class="" href="../../">Explore</a> &nbsp; / &nbsp; <a class="" href="../../subjects/">Subjects</a> &nbsp; / &nbsp; <a class="" href="../../subject/software/">Software</a></div><div class="columns"><article>
+<div class="eyebrow">Software &nbsp; / &nbsp; Formal theory</div>
+<h1>Leanified Hoare Logic</h1><h2 class="question">What does it mean for a program to meet its specification?</h2><p class="lead">Defines a small imperative language with a formal semantics in Lean 4, four proof methods, a verification-condition generator, and an evaluation protocol with benchmarks for LLM provers.</p>
+<div class="scope"><h2>Scope &amp; limitations</h2><p>Every value is an integer, and faults such as division by zero or an out-of-bounds access are outcomes of the semantics. A separate concurrency library, LHLConc, adds parallel composition and a rely-guarantee logic proved sound against an interleaving semantics; it sits outside the default build.</p></div>
+<h2>What to check in the source</h2><p>Read the definition of Holds for one example program. How does it treat runs that fault, and runs that never terminate?</p>
+<p>Read the hypotheses of one theorem alongside its conclusion. Look for an assumption that rules out a case you would expect the result to cover.</p>
+<div class="sharing"><a class="btn" href="https://github.com/facebookresearch/leanified-hoare-logic/blob/main/README.md">Read the source ↗</a><button class="border" data-bookmark="facebookresearch/leanified-hoare-logic" hidden>Save project</button>
+<a class="link" href="https://github.com/ukituki/awesome-proofs/issues/new?title=Correction%20%E2%80%94%20Leanified%20Hoare%20Logic">Suggest a correction</a></div>
+</article><aside>
+<h2>Project details</h2><dl><dt>GitHub</dt><dd><a class="" href="https://github.com/facebookresearch/leanified-hoare-logic">facebookresearch/leanified-hoare-logic</a></dd><dt>Reviewed</dt><dd>2026-12-28</dd><dt>Lean version</dt><dd><a class="" href="https://github.com/facebookresearch/leanified-hoare-logic/blob/main/lean-toolchain">v4.35.0</a></dd><dt>Project licence</dt><dd><a class="" href="https://github.com/facebookresearch/leanified-hoare-logic/blob/main/LICENSE">Apache-2.0</a></dd></dl><div class="pills"><a class="pill" href="../../?q=Hoare%20logic">Hoare logic</a><a class="pill" href="../../?q=program%20semantics">program semantics</a><a class="pill" href="../../?q=LLM%20evaluation">LLM evaluation</a></div>
+<h2>Elsewhere</h2><ul class="elsewhere"><li><a href="https://arxiv.org/abs/2612.19763" rel="noopener">Technical report (arXiv:2612.19763) ↗</a></li></ul><h2>Share this project</h2><div class="sharing">
+<a class="btn" href="https://wa.me/?text=What%20does%20it%20mean%20for%20a%20program%20to%20meet%20its%20specification%3F%20https%3A%2F%2Fukituki.github.io%2Fawesome-proofs%2Fp%2Fleanified-hoare-logic%2F">WhatsApp</a>
+<button class="border" data-copy="https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/" hidden>Copy link</button>
+<button class="border" data-native hidden>Share…</button>
+<a class="link" href="../../cards/p-leanified-hoare-logic.png" download>Save card ↓</a></div>
+<details><summary>Get the README badge</summary><img src="../../listed.svg" alt="Listed in Awesome Proofs" width="188" height="24">
+<textarea readonly aria-label="Badge Markdown">[![Listed in Awesome Proofs](https://ukituki.github.io/awesome-proofs/listed.svg)](https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/)</textarea><button class="border" data-copy="[![Listed in Awesome Proofs](https://ukituki.github.io/awesome-proofs/listed.svg)](https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/)" hidden>Copy Markdown</button></details>
+</aside></div>
+<div class="further"><h2>Related reading</h2><a class="listlink" href="../../subject/software/">All Lean 4 projects in Software →</a><a class="listlink" href="../../projects/#subject-software">Full list of Lean 4 projects by subject →</a></div>
+<h2>Related Lean 4 projects</h2>
+<div class="tiles"><a class="tile" href="../../p/dolev-yao-lean/"><small>Software · Formal theory</small><h3>Dolev–Yao Cascade Protocols in Lean</h3><p>Proves in Lean 4 the theorems on two-party cascade protocols (Theorems 1, 2 and 6) from Dolev and Yao&#x27;s 1983 paper on the security of public key protocols.</p><strong>When can an eavesdropper recover the secret in a cascade protocol? →</strong></a><a class="tile" href="../../p/raft-lean-squad/"><small>Software · Formal theory</small><h3>Raft Lean Squad</h3><p>Models how a Raft cluster maintains agreement as it elects leaders and appends entries.</p><strong>Can a Raft cluster agree after a leadership change? →</strong></a><a class="tile" href="../../p/secrecy-systems-lean/"><small>Software · Formal theory</small><h3>Shannon&#x27;s Secrecy Systems in Lean</h3><p>Formalizes the theorems of Shannon&#x27;s 1949 paper Communication Theory of Secrecy Systems in Lean 4, with a counterexample to Theorem 2 as printed.</p><strong>Does a classic theorem on ciphers hold as printed? →</strong></a><a class="tile" href="../../p/txv2-lean/"><small>Software · Formal theory</small><h3>Solana Transaction v2 Wire Format in Lean</h3><p>Models the wire format of Solana transactions v1 and v2 in Lean 4, proving a decode-after-encode round trip and size bounds for transactions with ML-DSA-44 signers.</p><strong>Can a transaction decoder be trusted to reject malformed bytes? →</strong></a><a class="tile" href="../../p/solidity-lean/"><small>Software · Formal theory</small><h3>Solidity Lean</h3><p>Defines an executable semantics of single-contract Solidity programs in Lean.</p><strong>Does a Lean model of Solidity behave like the real compiler? →</strong></a></div>
+<p class="fine">This entry draws on project documentation and selected sources. We have not independently rebuilt the proofs. <a class="link" href="../../about/">How we review projects</a></p></main>
+<footer><div class="wrap"><strong>Awesome Proofs</strong>
+<a href="https://github.com/ukituki/awesome-proofs/issues/new?template=suggest-project.yml">Suggest a project</a>
+<a href="../../projects/">All Lean 4 projects</a>
+<a href="../../subjects/">Browse Lean projects by subject</a>
+<a href="../../notes/">Notes</a>
+<a href="../../about/">Methodology &amp; sources</a><a href="https://github.com/ukituki/awesome-proofs/blob/main/CITATION.cff">Cite this directory</a>
+<a href="../../llms.txt">llms.txt</a><a href="../../llms-full.txt">llms-full.txt</a><a href="../../feed.xml">Feed</a><a href="../../sitemap.xml">Sitemap</a></div></footer>
+</body></html>

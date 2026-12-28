@@ -1,6 +1,6 @@
 # Awesome Proofs
 
-> Browse 166 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
+> Browse 180 public Lean 4 projects and formalizations across 17 subjects. Explore formal models of law, science, finance and software with scope notes and sources.
 
 Coverage varies. Entries summarise project documentation and selected sources. We have not independently rebuilt the proofs.
 
@@ -65,3 +65,11 @@ Coverage varies. Entries summarise project documentation and selected sources. W
 - [MathFinLib](https://ukituki.github.io/awesome-proofs/p/mathfinlib/): [Paper (arXiv:2606.01356)](https://arxiv.org/abs/2606.01356)
 - [SampCert](https://ukituki.github.io/awesome-proofs/p/sampcert/): [Project site](https://leanprover.github.io/SampCert/)
 - [OpenSSL TLS 1.3 in Lean](https://ukituki.github.io/awesome-proofs/p/lean-openssl/): [Project site](https://openssl.axiommath.ai/)
+- [Leanified Hoare Logic](https://ukituki.github.io/awesome-proofs/p/leanified-hoare-logic/): [Technical report (arXiv:2612.19763)](https://arxiv.org/abs/2612.19763)
+- [Thomas–Fermi–Choquard Uniqueness](https://ukituki.github.io/awesome-proofs/p/thomas-fermi-choquard-uniqueness/): [Preprint (PDF in the repository)](https://github.com/OurGoldbachProofs/thomas-fermi-choquard-uniqueness/blob/main/paper/Universal-Uniqueness-TFC-Ground-States.pdf)
+- [Statlib](https://ukituki.github.io/awesome-proofs/p/statlib/): [Project website](https://stat-lib.github.io/)
+- [Statlib](https://ukituki.github.io/awesome-proofs/p/statlib/): [Tutorial](https://stat-lib.github.io/tutorial/)
+- [Statlib](https://ukituki.github.io/awesome-proofs/p/statlib/): [API documentation](https://stat-lib.github.io/docs/)
+- [LeanRegret](https://ukituki.github.io/awesome-proofs/p/lean-regret/): [Search the proofs](https://www.ehazan.com/LeanRegret/)
+- [Lévy Looptrees and Lévy Maps](https://ukituki.github.io/awesome-proofs/p/levy-looptrees-maps/): [Paper (arXiv:2402.04098)](https://arxiv.org/abs/2402.04098v3)
+- [Solana Transaction v2 Wire Format in Lean](https://ukituki.github.io/awesome-proofs/p/txv2-lean/): [Mainnet measurements (solpq.xyz)](https://solpq.xyz)
